@@ -50,6 +50,10 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 - [10-technological-revolutions-commercialization-and-equities.md](./10-technological-revolutions-commercialization-and-equities.md)：工业革命以来的技术盈利初期、五阶段商业化、股市定价错位及2026年AI投资扩张期判断
 - [AGENTS.md](./AGENTS.md)：以后由 Codex/GPT 维护本目录时遵循的规则
 
+## 2026-10-19｜五道口论坛整体总结
+
+已完成2026年清华五道口首席经济学家论坛17位嘉宾的理论收束，并补充[论坛研究笔记第9节：整场论坛综合总结](./07-wudaokou-2026-policy-cycle-notes.md#9-2026-10-19整届论坛综合总结17位已讨论嘉宾)。该节将增长与财政、债务及信用修复、收入需求与AI、美元体系及人民币国际化归入统一的宏观经济闭环，区分嘉宾主张、研究者判断和待验证命题。研究内容不自动转为投资或产品规则。
+
 ## 2026-10-18｜技术革命商业化与股市定价研究
 
 新建 [10技术革命专题](./10-technological-revolutions-commercialization-and-equities.md)：区分效率替代、建设瓶颈、标准控制三种盈利机制，以及技术扩散、CapEx/盈利、股票估值不同步的五阶段框架。对AI作出**基础设施投资扩张期**的阶段性研究判断（不代表AI股票仍在同一上涨阶段）；对应 [05判断31](./05-current-theses.md)。
