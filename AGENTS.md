@@ -1,6 +1,6 @@
 # Codex / Agent 维护规则
 
-本文件约束 `docs/investment-framework/` 目录内的后续维护。
+本文件约束独立仓库 `xqc2098948451-byte/Investment-Research-Knowledge-Base` 的后续维护。
 
 ## 目标
 
@@ -92,7 +92,7 @@ docs(investment): update <topic>
 
 ## 产品需求权威隔离
 
-`docs/investment-framework/**` 属于 `EVOLVING_RESEARCH_KNOWLEDGE_BASE`，不是 `PRODUCT_REQUIREMENTS_AUTHORITY`，不属于 `PRODUCT_BASELINE_V1`。现有研究内容继续按本文件的研究维护规则独立演进。
+本独立仓库属于 `EVOLVING_RESEARCH_KNOWLEDGE_BASE`，不是 `PRODUCT_REQUIREMENTS_AUTHORITY`，不属于 `PRODUCT_BASELINE_V1`。现有研究内容继续按本文件的研究维护规则独立演进。
 
 研究更新不得自动修改：
 
@@ -103,4 +103,4 @@ docs(investment): update <topic>
 - business rules
 - strategy defaults
 
-需要将研究结论转为产品规则时，必须走 [PROJECT_GOVERNANCE.md 的 Baseline Change Request](../PROJECT_GOVERNANCE.md#gov-03-baseline-change-process)，明确旧规则、新规则和原因，独立 docs-only 变更，获得用户明确批准和 GPT 独立复核，并提升 baseline version。研究 commit 本身不授予产品变更、架构、实现或部署权限。
+需要将研究结论转为产品规则时，必须走 [PROJECT_GOVERNANCE.md 的 Baseline Change Request](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md#gov-03-baseline-change-process)，明确旧规则、新规则和原因，独立 docs-only 变更，获得用户明确批准和 GPT 独立复核，并提升 baseline version。研究 commit 本身不授予产品变更、架构、实现或部署权限。

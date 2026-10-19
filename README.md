@@ -1,5 +1,19 @@
 # 投资框架与 AI 产业周期
 
+## 独立仓库身份与治理边界
+
+Repository: [xqc2098948451-byte/Investment-Research-Knowledge-Base](https://github.com/xqc2098948451-byte/Investment-Research-Knowledge-Base)
+
+Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
+
+本仓库是独立演进的投资研究知识库，不是 `PRODUCT_REQUIREMENTS_AUTHORITY`，也不是 Personal-Asset-Management 的 runtime dependency；该产品的 build / test / deploy 不依赖本仓库实时可访问性。
+
+研究不会自动改变资产配置、风险阈值、策略 defaults、product / business / frontend baseline、Architecture、Implementation Plan 或 WU / DAG。研究结论需要进入产品规则时，必须回到 [Personal-Asset-Management](https://github.com/xqc2098948451-byte/Personal-Asset-Management)，通过明确 Owner decision 及适用 BCR / ACR / IPCR；研究 commit 本身不授予产品变更、实现、部署或自动交易权限。
+
+当前研究资料不构成投资建议，不代表自动交易授权。
+
+迁移来源为 Personal-Asset-Management exact main `a245b102057a3cfed59e8ace6cf2a3772913cb23` 的 `docs/investment-framework/`；使用 `git subtree split` 保留 19 笔相关提交。原始迁移快照 `7d25166d2d59acf8e43c74e7018e5a04b98719fe` 的 12 个文件与源子树逐 blob / SHA-256 完全相同；本后续治理提交仅补充 README 身份及修复 AGENTS 的仓库边界/外部治理链接，研究正文不改。
+
 > 建立日期：2026-10-06  
 > 定位：长期维护的投资思想、周期判断、AI 产业研究与风险监测知识库。
 
