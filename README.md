@@ -48,7 +48,12 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 - [08-industry-innovation-lifecycles.md](./08-industry-innovation-lifecycles.md)：互联网、AI、新能源汽车、医药、航空航天的产业生命周期与投资分析
 - [09-openai-vertical-focus-and-ecosystem.md](./09-openai-vertical-focus-and-ecosystem.md)：OpenAI 纵向研发优先、通用平台和“卫星城市”合作生态的战略争论
 - [10-technological-revolutions-commercialization-and-equities.md](./10-technological-revolutions-commercialization-and-equities.md)：工业革命以来的技术盈利初期、五阶段商业化、股市定价错位及2026年AI投资扩张期判断
+- [11-spatial-economics-regional-imbalances-and-sovereign-debt.md](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md)：《大国大城》陪读：空间集聚、区域均衡、土地指标、欧元区类比、货币主权及债务风险边界
 - [AGENTS.md](./AGENTS.md)：以后由 Codex/GPT 维护本目录时遵循的规则
+
+## 2026-10-20｜《大国大城》与主权债务机制陪读
+
+新增 [11空间经济与主权债务专题](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md)：区分经济集聚与居民福利均衡；拆分“中国经济欧元区化”的空间配置、地方财政和货币流动性三种机制；辨析建设用地使用权与指标调剂；比较中等收入陷阱、马尔萨斯陷阱；澄清希腊欧元债、德国黄金马克赔款和信用货币本币债务的适用边界。保留人口迁移与存量地方债务之间的潜在矛盾作为待验证假设。06继续维护通用周期机制，11独立维护空间经济与货币主权，避免重复。
 
 ## 2026-10-19｜五道口论坛整体总结
 
