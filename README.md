@@ -44,12 +44,17 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 - [04-risk-monitoring.md](./04-risk-monitoring.md)：需要长期跟踪的领先指标
 - [05-current-theses.md](./05-current-theses.md)：当前阶段性判断与待验证假设
 - [06-macro-cycle-framework.md](./06-macro-cycle-framework.md)：工业化、资本、库存、金融与全球周期的通用分析框架
+- [06a-cycle-true-meaning-chapter-notes.md](./06a-cycle-true-meaning-chapter-notes.md)：《周期真实义》已读八篇逐章复盘、历史局限与机制修正
 - [07-wudaokou-2026-policy-cycle-notes.md](./07-wudaokou-2026-policy-cycle-notes.md)：2026 五道口首席经济学家论坛逐人讨论、宏观信用闭环、阶段性判断与待验证问题
 - [08-industry-innovation-lifecycles.md](./08-industry-innovation-lifecycles.md)：互联网、AI、新能源汽车、医药、航空航天的产业生命周期与投资分析
 - [09-openai-vertical-focus-and-ecosystem.md](./09-openai-vertical-focus-and-ecosystem.md)：OpenAI 纵向研发优先、通用平台和“卫星城市”合作生态的战略争论
 - [10-technological-revolutions-commercialization-and-equities.md](./10-technological-revolutions-commercialization-and-equities.md)：工业革命以来的技术盈利初期、五阶段商业化、股市定价错位及2026年AI投资扩张期判断
 - [11-spatial-economics-regional-imbalances-and-sovereign-debt.md](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md)：《大国大城》陪读：空间集聚、区域均衡、土地指标、欧元区类比、货币主权及债务风险边界
 - [AGENTS.md](./AGENTS.md)：以后由 Codex/GPT 维护本目录时遵循的规则
+
+## 2026-10-20｜《周期真实义》按章节复盘
+
+新增 [06a《周期真实义》逐章复盘](./06a-cycle-true-meaning-chapter-notes.md)，将此前分散在 [06通用宏观周期框架](./06-macro-cycle-framework.md) 和陪读讨论中的已读八篇文章，按阅读顺序整理为“原文问题—机制—讨论修正—适用边界—观察指标—一句话复习”。**06继续作为跨篇机制索引，06a作为按篇章复习入口**；不把作者2000年代的策略预测写成当代有效的固定规律，也不改动既有研究及产品基线。
 
 ## 2026-10-20｜《大国大城》与主权债务机制陪读
 
