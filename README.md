@@ -50,7 +50,12 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 - [09-openai-vertical-focus-and-ecosystem.md](./09-openai-vertical-focus-and-ecosystem.md)：OpenAI 纵向研发优先、通用平台和“卫星城市”合作生态的战略争论
 - [10-technological-revolutions-commercialization-and-equities.md](./10-technological-revolutions-commercialization-and-equities.md)：工业革命以来的技术盈利初期、五阶段商业化、股市定价错位及2026年AI投资扩张期判断
 - [11-spatial-economics-regional-imbalances-and-sovereign-debt.md](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md)：《大国大城》陪读：空间集聚、区域均衡、土地指标、欧元区类比、货币主权及债务风险边界
+- [12-financial-street-forum-2026-rates-bonds-dividends.md](./12-financial-street-forum-2026-rates-bonds-dividends.md)：2026金融街论坛、隔夜利率走廊、SLF/BNSF、国债收益率及低波红利研究
 - [AGENTS.md](./AGENTS.md)：以后由 Codex/GPT 维护本目录时遵循的规则
+
+## 2026-10-26｜金融街论坛：国债与低波红利研究
+
+新增 [12金融街论坛政策专题](./12-financial-street-forum-2026-rates-bonds-dividends.md)，整理隔夜政策利率、利率走廊、SLF、BNSF、美国制度参照、国债期限溢价及红利股票估值/银行息差的双向效应；保留主动ETF与融资市争议、可证伪指标及政策生效条件。阶段性假设在05、风险指标在04，均不改变产品或组合规则。
 
 ## 2026-10-20｜《周期真实义》按章节复盘
 
