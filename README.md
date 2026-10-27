@@ -12,7 +12,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 当前研究资料不构成投资建议，不代表自动交易授权。
 
-迁移来源为 Personal-Asset-Management exact main `a245b102057a3cfed59e8ace6cf2a3772913cb23` 的 `docs/investment-framework/`；使用 `git subtree split` 保留 19 笔相关提交。原始迁移快照 `7d25166d2d59acf8e43c74e7018e5a04b98719fe` 的 12 个文件与源子树逐 blob / SHA-256 完全相同；本后续治理提交仅补充 README 身份及修复 AGENTS 的仓库边界/外部治理链接，研究正文不改。
+迁移来源为 Personal-Asset-Management exact main `a245b102057a3cfed59e8ace6cf2a3772913cb23` 的 `docs/investment-framework/`；使用 `git subtree split` 保留 19 笔相关提交。原始迁移快照 `7d25166d2d59acf8e43c74e7018e5a04b98719fe` 的 12 个文件与源子树逐 blob / SHA-256 完全相同；迁移后的首次治理提交仅补充仓库身份与治理链接；后续研究正文改动以 Git 历史记录为准。
 
 > 建立日期：2026-10-06  
 > 定位：长期维护的投资思想、周期判断、AI 产业研究与风险监测知识库。
@@ -53,66 +53,29 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 - [12-financial-street-forum-2026-rates-bonds-dividends.md](./12-financial-street-forum-2026-rates-bonds-dividends.md)：2026金融街论坛、隔夜利率走廊、SLF/BNSF、国债收益率及低波红利研究
 - [AGENTS.md](./AGENTS.md)：以后由 Codex/GPT 维护本目录时遵循的规则
 
-## 2026-10-26｜金融街论坛：国债与低波红利研究
+## 研究更新索引
 
-新增 [12金融街论坛政策专题](./12-financial-street-forum-2026-rates-bonds-dividends.md)，整理隔夜政策利率、利率走廊、SLF、BNSF、美国制度参照、国债期限溢价及红利股票估值/银行息差的双向效应；保留主动ETF与融资市争议、可证伪指标及政策生效条件。阶段性假设在05、风险指标在04，均不改变产品或组合规则。
+本表仅保留研究的更新日期、动作与原文入口。专题证据、反例、适用边界和待验证问题以对应正文为准，不在 README 复述。
 
-## 2026-10-20｜《周期真实义》按章节复盘
+| 日期 | 更新内容 | 研究入口 |
+| --- | --- | --- |
+| 2026-10-27 | 清理跨文档重复机制、重复监测清单及专题前置摘要；保留历史判断和逐章笔记 | [去重维护规则](./AGENTS.md)、[07](./07-wudaokou-2026-policy-cycle-notes.md)、[11](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
+| 2026-10-27 | 《大国大城》第五章：大城市就业包容性与扩张治理 | [11 第13节](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
+| 2026-10-26 | 金融街论坛：政策利率、国债与红利资产机制 | [12 专题](./12-financial-street-forum-2026-rates-bonds-dividends.md)、[04 O节](./04-risk-monitoring.md) |
+| 2026-10-20 | 《周期真实义》已读八篇按阅读顺序归档；通用周期机制独立维护 | [06a 逐章](./06a-cycle-true-meaning-chapter-notes.md)、[06 框架](./06-macro-cycle-framework.md) |
+| 2026-10-20 | 《大国大城》专题与主权债务制度辨析启动 | [11 专题](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
+| 2026-10-19 | 五道口论坛17位已讨论嘉宾完成逐人复盘和横向综合 | [07 第3、9节](./07-wudaokou-2026-policy-cycle-notes.md) |
+| 2026-10-18 | 技术革命商业化、股票估值不同步及AI阶段复核 | [10 专题](./10-technological-revolutions-commercialization-and-equities.md)、[05 判断31](./05-current-theses.md) |
+| 2026-10-08 | 跨产业生命周期、OpenAI纵横战略的竞争性假设 | [08](./08-industry-innovation-lifecycles.md)、[09](./09-openai-vertical-focus-and-ecosystem.md) |
+| 2026-10-08 | 股权、债务、间接杠杆、表外责任和D1/D2/D3指标 | [03 第16—18节](./03-ai-financial-cycle.md)、[04 N节](./04-risk-monitoring.md) |
 
-新增 [06a《周期真实义》逐章复盘](./06a-cycle-true-meaning-chapter-notes.md)，将此前分散在 [06通用宏观周期框架](./06-macro-cycle-framework.md) 和陪读讨论中的已读八篇文章，按阅读顺序整理为“原文问题—机制—讨论修正—适用边界—观察指标—一句话复习”。**06继续作为跨篇机制索引，06a作为按篇章复习入口**；不把作者2000年代的策略预测写成当代有效的固定规律，也不改动既有研究及产品基线。
-
-## 2026-10-20｜《大国大城》与主权债务机制陪读
-
-新增 [11空间经济与主权债务专题](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md)：区分经济集聚与居民福利均衡；拆分“中国经济欧元区化”的空间配置、地方财政和货币流动性三种机制；辨析建设用地使用权与指标调剂；比较中等收入陷阱、马尔萨斯陷阱；澄清希腊欧元债、德国黄金马克赔款和信用货币本币债务的适用边界。保留人口迁移与存量地方债务之间的潜在矛盾作为待验证假设。06继续维护通用周期机制，11独立维护空间经济与货币主权，避免重复。
-
-## 2026-10-19｜五道口论坛整体总结
-
-已完成2026年清华五道口首席经济学家论坛17位嘉宾的理论收束，并补充[论坛研究笔记第9节：整场论坛综合总结](./07-wudaokou-2026-policy-cycle-notes.md#9-2026-10-19整届论坛综合总结17位已讨论嘉宾)。该节将增长与财政、债务及信用修复、收入需求与AI、美元体系及人民币国际化归入统一的宏观经济闭环，区分嘉宾主张、研究者判断和待验证命题。研究内容不自动转为投资或产品规则。
-
-## 2026-10-18｜技术革命商业化与股市定价研究
-
-新建 [10技术革命专题](./10-technological-revolutions-commercialization-and-equities.md)：区分效率替代、建设瓶颈、标准控制三种盈利机制，以及技术扩散、CapEx/盈利、股票估值不同步的五阶段框架。对AI作出**基础设施投资扩张期**的阶段性研究判断（不代表AI股票仍在同一上涨阶段）；对应 [05判断31](./05-current-theses.md)。
-
-**知识库去重分工**：02维护AI应用与技术范式；03维护CapEx和信用；04维护风险指标；05维护历史快照与当期判断；06维护宏观周期；08维护不同产业组织差异；10统一历史技术革命与股市比较。已合并02/08重复的AI互联网相似性概述，并将01/06的重叠信用传播原理改为交叉引用；没有删除已有重要判断。
-
-## 2026-10-08｜跨产业研究增量
-
-本轮新增两条研究方向：其一，将**行业增长与股东回报分离**，按产业组织类型比较互联网、AI、汽车、医药和航空航天；其二，将 **OpenAI 的模型研发 vs 平台/行业生态扩张** 作为可证伪的资本配置假说。详见 08 与 09 专题，并已同步更新 02、03、04、05。
-
-## 2026-10-08｜股权、债权与间接杠杆
-
-新增研究：区分**股权估值重置、债权减值和信用收缩**；整理 AI 产业的直接债务、股权融资、SPV 表外责任与股权投资人上层借款；建立 D1/D2/D3 三轴监测。**债务融资的重要性上升不等于全行业已以债权为主**。见 [03](./03-ai-financial-cycle.md) 第16—18节、[04](./04-risk-monitoring.md) N节、[05](./05-current-theses.md) 判断26—30、[06](./06-macro-cycle-framework.md) 第17节。
+**阅读分工**：01 为稳定投资纪律；02 为 AI 技术与应用；03 为 AI 资本开支及信用传导；04 为统一指标和压力测试；05 只记录带日期的判断快照；06 为可迁移宏观机制，06a 为《周期真实义》逐篇笔记；07、11、12 保留各自来源和具体情境；08—10 分别讨论产业组织、企业战略和跨技术革命的商业化历史。维护细则见 [AGENTS.md](./AGENTS.md)。
 
 ## 总体投资路径
 
-> 以下描述更偏重基础设施驱动型技术革命的可能风险情景，不是每项技术革命必经的单一路径；商业化可以直接从旧行业降本开始，且不必然发生泡沫破裂。参见 [10](./10-technological-revolutions-commercialization-and-equities.md)。
+基础设施驱动型技术革命**可能**经历“技术突破 → 资本扩张 → 商业模式试错 → 投资回报分化 → 产能调整 → 新应用成熟”；阶段可重叠、倒序或不发生出清，不能据此推算交易时点。
 
-```
-技术突破
-→ 资本确认
-→ 基础设施短缺
-→ 超额利润
-→ 大规模 CapEx
-→ 估值扩张
-→ 金融化
-→ 可能的过度投资
-→ 出清
-→ 成本下降
-→ 应用端商业模式成熟
-→ 新一轮产业扩张
-```
-
-投资者的对应行为：
-
-```
-早期承担有限风险
-→ 中期持有确定性赢家
-→ 后期降低脆弱性
-→ 保持流动性
-→ 不用高杠杆押注崩盘时间
-→ 等待强制出清
-→ 在极端错价中购买长期优质资产
-```
+技术与应用演化见 [02](./02-ai-development-cycle.md)，资本开支和信用约束见 [03](./03-ai-financial-cycle.md)，跨时代商业化与股价错位见 [10](./10-technological-revolutions-commercialization-and-equities.md)。投资者的生存、杠杆与流动性纪律统一见 [01 第5、8—11节](./01-investment-philosophy.md)，不在此复制行动链。
 
 ## 使用原则
 
