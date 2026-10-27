@@ -1,4 +1,4 @@
-# 投资框架与 AI 产业周期
+# 投资研究知识库｜框架、证据与周期
 
 ## 独立仓库身份与治理边界
 
@@ -26,37 +26,42 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 3. 哪些资产具有毁灭性尾部风险？
 4. 如何在不被淘汰的前提下，保留对极端正收益事件的暴露？
 
-核心公式：
+以下属于**概念与机制提示**，不是可以直接加总或计算危机概率的定量方程：
 
 ```
 长期方向正确 ≠ 当前价格正确
 技术革命真实 ≠ 资产价格合理
 泡沫 ≈ 时间错配 + 价格错配 + 融资错配
 系统性危机 ≈ 泡沫 + 杠杆 + 期限错配 + 流动性错配
-周期不是日历：历史提供机制，不提供固定时点 + 强制清算
+周期不是日历：历史提供反馈机制，不提供必然的危机时点
 ```
 
 ## 文件索引
 
-- [01-investment-philosophy.md](./01-investment-philosophy.md)：投资哲学、风险与生存纪律
-- [02-ai-development-cycle.md](./02-ai-development-cycle.md)：**AI及技术革命合并专题**，涵盖AI技术与应用、互联网和其他产业比较、商业化、CapEx、估值、融资、信用风险及阶段证据
-- [04-risk-monitoring.md](./04-risk-monitoring.md)：监测指标与信用压力测试
-- [05-current-theses.md](./05-current-theses.md)：带日期的研究判断、竞争性假设与可证伪条件
-- [06-macro-cycle-framework.md](./06-macro-cycle-framework.md)：宏观周期与工业化机制
-- [06a-cycle-true-meaning-chapter-notes.md](./06a-cycle-true-meaning-chapter-notes.md)：《周期真实义》八篇逐章复盘
-- [07-wudaokou-2026-policy-cycle-notes.md](./07-wudaokou-2026-policy-cycle-notes.md)：五道口论坛逐人讨论及综合总结
-- [11-spatial-economics-regional-imbalances-and-sovereign-debt.md](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md)：《大国大城》陪读与主权债务讨论
-- [12-financial-street-forum-2026-rates-bonds-dividends.md](./12-financial-street-forum-2026-rates-bonds-dividends.md)：金融街论坛、国债与低波红利
-- [AGENTS.md](./AGENTS.md)：维护规则及研究分工
+**使用路径**：先阅读 [01 投资哲学](./01-investment-philosophy.md) 与 [06 宏观机制](./06-macro-cycle-framework.md)，明确分析目标、经济反馈和永久退出风险；研究AI可直接看 [02](./02-ai-development-cycle.md)，对应数据监测看 [04](./04-risk-monitoring.md)，历史观点及其形成时间看 [05](./05-current-theses.md)。陪读与论坛材料独立保留观点来源，不自动变成稳定投资纪律。
 
-**2026-10-27结构调整**：原03、08、10内容并入02；原09 OpenAI战略专项按要求删除，不将其内容整体迁移。原有提交仍可通过Git历史追溯；04继续维护监测口径，05保留日期判断。
+| 研究层级 | 文件入口 | 负责内容 |
+| --- | --- | --- |
+| 投资原则 | [01 投资哲学](./01-investment-philosophy.md) | 生存纪律、风险约束、凸性与估值意识 |
+| 技术与产业 | [02 AI及技术革命](./02-ai-development-cycle.md) | AI技术/应用、技术革命史、跨产业比较、商业化、CapEx、估值与信用传播 |
+| 监测与压力测试 | [04 风险监测](./04-risk-monitoring.md) | 事前可观察指标、口径、偿付能力和流动性压力测试 |
+| 历史判断 | [05 阶段性判断版本](./05-current-theses.md) | 判断1—34的日期、竞争性假设及反证条件 |
+| 通用周期 | [06 宏观周期](./06-macro-cycle-framework.md) | 工业化、库存/资本/金融周期与全球反馈 |
+| 书籍陪读 | [06a《周期真实义》](./06a-cycle-true-meaning-chapter-notes.md) | 已读八篇文章的逐篇机制与讨论修正 |
+| 论坛研究 | [07 五道口经济学家论坛](./07-wudaokou-2026-policy-cycle-notes.md) | 17位嘉宾逐人归因、宏观政策假设与综合 |
+| 书籍陪读 | [11《大国大城》](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) | 已读五章、空间集聚及财政/货币制度辨析 |
+| 政策研究 | [12 金融街论坛](./12-financial-street-forum-2026-rates-bonds-dividends.md) | 利率制度、债市流动性工具、国债与低波红利 |
+| 维护规范 | [AGENTS](./AGENTS.md) | 文档归属、事实日期、去重、治理边界 |
+
+**编号说明**：文件编号是历史稳定标识，不代表连续阅读顺序。原03/08/10已合并为02，09已删除；为维护链接不重排其余文件编号。历史提交仍可追溯。
 
 ## 研究更新索引
 
-本表仅保留研究的更新日期、动作与原文入口。专题证据、反例、适用边界和待验证问题以对应正文为准，不在 README 复述。
+本表只记录结构或研究内容的增量。阶段性结论的有效性必须以其原始证据日期和验证状态判断，而不是以README更新日期判断。
 
 | 日期 | 更新内容 | 研究入口 |
 | --- | --- | --- |
+| 2026-10-28 | 全库导航与研究分工、合并残留引用、历史判断版本、信用风险双表口径及政策指标去重 | [02](./02-ai-development-cycle.md)、[04](./04-risk-monitoring.md)、[05](./05-current-theses.md)、[AGENTS](./AGENTS.md) |
 | 2026-10-27 | 合并AI技术、跨产业生命周期、历史技术革命、CapEx与信用研究；删除09 | [02 合并专题](./02-ai-development-cycle.md) |
 | 2026-10-27 | 清理跨文档重复机制、重复监测清单及专题前置摘要；保留历史判断和逐章笔记 | [去重维护规则](./AGENTS.md)、[07](./07-wudaokou-2026-policy-cycle-notes.md)、[11](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
 | 2026-10-27 | 《大国大城》第五章：大城市就业包容性与扩张治理 | [11 第13节](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
@@ -68,7 +73,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 | 2026-10-08 | 跨产业比较并入02；公司战略争论只保留05历史版本 | [02 第8节](./02-ai-development-cycle.md)、[05 判断23—25](./05-current-theses.md) |
 | 2026-10-08 | AI股债、间接杠杆、表外责任与监测 | [02 第6节](./02-ai-development-cycle.md)、[04 N节](./04-risk-monitoring.md) |
 
-**阅读分工**：01为稳定投资纪律；02统一AI技术、资本与跨技术/产业比较；04管指标和压力测试；05管历史判断；06、06a管宏观框架与逐章笔记；07、11、12保留独立专题。已删除的09不再维护。规则见 [AGENTS.md](./AGENTS.md)。
+各文件内容归属及更新规范以 [AGENTS.md](./AGENTS.md) 为准；README只提供导航，不重复论文式研究结论。
 
 ## 总体投资路径
 
