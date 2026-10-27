@@ -53,14 +53,13 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 - [12-financial-street-forum-2026-rates-bonds-dividends.md](./12-financial-street-forum-2026-rates-bonds-dividends.md)：2026金融街论坛、隔夜利率走廊、SLF/BNSF、国债收益率及低波红利研究
 - [AGENTS.md](./AGENTS.md)：以后由 Codex/GPT 维护本目录时遵循的规则
 
-
 ## 研究更新索引
 
 本表仅保留研究的更新日期、动作与原文入口。专题证据、反例、适用边界和待验证问题以对应正文为准，不在 README 复述。
 
 | 日期 | 更新内容 | 研究入口 |
 | --- | --- | --- |
-| 2026-10-27 | 清理跨文档重复机制、重复监测清单及专题前置摘要；保留历史判断和逐章笔记 | [01—06](./01-investment-philosophy.md)、[07](./07-wudaokou-2026-policy-cycle-notes.md)、[11](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
+| 2026-10-27 | 清理跨文档重复机制、重复监测清单及专题前置摘要；保留历史判断和逐章笔记 | [去重维护规则](./AGENTS.md)、[07](./07-wudaokou-2026-policy-cycle-notes.md)、[11](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
 | 2026-10-27 | 《大国大城》第五章：大城市就业包容性与扩张治理 | [11 第13节](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
 | 2026-10-26 | 金融街论坛：政策利率、国债与红利资产机制 | [12 专题](./12-financial-street-forum-2026-rates-bonds-dividends.md)、[04 O节](./04-risk-monitoring.md) |
 | 2026-10-20 | 《周期真实义》已读八篇按阅读顺序归档；通用周期机制独立维护 | [06a 逐章](./06a-cycle-true-meaning-chapter-notes.md)、[06 框架](./06-macro-cycle-framework.md) |
@@ -71,7 +70,6 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 | 2026-10-08 | 股权、债务、间接杠杆、表外责任和D1/D2/D3指标 | [03 第16—18节](./03-ai-financial-cycle.md)、[04 N节](./04-risk-monitoring.md) |
 
 **阅读分工**：01 为稳定投资纪律；02 为 AI 技术与应用；03 为 AI 资本开支及信用传导；04 为统一指标和压力测试；05 只记录带日期的判断快照；06 为可迁移宏观机制，06a 为《周期真实义》逐篇笔记；07、11、12 保留各自来源和具体情境；08—10 分别讨论产业组织、企业战略和跨技术革命的商业化历史。维护细则见 [AGENTS.md](./AGENTS.md)。
-
 
 ## 总体投资路径
 
