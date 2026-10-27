@@ -38,7 +38,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 ## 文件索引
 
-**使用路径**：先阅读 [01 投资哲学](./01-investment-philosophy.md) 与 [06 宏观机制](./06-macro-cycle-framework.md)，明确分析目标、经济反馈和永久退出风险；研究AI可直接看 [02](./02-ai-development-cycle.md)，对应数据监测看 [04](./04-risk-monitoring.md)，历史观点及其形成时间看 [05](./05-current-theses.md)。陪读与论坛材料独立保留观点来源，不自动变成稳定投资纪律。
+**使用路径**：先阅读 [01 投资哲学](./01-investment-philosophy.md) 明确风险与生存纪律；研究工业化和宏观经济时，从 [06a《周期真实义》八篇笔记及跨篇通用研究框架](./06a-cycle-true-meaning-chapter-notes.md)出发，理解一般研究方法的来源，再阅读 [06 书外金融周期扩展](./06-macro-cycle-framework.md)。研究AI见 [02](./02-ai-development-cycle.md)，风险指标见 [04](./04-risk-monitoring.md)，各日期的研究判断见 [05](./05-current-theses.md)。陪读与论坛研究均须保留来源，不自动成为投资纪律。
 
 | 研究层级 | 文件入口 | 负责内容 |
 | --- | --- | --- |
@@ -46,8 +46,8 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 | 技术与产业 | [02 AI及技术革命](./02-ai-development-cycle.md) | AI技术/应用、技术革命史、跨产业比较、商业化、CapEx、估值与信用传播 |
 | 监测与压力测试 | [04 风险监测](./04-risk-monitoring.md) | 事前可观察指标、口径、偿付能力和流动性压力测试 |
 | 历史判断 | [05 阶段性判断版本](./05-current-theses.md) | 判断1—34的日期、竞争性假设及反证条件 |
-| 通用周期 | [06 宏观周期](./06-macro-cycle-framework.md) | 工业化、库存/资本/金融周期与全球反馈 |
-| 书籍陪读 | [06a《周期真实义》](./06a-cycle-true-meaning-chapter-notes.md) | 已读八篇文章的逐篇机制与讨论修正 |
+| 书籍陪读与通用经济研究 | [06a《周期真实义》](./06a-cycle-true-meaning-chapter-notes.md) | 八篇已读文章逐篇复盘，以及从阅读中提炼的结构、资本、库存、利润与全球经济通用分析框架 |
+| 书外金融研究延伸 | [06 金融周期与资产负债表风险](./06-macro-cycle-framework.md) | 独立扩展的金融周期脆弱性、危机触发、政策救助、股权债权风险传染 |
 | 论坛研究 | [07 五道口经济学家论坛](./07-wudaokou-2026-policy-cycle-notes.md) | 17位嘉宾逐人归因、宏观政策假设与综合 |
 | 书籍陪读 | [11《大国大城》](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) | 已读五章、空间集聚及财政/货币制度辨析 |
 | 政策研究 | [12 金融街论坛](./12-financial-street-forum-2026-rates-bonds-dividends.md) | 利率制度、债市流动性工具、国债与低波红利 |
@@ -61,12 +61,13 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 | 日期 | 更新内容 | 研究入口 |
 | --- | --- | --- |
+| 2026-10-28 | 《周期真实义》来源梳理：06a增加跨篇通用经济框架；06聚焦书外金融周期，修正全库归属与引用 | [06a](./06a-cycle-true-meaning-chapter-notes.md)、[06](./06-macro-cycle-framework.md)、[AGENTS](./AGENTS.md) |
 | 2026-10-28 | 全库导航与研究分工、合并残留引用、历史判断版本、信用风险双表口径及政策指标去重 | [02](./02-ai-development-cycle.md)、[04](./04-risk-monitoring.md)、[05](./05-current-theses.md)、[AGENTS](./AGENTS.md) |
 | 2026-10-27 | 合并AI技术、跨产业生命周期、历史技术革命、CapEx与信用研究；删除09 | [02 合并专题](./02-ai-development-cycle.md) |
 | 2026-10-27 | 清理跨文档重复机制、重复监测清单及专题前置摘要；保留历史判断和逐章笔记 | [去重维护规则](./AGENTS.md)、[07](./07-wudaokou-2026-policy-cycle-notes.md)、[11](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
 | 2026-10-27 | 《大国大城》第五章：大城市就业包容性与扩张治理 | [11 第13节](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
 | 2026-10-26 | 金融街论坛：政策利率、国债与红利资产机制 | [12 专题](./12-financial-street-forum-2026-rates-bonds-dividends.md)、[04 O节](./04-risk-monitoring.md) |
-| 2026-10-20 | 《周期真实义》已读八篇按阅读顺序归档；通用周期机制独立维护 | [06a 逐章](./06a-cycle-true-meaning-chapter-notes.md)、[06 框架](./06-macro-cycle-framework.md) |
+| 2026-10-20 | 《周期真实义》八篇按阅读顺序归档（当时跨篇框架另在06；2026-10-28已按来源归并至06a） | [06a 逐章与跨篇框架](./06a-cycle-true-meaning-chapter-notes.md) |
 | 2026-10-20 | 《大国大城》专题与主权债务制度辨析启动 | [11 专题](./11-spatial-economics-regional-imbalances-and-sovereign-debt.md) |
 | 2026-10-19 | 五道口论坛17位已讨论嘉宾完成逐人复盘和横向综合 | [07 第3、9节](./07-wudaokou-2026-policy-cycle-notes.md) |
 | 2026-10-18 | 技术革命商业化、股市价格与AI阶段复核（原10并入02） | [02 第2、7节](./02-ai-development-cycle.md)、[05 判断31](./05-current-theses.md) |
