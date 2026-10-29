@@ -51,9 +51,9 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 | 07 | [清华五道口论坛（2026）：宏观政策与债务研究](./07-wudaokou-forum-macro-policy-2026.md) | 17位嘉宾发言讨论、综合及宏观政策假设 |
 | 08 | [《大国大城》陪读：空间经济与主权债务](./08-great-cities-spatial-economics-and-debt.md) | 陪读已结项（已读前七章，后两章未读）；空间集聚、人口迁移、城市治理与地方财政 |
 | 09 | [金融街论坛（2026）：利率、债券与红利资产](./09-financial-street-forum-rates-bonds-dividends-2026.md) | 政策利率、流动性工具、国债与低波红利 |
-| 10 | [《黑天鹅》陪读：逐章阅读优先级与不确定性研究](./10-black-swan-reading-plan-and-uncertainty.md) | 18章精读／选读／略读安排、阅读状态及后续章节笔记入口 |
+| 10 | [《黑天鹅》陪读：逐章阅读优先级与不确定性研究](./10-black-swan-reading-plan-and-uncertainty.md) | 序言已读并完成讨论复盘；正文18章精读／选读／略读安排与后续笔记入口 |
 
-**推荐阅读路径**：原则[01](./01-investment-philosophy-and-risk-principles.md) → 经济机制[02](./02-cycle-reading-and-economic-research-framework.md) → 金融风险[03](./03-financial-cycles-and-balance-sheet-risks.md) → AI与产业[04](./04-ai-technology-commercialization-and-capital-cycles.md) → 可观测指标[05](./05-risk-monitoring-and-stress-testing.md) → 历史判断[06](./06-dated-investment-research-theses.md)；07—10按研究专题查阅（10为《黑天鹅》阅读计划及后续陪读入口）。
+**推荐阅读路径**：原则[01](./01-investment-philosophy-and-risk-principles.md) → 经济机制[02](./02-cycle-reading-and-economic-research-framework.md) → 金融风险[03](./03-financial-cycles-and-balance-sheet-risks.md) → AI与产业[04](./04-ai-technology-commercialization-and-capital-cycles.md) → 可观测指标[05](./05-risk-monitoring-and-stress-testing.md) → 历史判断[06](./06-dated-investment-research-theses.md)；07—10按研究专题查阅（10包含《黑天鹅》已读序言复盘及正文阅读计划）。
 
 **重编号对照（2026-10-28）**：旧01→新01，旧06a→新02，旧06→新03，旧02→新04，旧04→新05，旧05→新06，旧07→新07，旧11→新08，旧12→新09。2026-10-27以前删除的**旧09 OpenAI公司战略专题**不是现在的新09；旧03/08/10在AI合并前的文件亦不等于现在的03/08。旧文件名的历史来源见Git提交记录。
 
@@ -65,6 +65,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 | 日期 | 更新内容 | 研究入口 |
 | --- | --- | --- |
+| 2026-10-29 | 《黑天鹅》序言已读：历史跳跃与事后解释、结构性脆弱性、历史机制识别边界及风险管理价值；正文各章仍未读 | [10 第八节](./10-black-swan-reading-plan-and-uncertainty.md#八2026-10-29序言复盘从历史不可预测性到风险管理) |
 | 2026-10-29 | 新增《黑天鹅》18章精读、选读、略读分级及序言、后记安排；明确为阅读计划而非已读总结 | [10《黑天鹅》陪读](./10-black-swan-reading-plan-and-uncertainty.md) |
 | 2026-10-29 | 《大国大城》陪读正式结项：已读前七章形成最终机制总结，第八、九章未读；不再继续逐章精读 | [08 第16节](./08-great-cities-spatial-economics-and-debt.md#16-2026-10-29已读七章的最终综合总结与陪读结项) |
 | 2026-10-29 | 《大国大城》第七章与阶段性收束：外来人口的社会收益和财政成本、宜居与土地环境约束；已读七章，暂不继续逐章精读 | [08 第15—16节](./08-great-cities-spatial-economics-and-debt.md#15-2026-10-29第七章城市化之辩外来人口与宜居城市) |
