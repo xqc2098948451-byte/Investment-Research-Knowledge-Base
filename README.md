@@ -49,7 +49,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 | 05 | [风险监测指标与压力测试](./05-risk-monitoring-and-stress-testing.md) | 事前可观察指标、信用压力、流动性与风险验证 |
 | 06 | [投资研究判断：历史版本与待验证假设](./06-dated-investment-research-theses.md) | 34条原始判断及形成日期、反证条件与修订 |
 | 07 | [清华五道口论坛（2026）：宏观政策与债务研究](./07-wudaokou-forum-macro-policy-2026.md) | 17位嘉宾发言讨论、综合及宏观政策假设 |
-| 08 | [《大国大城》陪读：空间经济与主权债务](./08-great-cities-spatial-economics-and-debt.md) | 五章阅读、集聚、空间配置、区域财政与债务边界 |
+| 08 | [《大国大城》陪读：空间经济与主权债务](./08-great-cities-spatial-economics-and-debt.md) | 六章阅读、集聚、空间配置、城市国际比较、区域财政与债务边界 |
 | 09 | [金融街论坛（2026）：利率、债券与红利资产](./09-financial-street-forum-rates-bonds-dividends-2026.md) | 政策利率、流动性工具、国债与低波红利 |
 
 **推荐阅读路径**：原则[01](./01-investment-philosophy-and-risk-principles.md) → 经济机制[02](./02-cycle-reading-and-economic-research-framework.md) → 金融风险[03](./03-financial-cycles-and-balance-sheet-risks.md) → AI与产业[04](./04-ai-technology-commercialization-and-capital-cycles.md) → 可观测指标[05](./05-risk-monitoring-and-stress-testing.md) → 历史判断[06](./06-dated-investment-research-theses.md)；07—09按研究专题查阅。
@@ -64,6 +64,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 | 日期 | 更新内容 | 研究入口 |
 | --- | --- | --- |
+| 2026-10-29 | 《大国大城》第六章：全球城市比较、东京与上海及城市规模推断的适用边界 | [08 第14节](./08-great-cities-spatial-economics-and-debt.md#14-2026-10-29第六章全球视野下的大城市国际比较与上海发展) |
 | 2026-10-28 | 九篇研究文章统一重命名与编号为01—09，并更新所有引用 | [文章目录](./README.md)、[维护规则](./AGENTS.md) |
 | 2026-10-28 | 《周期真实义》来源梳理：旧06a（现02）增加跨篇框架；旧06（现03）聚焦书外金融周期 | [02](./02-cycle-reading-and-economic-research-framework.md)、[03](./03-financial-cycles-and-balance-sheet-risks.md)、[AGENTS](./AGENTS.md) |
 | 2026-10-28 | 全库导航与研究分工、合并残留引用、历史判断版本、信用风险双表口径及政策指标去重 | [04](./04-ai-technology-commercialization-and-capital-cycles.md)、[05](./05-risk-monitoring-and-stress-testing.md)、[06](./06-dated-investment-research-theses.md)、[AGENTS](./AGENTS.md) |
