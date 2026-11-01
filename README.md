@@ -51,9 +51,9 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 | 07 | [清华五道口论坛（2026）：宏观政策与债务研究](./07-wudaokou-forum-macro-policy-2026.md) | 17位嘉宾发言讨论、综合及宏观政策假设 |
 | 08 | [《大国大城》陪读：空间经济与主权债务](./08-great-cities-spatial-economics-and-debt.md) | 陪读已结项（已读前七章，后两章未读）；空间集聚、人口迁移、城市治理与地方财政 |
 | 09 | [金融街论坛（2026）：利率、债券与红利资产](./09-financial-street-forum-rates-bonds-dividends-2026.md) | 政策利率、流动性工具、国债与低波红利 |
-| 10 | [《黑天鹅》陪读：逐章阅读优先级与不确定性研究](./10-black-swan-reading-plan-and-uncertainty.md) | 序言及第1—4章已读、完成复盘；第4章火鸡问题与历史归纳边界；第5—18章阅读安排 |
+| 10 | [《黑天鹅》陪读：逐章阅读优先级与不确定性研究](./10-black-swan-reading-plan-and-uncertainty.md) | 序言及第1—5章已读、完成复盘；第五章证实偏差与证据权衡；第6—18章阅读安排 |
 
-**推荐阅读路径**：原则[01](./01-investment-philosophy-and-risk-principles.md) → 经济机制[02](./02-cycle-reading-and-economic-research-framework.md) → 金融风险[03](./03-financial-cycles-and-balance-sheet-risks.md) → AI与产业[04](./04-ai-technology-commercialization-and-capital-cycles.md) → 可观测指标[05](./05-risk-monitoring-and-stress-testing.md) → 历史判断[06](./06-dated-investment-research-theses.md)；07—10按研究专题查阅（10包含《黑天鹅》已读序言、第1—4章复盘及第5—18章阅读计划）。
+**推荐阅读路径**：原则[01](./01-investment-philosophy-and-risk-principles.md) → 经济机制[02](./02-cycle-reading-and-economic-research-framework.md) → 金融风险[03](./03-financial-cycles-and-balance-sheet-risks.md) → AI与产业[04](./04-ai-technology-commercialization-and-capital-cycles.md) → 可观测指标[05](./05-risk-monitoring-and-stress-testing.md) → 历史判断[06](./06-dated-investment-research-theses.md)；07—10按研究专题查阅（10包含《黑天鹅》已读序言、第1—5章复盘及第6—18章阅读计划）。
 
 **重编号对照（2026-10-28）**：旧01→新01，旧06a→新02，旧06→新03，旧02→新04，旧04→新05，旧05→新06，旧07→新07，旧11→新08，旧12→新09。2026-10-27以前删除的**旧09 OpenAI公司战略专题**不是现在的新09；旧03/08/10在AI合并前的文件亦不等于现在的03/08。旧文件名的历史来源见Git提交记录。
 
@@ -65,6 +65,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 | 日期 | 更新内容 | 研究入口 |
 | --- | --- | --- |
+| 2026-11-01 | 《黑天鹅》第五章已读：心理学证据与证实偏差、反例的评价尺度、证伪意识与证据评价能力 | [10 第十三节](./10-black-swan-reading-plan-and-uncertainty.md#十三2026-11-01第五章不能只靠过去的经验来判断证实偏差与证据权衡已读复盘) |
 | 2026-11-01 | 《黑天鹅》第四章已读：火鸡归纳问题、历史证据支持范围、扩大样本与识别结构性风险的独立讨论 | [10 第十二节](./10-black-swan-reading-plan-and-uncertainty.md#十二2026-11-01第四章1001天如何避免成为失败者火鸡问题与历史证据边界已读复盘) |
 | 2026-10-29 | 《黑天鹅》第三章《极端斯坦与平均斯坦》已读：两种随机世界的定义、极端值影响与统计适用边界 | [10 第十一节](./10-black-swan-reading-plan-and-uncertainty.md#十一2026-10-29第三章极端斯坦与平均斯坦定义特点及统计含义已读复盘) |
 | 2026-10-29 | 《黑天鹅》第二章《出版业中的黑天鹅》已读、略读完成：作家成功的案例与事后解释的关系 | [10 第十节](./10-black-swan-reading-plan-and-uncertainty.md#十2026-10-29第二章出版业中的黑天鹅作家成功故事与事后解释) |
