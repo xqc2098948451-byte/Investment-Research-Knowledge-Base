@@ -1,17 +1,17 @@
-# 研究跟踪、压力测试与历史判断
+# 专题风险监测与压力测试
 
-这里是**研究证据的工作台和判断档案**，不是另一个独立宏观或产业模型。05和06职责互补：**05提供可追溯的观察与测试方法，06负责研究结论、反证及版本**。
+当前维护唯一的[风险监测与压力测试研究](./05-risk-monitoring-and-stress-testing.md)，用于记录**有效指标、证据口径、实际数据缺口与压力情景**，不是实时交易建议。
 
-| 阅读目的 | 阅读入口 | 主要内容 |
-| --- | --- | --- |
-| 要核对什么风险、数据是否可得？ | [05｜监测矩阵与指标定义](./05-risk-monitoring-and-stress-testing.md#二核心指标监测矩阵观察什么为何重要如何反证) | 指标用途、可观察代理、反例、A—P历史指标条目 |
-| 如何测试项目、资金链与金融机构传染？ | [05｜压力测试方法](./05-risk-monitoring-and-stress-testing.md#四压力测试程序覆盖冲击三张表传播局限) | 偿付能力、逐期流动性、机构网络三张表及假定情景；不等于已执行的定量测试 |
-| 以前提出过哪些判断？ | [06｜研究命题群](./06-dated-investment-research-theses.md#二研究命题群以因果问题连接不同历史判断) | 按产业、宏观、金融系统、金融资产检索历史假设 |
-| 哪些观点后续已被修订？ | [06｜修订、争议与边界](./06-dated-investment-research-theses.md#四已经能够明确的修订冲突与研究边界) | 竞争性假设、旧指标公式修正、与原始专题的对应 |
-| 查原始记录及版本 | [06｜完整42条历史判断](./06-dated-investment-research-theses.md#附录42条历史研究判断与原始讨论按形成日期保留) | 形成日期、当时论证、原编号与历史反证 |
+| 研究任务 | 直达正文 |
+| --- | --- |
+| 查看监测对象与数据状态 | [研究任务及数据范围](./05-risk-monitoring-and-stress-testing.md#一监测问题及现有资料状态) |
+| 查看产业兑现、现金与流动性指标 | [核心指标和反证](./05-risk-monitoring-and-stress-testing.md#二核心指标口径与反证) |
+| 核对D1、D2、D3和DSCR | [专项融资指标](./05-risk-monitoring-and-stress-testing.md#21-专项融资指标定义与使用边界) |
+| 查看机构信用与流动性压力测试 | [测试和损失承担](./05-risk-monitoring-and-stress-testing.md#三压力测试偿付能力资金期限与传染网络) |
+| 查看中国债市与红利监测 | [政策及资产指标](./05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) |
 
-**如何更新**：发现新指标先写05（真实观察期、发布日期、来源、统计口径、可比基线和缺失情况）；若新证据影响某一历史判断，再在06原ID后增加有日期的复核记录。**没有数据就注明不可测；不能根据模板自行填写当前风险等级**。
+**研究联动**：文章开头的联动窗口连接到[AI产业](../industry/04-ai-technology-commercialization-and-capital-cycles.md#4-ai与互联网资本开支产业价值迁移及错配)、[金融系统](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播)、[金融资产](../asset-markets/asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益)等现存正文，点击直达对应机制。
 
-文档开头的主图表示材料覆盖范围，接口图指向[产业](../industry/README.md)、[金融系统](../financial-system/README.md)、[宏观](../macro/README.md)和[金融资产](../asset-markets/README.md)，**不是经济因果关系已验证的结论**。
+**维护方式**：不保留旧判断的独立档案、迁移导航或多份旧指标附件。现有研究结论留在各专题中，历史由Git提供。
 
-[返回研究目录](../README.md) · [AI维护规范](../../AGENTS.md)
+[返回研究目录](../README.md) · [AI维护规则](../../AGENTS.md)
