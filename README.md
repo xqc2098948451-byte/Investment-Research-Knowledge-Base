@@ -44,10 +44,10 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 | --- | --- | --- |
 | 01 | [投资哲学与风险纪律](./01-investment-philosophy-and-risk-principles.md) | 投资原则、资本生存、估值与杠杆纪律 |
 | 02 | [《周期真实义》陪读与通用经济分析框架](./02-cycle-reading-and-economic-research-framework.md) | 已读八篇、工业化/资本/库存/利润与全球经济框架 |
-| 03 | [金融周期与资产负债表风险](./03-financial-cycles-and-balance-sheet-risks.md) | 长期脆弱性、危机触发、政策救助、股权债权传播 |
-| 04 | [技术革命与AI产业商业化、资本周期](./04-ai-technology-commercialization-and-capital-cycles.md) | AI、历史技术革命、跨产业比较、CapEx、估值与融资 |
-| 05 | [风险监测指标与压力测试](./05-risk-monitoring-and-stress-testing.md) | 事前可观察指标、信用压力、流动性与风险验证 |
-| 06 | [投资研究判断：历史版本与待验证假设](./06-dated-investment-research-theses.md) | 34条原始判断及形成日期、反证条件与修订 |
+| 03 | [金融周期与资产负债表风险](./03-financial-cycles-and-balance-sheet-risks.md) | 金融风险传播、再通胀/汇率、名义增长与主权债务动态 |
+| 04 | [技术革命与AI产业商业化、资本周期](./04-ai-technology-commercialization-and-capital-cycles.md) | AI商业化、基础设施融资、企业现金流与估值/信用风险 |
+| 05 | [风险监测指标与压力测试](./05-risk-monitoring-and-stress-testing.md) | 股权持仓与杠杆、项目进度、偿债压力和财政传导的前瞻指标 |
+| 06 | [投资研究判断：历史版本与待验证假设](./06-dated-investment-research-theses.md) | 42条按日期保存的历史判断、反证条件与修订 |
 | 07 | [清华五道口论坛（2026）：宏观政策与债务研究](./07-wudaokou-forum-macro-policy-2026.md) | 17位嘉宾发言讨论、综合及宏观政策假设 |
 | 08 | [《大国大城》陪读：空间经济与主权债务](./08-great-cities-spatial-economics-and-debt.md) | 陪读已结项（已读前七章，后两章未读）；空间集聚、人口迁移、城市治理与地方财政 |
 | 09 | [金融街论坛（2026）：利率、债券与红利资产](./09-financial-street-forum-rates-bonds-dividends-2026.md) | 政策利率、流动性工具、国债与低波红利 |
@@ -65,6 +65,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 | 日期 | 更新内容 | 研究入口 |
 | --- | --- | --- |
+| 2026-11-11 | 宏观再通胀/人民币汇率/美国主权债务与AI投资泡沫研究串联；区分股权集中、OCF/FCF/CapEx、主动减投与债权违约路径，补充2026财报核验和判断35—42 | [03 名义债务与汇率](./03-financial-cycles-and-balance-sheet-risks.md)、[04 AI融资与现金流](./04-ai-technology-commercialization-and-capital-cycles.md)、[05 P节联合监测](./05-risk-monitoring-and-stress-testing.md)、[06 判断35—42](./06-dated-investment-research-theses.md) |
 | 2026-11-01 | 《黑天鹅》第五章已读：心理学证据与证实偏差、反例的评价尺度、证伪意识与证据评价能力 | [10 第十三节](./10-black-swan-reading-plan-and-uncertainty.md#十三2026-11-01第五章不能只靠过去的经验来判断证实偏差与证据权衡已读复盘) |
 | 2026-11-01 | 《黑天鹅》第四章已读：火鸡归纳问题、历史证据支持范围、扩大样本与识别结构性风险的独立讨论 | [10 第十二节](./10-black-swan-reading-plan-and-uncertainty.md#十二2026-11-01第四章1001天如何避免成为失败者火鸡问题与历史证据边界已读复盘) |
 | 2026-10-29 | 《黑天鹅》第三章《极端斯坦与平均斯坦》已读：两种随机世界的定义、极端值影响与统计适用边界 | [10 第十一节](./10-black-swan-reading-plan-and-uncertainty.md#十一2026-10-29第三章极端斯坦与平均斯坦定义特点及统计含义已读复盘) |
