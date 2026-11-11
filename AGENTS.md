@@ -125,7 +125,9 @@ reading的主要用途是**读者以后重看笔记时，通过熟悉的概念�
 - 02书籍导出的经济分析框架来源仍在02的已读跨篇区域；03金融危机与债务机制属于独立研究，不能写成周金涛原文。
 - [04产业](./research/industry/04-ai-technology-commercialization-and-capital-cycles.md)研究AI商业化和资本周期；[金融资产](./research/asset-markets/asset-markets-and-pricing-research.md)专门研究债券、行业指数及ETF的价格/回报；[tracking/05](./research/tracking/05-risk-monitoring-and-stress-testing.md)存专项指标，[tracking/06](./research/tracking/06-dated-investment-research-theses.md)存日期判断；[system](./system/README.md)只放跨情境研究方法和条件性机制。**国别宏观必须分别写**，跨境变量由[global](./research/global/README.md)链接，不复制全文。
 - 股权损失、债权减值和银行/非银信用收缩分开核验；损失吸收、现金偿债、机构网络不能机械相加。缺全行业股债融资口径时写“不可测”，不可用单笔案例估总体。
-- 06（现research目录）已经记录的42条历史判断必须保留形成日期与争议；新证据改变结论时添加修订关系，不把旧快照当作通用经济规律或今日评级。
+- [tracking/05](./research/tracking/05-risk-monitoring-and-stress-testing.md)是**指标定义、可得数据、压力情景与缺口**：每次观察注明实际数据期、披露日、来源、比较口径、发布频率、缺失和不能据此推断的事项；**不能用叙事指标或未经校准的多个信号推算危机概率**。
+- [tracking/06](./research/tracking/06-dated-investment-research-theses.md)是**研究判断登记与修订史**：原42条判断保留日期、来源身份和争议，新增证据时按原ID补充支持、削弱、限缩或撤回及竞争解释，不把旧快照当作通用规律或今日评级。05、06之间只用编号和链接衔接，不复制全部结论。
+- 压力测试分开**经济损失吸收、逐期现金偿付与金融网络传染**；情景假设不是概率预测，缺少可比合同和机构数据时只能称定性推演，不能把不同主体的股权、流动性和未来现金流相加。
 
 ## 6. Git提交前的检查
 
