@@ -1,6 +1,6 @@
 # AGENTS｜投资研究知识库维护规则
 
-> 修订日期：2026-11-11。适用仓库：Investment-Research-Knowledge-Base。该仓库独立演进，**不是自动交易授权、产品需求基线或资产配置指令**。
+> 修订日期：2026-11-11。**AI为主要写入/维护者，人类主要阅读、提出意见和辅助编辑**。本仓库独立演进，不是自动交易授权、产品需求基线或资产配置指令。
 
 ## 1. 何时可以写入、怎样保持独立判断
 
@@ -22,8 +22,22 @@
 
 - reading：[02《周期真实义》八篇已读](./reading/02-cycle-reading-and-economic-research-framework.md)、[08《大国大城》前七章读完且本轮结项](./reading/08-great-cities-spatial-economics-and-debt.md)（第8—9章未读）、[10《黑天鹅》序言及第1—5章](./reading/10-black-swan-reading-plan-and-uncertainty.md)（6—18章仍是计划）。
 - research：[03金融周期](./research/03-financial-cycles-and-balance-sheet-risks.md)、[04 AI资本周期](./research/04-ai-technology-commercialization-and-capital-cycles.md)、[05特定时期风险监测](./research/05-risk-monitoring-and-stress-testing.md)、[06带日期研究判断](./research/06-dated-investment-research-theses.md)、[07五道口论坛](./research/07-wudaokou-forum-macro-policy-2026.md)、[09金融街论坛](./research/09-financial-street-forum-rates-bonds-dividends-2026.md)。
-- system：[经济研究方法](./system/economic-research-methods.md)、[经济运行机制](./system/economic-mechanisms.md)、[金融风险分析方法](./system/financial-risk-methods.md)、[01投资哲学与风险纪律](./system/01-investment-philosophy-and-risk-principles.md)。原system/05、06仅保留迁移入口。
-- 根目录原01—10文件是兼容迁移入口；**唯一维护正文在新路径**。迁移前的旧目录和更新记录保存在[历史档案](./system/REPOSITORY_HISTORY.md)。新增文件名称不必受原01—10编号约束；未经必要不要反复改名。
+- system：[经济研究方法](./system/economic-research-methods.md)、[经济运行机制](./system/economic-mechanisms.md)、[金融风险分析方法](./system/financial-risk-methods.md)、[01投资哲学与风险纪律](./system/01-investment-philosophy-and-risk-principles.md)。
+- **根目录仅维护README和AGENTS；正文只允许位于reading、research、system。** 既有编号属于稳定文件名，不要求按编号阅读；新文章使用有辨识度的路径，不另建旧路径别名或同义正文副本。历史版本由Git提交记录保存。
+
+## 2.2 AI写入协议（供自动执行）
+
+**目标是正文利于人阅读、写入过程便于AI可靠维护**。默认保持标准Markdown，不强制为每段添加机器字段或生成长篇历史日志。
+
+1. **先定位，后写入**：阅读本文件、根README及目标目录README；检索目标文章与已有问题编号，选择唯一正文位置，避免重复总结。
+2. **判断新增信息的类型**：已读内容和记忆线索进reading；当期现象、财报、政策、监测指标和带日期观点进research；跨情境方法/条件性机制进system。
+3. **最小充分修改**：尽量只编辑与新证据有关的小节，保留人工改动、原作者归因和已确认阅读状态。新证据与旧判断矛盾时记录“何时、为什么修正”，不无痕覆盖历史观点。
+4. **事实与结论可追溯**：注明事实的观察期、公布日、来源、统计口径；区分事实、逻辑推论、未经验证假设及替代解释。引用来源时指向真正的原文件/官方资料，不杜撰。
+5. **人类阅读优先**：标题写自然语言，开头交代研究范围、日期与状态；使用简短段落、必要表格及有限图表；不要为了AI索引而让人先学习复杂编号。
+6. **只有导航变化才改索引**：文件新增、删除、改名、阅读状态或分类变化时更新相应目录README与根README；普通内容修订不制造目录更新噪声。
+7. **提交前验证**：检查相对路径、标题锚点、Mermaid、代码围栏，确认未删除已读讨论与历史观点；重要重构使用PR，提交成功后给出Git链接。
+
+**人工编辑优先**：当读者直接修改正文或明确纠正内容时，AI须先读取最新版本并尊重修改，不能为了统一模板覆盖更正。研究的原创观点仍必须按来源归因。
 
 ## 3. 陪读写作结构：记忆线索优先
 
@@ -79,7 +93,7 @@ reading的主要用途是**读者以后重看笔记时，通过熟悉的概念�
 
 1. 用户确有写入授权；读取main与AGENTS及目标文章的最新版本，避免覆盖并行变更。
 2. 选择reading/research/system，核对书籍已读进度、研究的来源归因和证据时间。
-3. 检查全部相对路径、旧兼容入口、Markdown标题和Mermaid代码块；核对目录和章节实际次序，避免链接失效。
+3. 检查全部相对文件链接、Markdown标题锚点、表格和Mermaid代码围栏；不要新增旧式跳转文件或没有正文的迁移页面。
 4. 重要重排优先在独立分支审阅、PR合并；一般新增记录按授权提交。附变更摘要和commit/PR链接，失败不得声称已保存。
 5. 不在研究仓库里擅自修改产品基线、仓位、期限限制、风险阈值或交易规则。
 
