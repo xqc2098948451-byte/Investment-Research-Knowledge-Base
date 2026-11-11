@@ -43,6 +43,18 @@ flowchart LR
 
 入口：[AI产业](../industry/04-ai-technology-commercialization-and-capital-cycles.md) · [金融系统](../financial-system/03-financial-cycles-and-balance-sheet-risks.md) · [中国宏观](../macro/china/china-macro-conditions-2026.md) · [美国宏观](../macro/united-states/us-fiscal-debt-and-ai-2026.md) · [金融资产](../asset-markets/asset-markets-and-pricing-research.md) · [指标监测](./05-risk-monitoring-and-stress-testing.md)。**每条判断仍须按实际形成日期和当时可用数据理解**。
 
+## 按研究对象检索（历史判断可以跨层引用）
+
+| 想查什么 | 判断编号（主题交叉，非互斥归类） | 对应的当前研究 |
+| --- | --- | --- |
+| 产业与AI商业化 | 1—7、13、17、19、23—25、28、31、38、40、41 | [产业研究](../industry/04-ai-technology-commercialization-and-capital-cycles.md) |
+| 宏观、财政与跨境环境 | 9、11、12、14、18、35—38 | [国别宏观](../macro/README.md)及[国际经济](../global/README.md) |
+| 融资、信用与金融系统 | 8、15、16、18、26—30、33、39、41、42 | [金融系统](../financial-system/README.md) |
+| 资产价格、政策与股债风险 | 2、10、13、32—34、39、42 | [金融资产](../asset-markets/README.md) |
+| 产业横向反例 | 20—22 | [产业研究](../industry/README.md) |
+
+**阅读规则**：以下42条依形成日期顺序保留，不按主题改写原编号；目录中的“宏观、产业、金融系统、金融资产”只是快速检索。**旧判断可以继续供反证，但没有因今天被重新归类而变成已证实结论或最新评级。** 本文不复制各专题的研究数据。
+
 ## 版本索引（按形成日期）
 
 | 形成时间 | 判断编号 | 主题及入口 |
@@ -57,7 +69,7 @@ flowchart LR
 
 **阅读方法**：AI机制见 [04](../industry/04-ai-technology-commercialization-and-capital-cycles.md)；从《周期真实义》陪读提炼的一般经济分析步骤见 [02跨篇提炼](../../reading/02-cycle-reading-and-economic-research-framework.md)；金融危机的后续独立扩展见 [03](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)。可观察指标见 [05](./05-risk-monitoring-and-stress-testing.md)。编号不代表2026-10-28重新验证；判断23—25仅为历史竞争性假设，原编号09的OpenAI公司战略专题已删除（现09为金融街论坛研究）。
 
-## 当前核心判断
+## 初期判断归档（研究形成时的判断，不是实时评级）
 
 ### 判断 1：AI 是真实产业革命
 AI 长期生产力价值很可能显著，但当前市场可能存在对兑现速度和规模的过度预期。
@@ -150,7 +162,7 @@ AI → 生产率提高 → 潜在增长提高
 
 本期关注的终端AI付费、应用收入、云厂商CapEx、GPU利用率、私募融资、项目杠杆及金融传染等问题，已集中为 [05 A—I、K—N节的监测口径](./05-risk-monitoring-and-stress-testing.md)。基础设施调整后的应用价值迁移见 [04 第4节](../industry/04-ai-technology-commercialization-and-capital-cycles.md)，宏观生产率与债务假设见 [04 第7节](../industry/04-ai-technology-commercialization-and-capital-cycles.md)。**原始问题属于本日研究基线，后续直接在相应专题维护指标，避免复制清单。**
 
-## 当前策略思想
+## 当时的策略思想（仅保留历史讨论，不是交易指令）
 
 本期行动取向是**不依赖预测崩盘时点、避免高杠杆强制卖出、保留流动性、对高凸性机会控制损失上限**。作为阶段性快照保留；完整的稳定投资纪律见 [01 第5、8—11节](../../system/01-investment-philosophy-and-risk-principles.md)，情景与监测的对应关系见 [05 J节](./05-risk-monitoring-and-stress-testing.md)。不据此自动改变配置或产品规则。
 
