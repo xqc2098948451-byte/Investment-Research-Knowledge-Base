@@ -42,8 +42,8 @@
 
 ## 阶段性认识与下一轮问题
 
-明确哪些判断得到支持、削弱或仍有争议。前瞻指标复用[05风险监测](./05-risk-monitoring-and-stress-testing.md)。
+明确哪些判断得到支持、削弱或仍有争议。前瞻指标复用[05风险监测](./tracking/05-risk-monitoring-and-stress-testing.md)。
 
 ## 来源及版本修订
 
-保留每次观察、改变判断的证据及形成日期；历史判断索引见[06](./06-dated-investment-research-theses.md)。
+保留每次观察、改变判断的证据及形成日期；历史判断索引见[06](./tracking/06-dated-investment-research-theses.md)。
