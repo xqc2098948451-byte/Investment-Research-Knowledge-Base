@@ -7,6 +7,42 @@
 > 初版日期：2026-10-06；最近一条研究记录：2026-11-11。  
 > **性质**：按形成时间归档的研究假设与推论，不是“今天仍然有效”的实时评级。历史财务数据、机构观点或政策状态应按原日期及口径阅读；新证据应增加带日期的修订，而非无痕更新旧判断。
 
+## 判断档案主图｜按议题检索42条历史判断
+
+~~~mermaid
+flowchart TB
+    R["带形成日期的42条研究判断"]
+    I["AI技术与产业资本周期"]
+    F["股权、债务与金融传播"]
+    M["宏观、财政及货币政策"]
+    A["债券、指数及市场估值"]
+    R -->|"主题索引"| I
+    R -->|"主题索引"| F
+    R -->|"主题索引"| M
+    R -->|"主题索引"| A
+~~~
+
+**说明**：这是历史研究记录的**检索图**。同一判断可能涉及多个主题，图中箭头表示查找关系，**不是已被识别的经济因果链**。原有编号、日期、立场与反证条件均保留。
+
+## 跨层接口图｜阶段判断来自哪里、回到哪里复核
+
+~~~mermaid
+flowchart LR
+    R["历史判断与修订"]
+    I["AI产业"]
+    F["金融系统"]
+    C["国别宏观"]
+    A["金融资产"]
+    D["事前风险监测"]
+    I -->|"产业证据"| R
+    F -->|"信用和资金链证据"| R
+    C -->|"政策、收入和财政"| R
+    A -->|"价格、估值与股债表现"| R
+    D -->|"反证与新观察"| R
+~~~
+
+入口：[AI产业](../industry/04-ai-technology-commercialization-and-capital-cycles.md) · [金融系统](../financial-system/03-financial-cycles-and-balance-sheet-risks.md) · [中国宏观](../macro/china/china-macro-conditions-2026.md) · [美国宏观](../macro/united-states/us-fiscal-debt-and-ai-2026.md) · [金融资产](../asset-markets/asset-markets-and-pricing-research.md) · [指标监测](./05-risk-monitoring-and-stress-testing.md)。**每条判断仍须按实际形成日期和当时可用数据理解**。
+
 ## 版本索引（按形成日期）
 
 | 形成时间 | 判断编号 | 主题及入口 |
