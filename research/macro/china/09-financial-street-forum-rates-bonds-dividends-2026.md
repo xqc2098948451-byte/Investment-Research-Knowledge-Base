@@ -36,7 +36,16 @@ flowchart LR
     G -->|"外部融资及汇率条件"| C
 ~~~
 
-**阅读链接**：[中国宏观研究](./china-macro-conditions-2026.md)、[跨国金融系统](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[金融资产研究](../../asset-markets/asset-markets-and-pricing-research.md)、[国际经济与跨境资金](../../global/cross-border-monetary-and-capital-flows.md)。本篇保留论坛的政策时点与来源论证；资产收益率的完整研究应沿接口进入金融资产专题。
+**联动窗口｜直接定位到关联研究的正文**
+
+| 联系什么问题 | 直接阅读的小节 |
+| --- | --- |
+| 中国国内价格与汇率 | [人民币汇率与实际成本](china-macro-conditions-2026.md#人民币汇率与进口价格相对价格出口收入与政策权衡) |
+| 金融系统内的流动性与救助 | [流动性支持与风险迁移](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md#3-政策救助的稳定效应与风险迁移) |
+| 国债收益率与红利市场 | [债券期限与持有风险](../../asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |
+| 全球利率与国际资本 | [跨境资金与风险溢价](../../global/cross-border-monetary-and-capital-flows.md#2-全球冲击如何分别作用于国家产业与资产) |
+
+金融街论坛的政策细节仍保留在本篇第2、4—8节；国债和红利回报等实证判断以资产市场正文为准，不把拟议政策视为已经实施。
 
 ## 来源驱动的政策研究快照｜2026-10-26
 

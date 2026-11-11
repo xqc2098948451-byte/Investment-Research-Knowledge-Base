@@ -36,7 +36,17 @@ flowchart LR
     G -->|"汇率、利差及跨境风险"| A
 ~~~
 
-接口文章：[中国宏观](../macro/china/china-macro-conditions-2026.md)、[美国宏观](../macro/united-states/us-fiscal-debt-and-ai-2026.md)、[金融系统](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[AI产业](../industry/04-ai-technology-commercialization-and-capital-cycles.md)、[资产市场](../asset-markets/asset-markets-and-pricing-research.md)。
+**联动窗口｜直接定位到关联研究的正文**
+
+| 联系什么问题 | 直接阅读的小节 |
+| --- | --- |
+| 中国对外贸易与人民币 | [人民币汇率和进出口分配效应](../macro/china/china-macro-conditions-2026.md#人民币汇率与进口价格相对价格出口收入与政策权衡) |
+| 美元体系与美国财政约束 | [美国名义增长及国债约束](../macro/united-states/us-fiscal-debt-and-ai-2026.md#财政债务名义增长与再融资的作用机制) |
+| 跨境信用、币种与押品风险 | [信用冲击和强制去杠杆](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#2-危机触发器与长期脆弱性) |
+| 跨国产业链与终端外需 | [终端需求如何支撑产业利润](../industry/04-ai-technology-commercialization-and-capital-cycles.md#42-终端收入怎样支持上游硬件利润) |
+| 跨境金融资产与风险溢价 | [不同冲击下的股债收益](../asset-markets/asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益) |
+
+各国宏观数据在本国研究，全球经济仅保留贸易、储蓄、国际投资头寸及货币网络的跨境连接，不据会计恒等式推出汇率的单向走势。
 
 ## 1. 现有讨论：全球需求、美元金融网络与替代成本
 
