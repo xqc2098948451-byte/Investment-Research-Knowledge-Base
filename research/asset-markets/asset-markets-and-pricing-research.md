@@ -42,10 +42,10 @@ flowchart LR
 
 | 本文研究 | 不在本文重复开展 | 相应研究入口 |
 | --- | --- | --- |
-| 国债收益率、久期、期限溢价与持有期风险 | 某国财政制度、货币政策全过程 | [金融周期和主权债务](./03-financial-cycles-and-balance-sheet-risks.md)、[金融街论坛](./09-financial-street-forum-rates-bonds-dividends-2026.md) |
-| 行业指数、宽基、红利股及ETF暴露 | 个别公司管理层经营战略、个股目标价 | [AI产业与资本周期](./04-ai-technology-commercialization-and-capital-cycles.md)、[金融街论坛](./09-financial-street-forum-rates-bonds-dividends-2026.md) |
-| 利率、股息、盈利与风险溢价的相对定价 | 金融机构如何完整创造信用和传播损失 | [金融风险系统研究](./03-financial-cycles-and-balance-sheet-risks.md) |
-| 多类资产的宏观敏感性、共同回撤与组合约束 | 个人理财基础课程或固定策略参数 | [通用金融风险分析](../system/financial-risk-methods.md)、[专题监测](./05-risk-monitoring-and-stress-testing.md) |
+| 国债收益率、久期、期限溢价与持有期风险 | 某国财政制度、货币政策全过程 | [金融周期和主权债务](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[金融街论坛](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md) |
+| 行业指数、宽基、红利股及ETF暴露 | 个别公司管理层经营战略、个股目标价 | [AI产业与资本周期](../industry/04-ai-technology-commercialization-and-capital-cycles.md)、[金融街论坛](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md) |
+| 利率、股息、盈利与风险溢价的相对定价 | 金融机构如何完整创造信用和传播损失 | [金融风险系统研究](../financial-system/03-financial-cycles-and-balance-sheet-risks.md) |
+| 多类资产的宏观敏感性、共同回撤与组合约束 | 个人理财基础课程或固定策略参数 | [通用金融风险分析](../../system/financial-risk-methods.md)、[专题监测](../tracking/05-risk-monitoring-and-stress-testing.md) |
 
 ## 1. 固定收益｜收益率、久期与资金期限
 
@@ -55,7 +55,7 @@ flowchart LR
 - **持有期限**：久期衡量收益率微小变化的价格敏感度，但非平行曲线变动、凸性和现金流再投资仍需单独考虑。持有到期与持有期交易的风险并不相同。
 - **信用与流动性**：国债、政策性金融债、企业信用债的合同主体及信用/流动性风险各异；名义票息、到期收益率和成交后的实际现金收益不可混用。
 
-**已有来源**：[金融街论坛第4、6节](./09-financial-street-forum-rates-bonds-dividends-2026.md)、[宏观利率与债务机制](./03-financial-cycles-and-balance-sheet-risks.md)。本节不添加未经核验的2026-11-11市场收益率数字，也不推荐具体债券交易。
+**已有来源**：[金融街论坛第4、6节](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)、[宏观利率与债务机制](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)。本节不添加未经核验的2026-11-11市场收益率数字，也不推荐具体债券交易。
 
 ## 2. 股票市场与行业ETF｜产业增长如何进入投资者回报
 
@@ -66,7 +66,7 @@ flowchart LR
 - **ETF的真实敞口**：基金名称不等于持仓与风险；行业集中、持仓重叠、跟踪偏离、费率和交易成本均可能改变投资者净回报。
 - **红利与利率**：国债收益率变化可能影响红利股票的相对估值，但红利股同时有盈利、净息差、分红可持续性和权益估值风险，不能把股息率减国债收益率当成无风险利差。
 
-**已有来源**：[金融街论坛第7节](./09-financial-street-forum-rates-bonds-dividends-2026.md)、[AI研究第5—6节](./04-ai-technology-commercialization-and-capital-cycles.md)。不对单家公司给出目标价或宣称行业指数必然优于所有个股。
+**已有来源**：[金融街论坛第7节](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)、[AI研究第5—6节](../industry/04-ai-technology-commercialization-and-capital-cycles.md)。不对单家公司给出目标价或宣称行业指数必然优于所有个股。
 
 ## 3. 跨资产关系｜同一宏观冲击为什么产生不同收益
 
@@ -94,6 +94,6 @@ flowchart LR
 
 ## 来源及修订
 
-- **2026-10-26**：[金融街论坛——政策利率、国债收益率、低波红利](./09-financial-street-forum-rates-bonds-dividends-2026.md)。
-- **2026-11-11**：[金融周期与资产负债表风险](./03-financial-cycles-and-balance-sheet-risks.md)、[AI资本周期阶段性研究](./04-ai-technology-commercialization-and-capital-cycles.md)、[专题监测与历史判断](./05-risk-monitoring-and-stress-testing.md)。
+- **2026-10-26**：[金融街论坛——政策利率、国债收益率、低波红利](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)。
+- **2026-11-11**：[金融周期与资产负债表风险](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[AI资本周期阶段性研究](../industry/04-ai-technology-commercialization-and-capital-cycles.md)、[专题监测与历史判断](../tracking/05-risk-monitoring-and-stress-testing.md)。
 - **2026-11-11（结构首版）**：新增金融资产市场的独立研究层，保留产业/宏观/金融系统的跨层接口；没有重新核验此前所有统计数据，也没有产生具体交易建议。

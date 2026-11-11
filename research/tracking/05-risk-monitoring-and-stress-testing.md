@@ -1,6 +1,6 @@
 # 05｜专题风险监测指标与压力测试
 
-> **文档用途**：保存特定时期AI及中国债市的指标、统计限制和研究情景。跨情境可复用的压力测试方法见[金融风险分析](../system/financial-risk-methods.md)；原数据与形成日期不变。
+> **文档用途**：保存特定时期AI及中国债市的指标、统计限制和研究情景。跨情境可复用的压力测试方法见[金融风险分析](../../system/financial-risk-methods.md)；原数据与形成日期不变。
 
 > **分类（2026-11-11）**：跨专题原则、指标或版本归档。原记录日期、章节编号和历史判断保留。
 
@@ -195,7 +195,7 @@ AI 资产下跌
 边际市场收益率 vs 到期再融资进度：未来平均付息成本
 ~~~
 
-历史宏观例证及严格的债务方程统一见[03第5节](./03-financial-cycles-and-balance-sheet-risks.md)；本节只保留观测口径。
+历史宏观例证及严格的债务方程统一见[03第5节](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)；本节只保留观测口径。
 ## I. 市场叙事指标
 
 定性观察：
@@ -214,11 +214,11 @@ AI 资产下跌
 
 除了概念叙事，应持续拆分比较：核心供应商的实际订单/收入/毛利，与市场盈利预测修订；股票涨跌究竟来自盈利预期还是估值倍数变化；客户CapEx增速与终端付费、FCF及项目ROIC是否同向；扩产时设备使用率、价格和库存是否转弱。
 
-目的在于识别**技术扩散、企业利润和股价不同步**。不能仅因某企业盈利同比增长就断言其股价应继续上涨；不设置未经验证的数值阈值。历史案例见 [04 第2节](./04-ai-technology-commercialization-and-capital-cycles.md)。
+目的在于识别**技术扩散、企业利润和股价不同步**。不能仅因某企业盈利同比增长就断言其股价应继续上涨；不设置未经验证的数值阈值。历史案例见 [04 第2节](../industry/04-ai-technology-commercialization-and-capital-cycles.md)。
 
 ## J. 周期变化下的研究应对情景（非执行规则）
 
-**性质**：这些是研究和复核重点，不能自动改变仓位、久期、流动性目标或产品参数。若涉及真实组合行动，还须独立核验估值、资金期限及有效授权，参见 [01](../system/01-investment-philosophy-and-risk-principles.md)。
+**性质**：这些是研究和复核重点，不能自动改变仓位、久期、流动性目标或产品参数。若涉及真实组合行动，还须独立核验估值、资金期限及有效授权，参见 [01](../../system/01-investment-philosophy-and-risk-principles.md)。
 
 ### 脆弱性下降
 检查信用风险、估值与风险溢价是否共同改善，再研究风险资产的收益风险比。
@@ -470,7 +470,7 @@ PIK 上升意味着：
 - 无内部数据时只记录公开可见信号和假设，不得捏造研发 GPU 配额、业务毛利或战略预算比例；
 - 对行业比较，另按**网络效应型 / 规模制造型 / 概率科学型 / 系统工程型 / 通用目的技术型**选择不同指标，不能套用同一套 PE 或 CapEx 逻辑。
 
-产业组织、模型与平台经济性、跨产业差异见 [04 第3、8节](./04-ai-technology-commercialization-and-capital-cycles.md)；重排前旧编号09的OpenAI战略专题已删除（现09为金融街论坛研究）。
+产业组织、模型与平台经济性、跨产业差异见 [04 第3、8节](../industry/04-ai-technology-commercialization-and-capital-cycles.md)；重排前旧编号09的OpenAI战略专题已删除（现09为金融街论坛研究）。
 
 ---
 
@@ -536,7 +536,7 @@ D3只是**需求兑现的粗略方向性指标**，不能直接称作资本回�
 
 **不得由“PE偏高”“尚未IPO”“上市市值上升”直接推出“整个AI投资已主要采用债务融资”。**
 
-融资层级、间接杠杆与损失传导见 [04 第6节](./04-ai-technology-commercialization-and-capital-cycles.md)。
+融资层级、间接杠杆与损失传导见 [04 第6节](../industry/04-ai-technology-commercialization-and-capital-cycles.md)。
 
 ---
 
@@ -556,13 +556,13 @@ D3只是**需求兑现的粗略方向性指标**，不能直接称作资本回�
 
 **核验纪律**：标注政策公告/生效/首次操作时间，尽量用政策前已可观测的指标；同口径比较常态期、月季末和压力期，避免将债市上涨事后归因于BNSF。遇到新工具暂未公布抵押折扣、使用量等参数时，标记“尚不可观测”，不填推测数字。
 
-详见 [09金融街论坛：利率制度、债券与红利](./09-financial-street-forum-rates-bonds-dividends-2026.md)。
+详见 [09金融街论坛：利率制度、债券与红利](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)。
 
 ## P. 2026-11-11｜AI持仓集中、资本开支兑现与信用传染：联合前瞻指标
 
-**性质**：观察方案与待验证假设，不是已经发生的泡沫破裂判定。产业和风险形成机制见[04第6.10—6.12节](./04-ai-technology-commercialization-and-capital-cycles.md)；此处只维护**事前可取得的证据、口径、反证与预警顺序**。
+**性质**：观察方案与待验证假设，不是已经发生的泡沫破裂判定。产业和风险形成机制见[04第6.10—6.12节](../industry/04-ai-technology-commercialization-and-capital-cycles.md)；此处只维护**事前可取得的证据、口径、反证与预警顺序**。
 
-**与04阶段性研究地图的对应关系（仅索引、不复制定义）**：股权拥挤/强平 → **AIV01、AIL01**；终端付费 → **AID01、AIR01**；项目建设和回报 → **AIC01、AIS01、AIA01、AIP01**；宏观资金成本与融资 → **AIX01、AIF01、AIK01**；实际增长和财政 → **AIM01、AIG01**。对应问题编号统一见[04第9节](./04-ai-technology-commercialization-and-capital-cycles.md#9-投资研究提问与监测)，后续新问题先登记再调整指标。
+**与04阶段性研究地图的对应关系（仅索引、不复制定义）**：股权拥挤/强平 → **AIV01、AIL01**；终端付费 → **AID01、AIR01**；项目建设和回报 → **AIC01、AIS01、AIA01、AIP01**；宏观资金成本与融资 → **AIX01、AIF01、AIK01**；实际增长和财政 → **AIM01、AIG01**。对应问题编号统一见[04第9节](../industry/04-ai-technology-commercialization-and-capital-cycles.md#9-投资研究提问与监测)，后续新问题先登记再调整指标。
 
 | 时序和维度 | 先行或同步可观测量 | 危险组合 / 反证 | 注意口径 |
 | --- | --- | --- | --- |
@@ -582,4 +582,4 @@ D3只是**需求兑现的粗略方向性指标**，不能直接称作资本回�
 
 **待验证，不设虚构硬阈值**：目前没有同口径、全市场覆盖的数据，可以精确回答AI全部股/债融资比例、投资者隐含杠杆、全部不可撤销CapEx与真实终端付费；应当逐公司/项目建立现金时间表，缺失填“不可测”，不能将零散披露直接拼为全产业比率。既有D1/D2/D3定义仍统一留在N节，不另起同义指标。
 
-**核验来源与首次观察期**：Microsoft、Meta、Alphabet、Amazon、Oracle、CoreWeave最新披露截至2026-09前后季度的数据与链接见[04第6.11节](./04-ai-technology-commercialization-and-capital-cycles.md)；宏观财政CBO与IMF来源见[03第5.3节](./03-financial-cycles-and-balance-sheet-risks.md)。以后更新应注明报告期、现金流是否含融资租赁/客户预付、可比基准及正式披露日。
+**核验来源与首次观察期**：Microsoft、Meta、Alphabet、Amazon、Oracle、CoreWeave最新披露截至2026-09前后季度的数据与链接见[04第6.11节](../industry/04-ai-technology-commercialization-and-capital-cycles.md)；宏观财政CBO与IMF来源见[03第5.3节](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)。以后更新应注明报告期、现金流是否含融资租赁/客户预付、可比基准及正式披露日。
