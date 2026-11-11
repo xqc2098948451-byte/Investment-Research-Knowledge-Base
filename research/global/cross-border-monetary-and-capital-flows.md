@@ -45,6 +45,7 @@ flowchart LR
 | 跨境信用、币种与押品风险 | [信用冲击和强制去杠杆](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#2-危机触发器与长期脆弱性) |
 | 跨国产业链与终端外需 | [终端需求如何支撑产业利润](../industry/04-ai-technology-commercialization-and-capital-cycles.md#42-终端收入怎样支持上游硬件利润) |
 | 跨境金融资产与风险溢价 | [不同冲击下的股债收益](../asset-markets/asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益) |
+| 外部冲击与融资条件的风险线索 | [跨境融资及风险观测](../tracking/05-risk-monitoring-and-stress-testing.md#二核心指标口径与反证) |
 
 各国宏观数据在本国研究，全球经济仅保留贸易、储蓄、国际投资头寸及货币网络的跨境连接，不据会计恒等式推出汇率的单向走势。
 

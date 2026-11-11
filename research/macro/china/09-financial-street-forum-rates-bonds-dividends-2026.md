@@ -44,6 +44,7 @@ flowchart LR
 | 金融系统内的流动性与救助 | [流动性支持与风险迁移](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md#3-政策救助的稳定效应与风险迁移) |
 | 国债收益率与红利市场 | [债券期限与持有风险](../../asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |
 | 全球利率与国际资本 | [跨境资金与风险溢价](../../global/cross-border-monetary-and-capital-flows.md#2-全球冲击如何分别作用于国家产业与资产) |
+| 政策影响：资金市场及国债风险 | [中国债券及流动性监测](../../tracking/05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) |
 
 金融街论坛的政策细节仍保留在本篇第2、4—8节；国债和红利回报等实证判断以资产市场正文为准，不把拟议政策视为已经实施。
 
@@ -161,7 +162,7 @@ $$y_{10Y}\approx \text{未来短期利率路径均值}+\text{期限溢价}$$
 
 ### 8. 前瞻监测与政策效果识别
 
-完整的**指标名称、统计口径与观察边界**集中维护于 [05 风险监测O节](../../tracking/05-risk-monitoring-and-stress-testing.md)，此处不重复指标表。政策利率、利差和BNSF的假设 H1、H2、H3及其条件分别见本篇第4—6节。
+完整的**指标名称、统计口径与观察边界**集中维护于 [05中国债券与红利监测](../../tracking/05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测)，此处不重复指标表。政策利率、利差和BNSF的假设 H1、H2、H3及其条件分别见本篇第4—6节。
 
 政策研究保留四项特有的验证纪律：
 

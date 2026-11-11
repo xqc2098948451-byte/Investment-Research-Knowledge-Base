@@ -51,6 +51,7 @@ flowchart LR
 | 信用风险分担及政策救助 | [政策救助与风险迁移](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md#3-政策救助的稳定效应与风险迁移) |
 | AI生产率与应用价值 | [AI应用与商业化的机制](../../industry/04-ai-technology-commercialization-and-capital-cycles.md#3-ai技术与应用范式) |
 | 政策利率和国债收益 | [固定收益定价和久期](../../asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |
+| 论坛观点如何进入实证核验 | [当前可测与不可测的指标](../../tracking/05-risk-monitoring-and-stress-testing.md#一监测问题及现有资料状态) |
 
 本篇保存各位嘉宾的原始论证和讨论争议；联动链接只跳到后续研究对应的小节，不代表嘉宾共同认可这些后续推论。
 
