@@ -13,7 +13,7 @@
 
 ## 已有国别与来源研究
 
-- [中国宏观｜收入、物价与汇率](./macro/china/china-macro-conditions-2026.md)；[美国宏观｜财政债务与AI](./macro/united-states/us-fiscal-debt-and-ai-2026.md)。
+- [中国宏观｜收入、物价与汇率](./macro/china/china-macro-conditions-2026.md)；[中国人口空间集中｜城镇化、都市圈与被动城镇化](./macro/china/china-urbanization-metropolitan-concentration-2026.md)；[美国宏观｜财政债务与AI](./macro/united-states/us-fiscal-debt-and-ai-2026.md)。
 - [五道口论坛17位嘉宾讨论](./macro/china/07-wudaokou-forum-macro-policy-2026.md)与[金融街论坛政策资料](./macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)是**有来源与日期的论坛研究**；其中跨国货币、产业与资产问题经图中接口连接到其他文章，不当成单一国家的全面宏观结论。
 - [AI跨国产业](./industry/04-ai-technology-commercialization-and-capital-cycles.md)、[金融系统与资产负债表](./financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[金融资产定价研究](./asset-markets/asset-markets-and-pricing-research.md)。
 
