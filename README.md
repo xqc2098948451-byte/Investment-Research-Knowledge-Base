@@ -12,7 +12,9 @@
 
 | 研究层级 | 阅读入口 | 组织规则 |
 | --- | --- | --- |
-| **国家/社会宏观** | [中国](./research/macro/china/README.md) · [美国](./research/macro/united-states/README.md) | **不同国家分开**；已讨论的收入、财政、通胀与社会部门按本国制度解释 |
+| **国家/社会宏观** | [中国](./research/macro/china/README.md) · [美国](./research/macro/united-states/README.md) | **不同国家分开**；已讨论的收入、人口分布、财政、通胀与社会部门按本国制度解释 |
+
+**中国人口空间专题**：[城镇化率、都市圈集中度、被动城镇化与线性情景](./research/macro/china/china-urbanization-metropolitan-concentration-2026.md)（以2025年为主要基期，附官方来源和口径限制）。
 | **国际经济连接** | [国际货币与跨境资本](./research/global/README.md) | 联系各国贸易、外需、汇率、国际收支、资本与融资 |
 | **跨国产业** | [AI与其他产业研究](./research/industry/README.md) | 按产业共性组织，比较不同国家的条件，不发展单家公司深度研究 |
 | **金融系统比较** | [金融周期与资产负债表](./research/financial-system/README.md) | 银行、非银、信用和政策机制统一研究，但明确各国制度差异 |
