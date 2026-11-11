@@ -123,5 +123,5 @@ flowchart LR
 ## 来源及修订
 
 - **2026-10-26**：[金融街论坛——政策利率、国债收益率、低波红利](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)。
-- **2026-11-11**：[金融周期与资产负债表风险](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[AI资本周期阶段性研究](../industry/04-ai-technology-commercialization-and-capital-cycles.md)、[专题监测与历史判断](../tracking/05-risk-monitoring-and-stress-testing.md)。
+- **2026-11-11**：[金融周期与资产负债表风险](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[AI资本周期阶段性研究](../industry/04-ai-technology-commercialization-and-capital-cycles.md)、[当前风险监测指标及压力情景](../tracking/05-risk-monitoring-and-stress-testing.md#二核心指标口径与反证)。
 - **2026-11-11（结构首版）**：新增金融资产市场的独立研究层，保留产业/宏观/金融系统的跨层接口；没有重新核验此前所有统计数据，也没有产生具体交易建议。
