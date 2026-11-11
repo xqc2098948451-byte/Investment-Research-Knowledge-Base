@@ -1,7 +1,7 @@
 # 可跨情境检验的经济运行机制
 
 > **类型**：有明确前提的经济机制，不是无条件“普遍规律”或市场预测。形成：2026-11-11。  
-> **提炼来源**：[02工业化、库存、利润与全球循环](../reading/02-cycle-reading-and-economic-research-framework.md)、[08空间经济与本币债务辨析](../reading/08-great-cities-spatial-economics-and-debt.md)、[03金融周期、通胀与债务](../research/03-financial-cycles-and-balance-sheet-risks.md)、[07宏观政策讨论](../research/07-wudaokou-forum-macro-policy-2026.md)、[04技术资本投资](../research/04-ai-technology-commercialization-and-capital-cycles.md)。
+> **提炼来源**：[02工业化、库存、利润与全球循环](../reading/02-cycle-reading-and-economic-research-framework.md)、[08空间经济与本币债务辨析](../reading/08-great-cities-spatial-economics-and-debt.md)、[03金融周期、通胀与债务](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[07宏观政策讨论](../research/macro/china/07-wudaokou-forum-macro-policy-2026.md)、[04技术资本投资](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)。
 
 ## 1. 需求与供给冲击：同一价格方向可有相反经济含义
 

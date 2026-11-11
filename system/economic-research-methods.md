@@ -1,7 +1,7 @@
 # 跨国家、行业和周期的经济研究方法
 
 > **定位**：从陪读与独立研究提炼的**可迁移方法**，而不是2026年的行情判断。形成日期：2026-11-11。  
-> **来源**：[02《周期真实义》跨篇框架](../reading/02-cycle-reading-and-economic-research-framework.md)、[08《大国大城》边际迁移辨析](../reading/08-great-cities-spatial-economics-and-debt.md)、[03金融周期](../research/03-financial-cycles-and-balance-sheet-risks.md)、[04 AI资本周期](../research/04-ai-technology-commercialization-and-capital-cycles.md)。
+> **来源**：[02《周期真实义》跨篇框架](../reading/02-cycle-reading-and-economic-research-framework.md)、[08《大国大城》边际迁移辨析](../reading/08-great-cities-spatial-economics-and-debt.md)、[03金融周期](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[04 AI资本周期](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)。
 
 ## 一、从现象走到可检验解释
 
