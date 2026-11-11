@@ -71,7 +71,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 | 日期 | 更新内容 | 研究入口 |
 | --- | --- | --- |
-| 2026-11-11 | 宏观再通胀/人民币汇率/美国主权债务与AI投资泡沫研究串联；补充2026财报核验及判断35—42。本日后续以04为试点新增可演化总图、稳定节点与问题池，05/06补上节点映射，AGENTS明确图谱维护规则。 | [03 名义债务与汇率](./03-financial-cycles-and-balance-sheet-risks.md)、[04 AI融资与现金流](./04-ai-technology-commercialization-and-capital-cycles.md)、[05 P节联合监测](./05-risk-monitoring-and-stress-testing.md)、[06 判断35—42](./06-dated-investment-research-theses.md) |
+| 2026-11-11 | 宏观再通胀/人民币汇率/美国主权债务与AI投资泡沫研究串联；补充2026财报核验及判断35—42。04图谱v1.0创建后，v1.1借鉴澳央行/IMF渠道图重绘总图和风险图，保留14个稳定节点、问题池和完整映射；AGENTS补充可读性规范。 | [03 名义债务与汇率](./03-financial-cycles-and-balance-sheet-risks.md)、[04 AI融资与现金流](./04-ai-technology-commercialization-and-capital-cycles.md)、[05 P节联合监测](./05-risk-monitoring-and-stress-testing.md)、[06 判断35—42](./06-dated-investment-research-theses.md) |
 | 2026-11-01 | 《黑天鹅》第五章已读：心理学证据与证实偏差、反例的评价尺度、证伪意识与证据评价能力 | [10 第十三节](./10-black-swan-reading-plan-and-uncertainty.md#十三2026-11-01第五章不能只靠过去的经验来判断证实偏差与证据权衡已读复盘) |
 | 2026-11-01 | 《黑天鹅》第四章已读：火鸡归纳问题、历史证据支持范围、扩大样本与识别结构性风险的独立讨论 | [10 第十二节](./10-black-swan-reading-plan-and-uncertainty.md#十二2026-11-01第四章1001天如何避免成为失败者火鸡问题与历史证据边界已读复盘) |
 | 2026-10-29 | 《黑天鹅》第三章《极端斯坦与平均斯坦》已读：两种随机世界的定义、极端值影响与统计适用边界 | [10 第十一节](./10-black-swan-reading-plan-and-uncertainty.md#十一2026-10-29第三章极端斯坦与平均斯坦定义特点及统计含义已读复盘) |
