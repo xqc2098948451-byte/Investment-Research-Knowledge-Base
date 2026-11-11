@@ -1,7 +1,7 @@
 # 可跨情境检验的经济运行机制
 
 > **类型**：有明确前提的经济机制，不是无条件“普遍规律”或市场预测。形成：2026-11-11。  
-> **提炼来源**：[02工业化、库存、利润与全球循环](../reading/02-cycle-reading-and-economic-research-framework.md)、[08空间经济与本币债务辨析](../reading/08-great-cities-spatial-economics-and-debt.md)、[03金融周期与信用传播](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[中国物价/汇率](../research/macro/china/china-macro-conditions-2026.md)、[美国财政债务](../research/macro/united-states/us-fiscal-debt-and-ai-2026.md)、[07宏观政策讨论](../research/macro/china/07-wudaokou-forum-macro-policy-2026.md)、[04技术资本投资](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)。
+> **提炼来源**：[02八篇经济机制与跨篇综合](../reading/02-cycle-reading-and-economic-research-framework.md#跨篇综合形成怎样的分析链)、[08空间配置与主体利益](../reading/08-great-cities-spatial-economics-and-debt.md#1-核心命题生产集聚不等于福利不均)、[03金融周期与信用传播](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[中国物价/汇率](../research/macro/china/china-macro-conditions-2026.md)、[美国财政债务](../research/macro/united-states/us-fiscal-debt-and-ai-2026.md)、[07宏观政策讨论](../research/macro/china/07-wudaokou-forum-macro-policy-2026.md)、[04技术资本投资](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)。08中的货币主权与债务另属书外讨论，见[本币债务辨析](../reading/08-great-cities-spatial-economics-and-debt.md#5-本币主权债务名义支付能力真实偿付能力)。
 
 ## 1. 需求与供给冲击：同一价格方向可有相反经济含义
 

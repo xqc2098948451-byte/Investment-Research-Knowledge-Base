@@ -65,7 +65,7 @@ flowchart LR
 
 ## 研究边界
 
-- [02](../../reading/02-cycle-reading-and-economic-research-framework.md)是**书籍来源、逐篇复盘及书内讨论形成的通用经济分析方法**的统一入口。
+- [02跨篇提炼](../../reading/02-cycle-reading-and-economic-research-framework.md#跨篇提炼从八篇陪读形成的通用经济研究框架非原书篇章)是**书籍来源、逐篇复盘及书内讨论形成的通用经济分析方法**的入口；本篇金融风险传播仍是独立研究，不归于该书作者。
 - 本文件仅保留上述阅读之外（或在其基础上进一步扩展）的**长期金融脆弱性、触发器、政策风险迁移与股债损失传播**；不把2008之后的金融体系分析归因于2000年代原书。
 - 稳定投资纪律归 [01](../../system/01-investment-philosophy-and-risk-principles.md)，AI特殊融资结构归 [04](../industry/04-ai-technology-commercialization-and-capital-cycles.md)，可观察指标及偿付/流动性压力测试归 [05](../tracking/05-risk-monitoring-and-stress-testing.md)。
 
