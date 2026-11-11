@@ -8,6 +8,42 @@
 > 资料：[主办方论坛完整速记（2026-09-28）](https://cifer.pbcsf.tsinghua.edu.cn/info/1136/3811.htm)；[清华五道口金融学院论坛报道](https://www.pbcsf.tsinghua.edu.cn/info/1154/10620.htm)。  
 > 注意：以下“嘉宾观点”为对发言的提炼，“我们的讨论”为研究者与助手形成的解释/补充，不能作为嘉宾原话引用。
 
+## 研究主图｜五道口论坛的议题地图（来源整理，不代表共识）
+
+~~~mermaid
+flowchart LR
+    F["2026五道口论坛<br/>17位已讨论嘉宾"]
+    D["中国需求、居民收入和财政"]
+    B["地方债务与资产负债表"]
+    G["美元、人民币与国际货币网络"]
+    T["技术、AI与增长分配"]
+    F -->|"研究议题组"| D
+    F -->|"研究议题组"| B
+    F -->|"研究议题组"| G
+    F -->|"研究议题组"| T
+~~~
+
+**图意**：按实际讨论内容建立**来源索引**，不是17位嘉宾达成一致的经济因果链。跨境货币问题以全球连接层继续研究，AI产业技术与商业化细节不在论坛来源笔记中重新推导。
+
+## 跨层接口图｜论坛资料怎样进入独立研究
+
+~~~mermaid
+flowchart LR
+    F["论坛来源与分歧"]
+    C["中国宏观"]
+    X["跨境贸易与货币"]
+    S["金融系统比较"]
+    I["AI产业"]
+    A["金融资产市场"]
+    F -->|"需求、就业和财政问题"| C
+    F -->|"国际货币及资本流动"| X
+    F -->|"信用与风险分担"| S
+    F -->|"技术扩散的外部假设"| I
+    F -->|"政策对收益率的研究线索"| A
+~~~
+
+入口：[中国宏观](./china-macro-conditions-2026.md)、[国际经济](../../global/cross-border-monetary-and-capital-flows.md)、[金融系统](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[跨国AI产业](../../industry/04-ai-technology-commercialization-and-capital-cycles.md)、[金融资产](../../asset-markets/asset-markets-and-pricing-research.md)。原17位嘉宾及跨主题综合完整留在本文，**这些接口只承担研究分流和引用**。
+
 ## 来源驱动研究状态（2026-10-19）
 
 **研究输入**：2026-09-19论坛公开发言，而不是书籍逐章陪读。17位嘉宾的观点已按人归档，发言中的观点、我们补充的解释和争议严格分开。
@@ -64,7 +100,7 @@
 
 ### 1.3 AI 在闭环内的位置
 
-AI 既可能提高生产率、创造持续收入并改善债务可持续性，也可能先形成高强度 CapEx、估值与信用扩张，而终端收入兑现不足。**技术成功不等于投资财务成功；名义供给能力增强不自动等于居民购买力增强。** 与合并后的 [04 AI产业与资本周期](../research/04-ai-technology-commercialization-and-capital-cycles.md) 衔接，不重复预测泡沫何时破裂。
+AI 既可能提高生产率、创造持续收入并改善债务可持续性，也可能先形成高强度 CapEx、估值与信用扩张，而终端收入兑现不足。**技术成功不等于投资财务成功；名义供给能力增强不自动等于居民购买力增强。** 与合并后的 [04 AI产业与资本周期](../../industry/04-ai-technology-commercialization-and-capital-cycles.md) 衔接，不重复预测泡沫何时破裂。
 
 ### 1.4 不以消除债务为目标
 
@@ -375,7 +411,7 @@ AI 既可能提高生产率、创造持续收入并改善债务可持续性，�
 2. **AI生产率增长不等于宏观需求同步增长**。若资本收益集中而新就业、工资或实际购买力增长不足，可能引发供需错配、价格利润承压、投资回报下降和信用收缩。该负反馈为有条件的风险机制，不是AI必然导致衰退的预言。
 3. **价格下降与新需求是重要反向机制**。AI降低商品和服务价格可能提高实际购买力；新服务、新职业与资本再投资也可能创造需求。因此不能要求名义工资必须与生产率等比例增长。
 4. **历史大萧条不可简化为“生产过剩导致危机”**。1929年后的大萧条还涉及银行危机、货币收缩与债务通缩；其启示是有效需求、金融信用和企业现金流可能互相强化，而非仅凭产能判断经济崩溃。
-5. **技术成功、公司盈利与投资周期成功必须分开判断**。AI长期可能提高社会生产率，但某轮高杠杆资本开支或股权估值仍可能失败，具体机制见合并后的 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，历史阶段判断见 [06](./06-dated-investment-research-theses.md)，不重复建立周期预测。
+5. **技术成功、公司盈利与投资周期成功必须分开判断**。AI长期可能提高社会生产率，但某轮高杠杆资本开支或股权估值仍可能失败，具体机制见合并后的 [04](../../industry/04-ai-technology-commercialization-and-capital-cycles.md)，历史阶段判断见 [06](../../tracking/06-dated-investment-research-theses.md)，不重复建立周期预测。
 
 **阶段性收束**：
 
@@ -517,4 +553,4 @@ AI 既可能提高生产率、创造持续收入并改善债务可持续性，�
 - AI的净生产率、就业和实际工资效应，以及其商业现金流能否覆盖资本开支和新增信用；
 - 全球美元资产负债结构、货币替代成本、国际人民币安全资产真实需求与金融开放风险。
 
-**去重及来源说明**：本节仅为跨嘉宾综合；具体个人论证见第3节，经济反馈机制见第1节，数据验证路径见第6节。AI技术、商业化及融资机制参见 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，监测口径参见 [05](./05-risk-monitoring-and-stress-testing.md)；宏观经济分析步骤的书籍衍生框架参见 [02](../reading/02-cycle-reading-and-economic-research-framework.md)；金融风险转移的书外扩展见 [03](../research/03-financial-cycles-and-balance-sheet-risks.md)。主办方完整速记与报告链接见本文开头第0节。
+**去重及来源说明**：本节仅为跨嘉宾综合；具体个人论证见第3节，经济反馈机制见第1节，数据验证路径见第6节。AI技术、商业化及融资机制参见 [04](../../industry/04-ai-technology-commercialization-and-capital-cycles.md)，监测口径参见 [05](../../tracking/05-risk-monitoring-and-stress-testing.md)；宏观经济分析步骤的书籍衍生框架参见 [02](../../../reading/02-cycle-reading-and-economic-research-framework.md)；金融风险转移的书外扩展见 [03](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md)。主办方完整速记与报告链接见本文开头第0节。

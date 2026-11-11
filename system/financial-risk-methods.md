@@ -1,7 +1,7 @@
 # 通用金融风险分析：损失、现金流与金融网络
 
 > **类型**：跨市场风险研究方法；具体风险发生概率、国债收益率、AI公司数据不从案例外推。形成：2026-11-11。  
-> **来源**：[03金融周期及股债传播](../research/03-financial-cycles-and-balance-sheet-risks.md)、[04资本开支与融资](../research/04-ai-technology-commercialization-and-capital-cycles.md)、[05专题风险监测](../research/05-risk-monitoring-and-stress-testing.md)、[09债券与非银流动性](../research/09-financial-street-forum-rates-bonds-dividends-2026.md)、[01投资风险纪律](./01-investment-philosophy-and-risk-principles.md)。
+> **来源**：[03金融周期及股债传播](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[04资本开支与融资](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)、[05专题风险监测](../research/tracking/05-risk-monitoring-and-stress-testing.md)、[09债券与非银流动性](../research/macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)、[01投资风险纪律](./01-investment-philosophy-and-risk-principles.md)。
 
 ## 1. 五层风险不能混为一谈
 
@@ -37,7 +37,7 @@ flowchart TB
     H -->|"是"| I["跨资产信用或流动性冲击"]
 ~~~
 
-金融损失缓冲、现金流入和监管资本**不能随意相加成一个通用安全边际分数**。来源：[05原K、L节的修订](../research/05-risk-monitoring-and-stress-testing.md)。
+金融损失缓冲、现金流入和监管资本**不能随意相加成一个通用安全边际分数**。来源：[05原K、L节的修订](../research/tracking/05-risk-monitoring-and-stress-testing.md)。
 
 ## 3. 强制出售为什么会放大普通波动？
 
