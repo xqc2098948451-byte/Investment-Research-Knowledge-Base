@@ -38,7 +38,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 ## 持续演化的研究工作流（04阶段性专题试点）
 
-**阅读路径**：先看[04阶段性研究地图与进度](./04-ai-technology-commercialization-and-capital-cycles.md#ai研究总图)，了解当前实际覆盖的领域、证据与争议；再进入对应章节的局部机制与因果图 → 在[04第9节问题池](./04-ai-technology-commercialization-and-capital-cycles.md#9-投资研究提问与监测)追踪待解问题 → 在[05](./05-risk-monitoring-and-stress-testing.md#p-2026-11-11ai持仓集中资本开支兑现与信用传染联合前瞻指标)核对观测数据 → 在[06](./06-dated-investment-research-theses.md)回看不同日期的判断与修订。
+**阅读路径**：先看[04研究快照与研究地图](./04-ai-technology-commercialization-and-capital-cycles.md#研究快照截至2026-11-11)，了解当前实际覆盖的领域、证据与争议；再进入对应章节的局部机制与因果图 → 在[04第9节问题池](./04-ai-technology-commercialization-and-capital-cycles.md#9-投资研究提问与监测)追踪待解问题 → 在[05](./05-risk-monitoring-and-stress-testing.md#p-2026-11-11ai持仓集中资本开支兑现与信用传染联合前瞻指标)核对观测数据 → 在[06](./06-dated-investment-research-theses.md)回看不同日期的判断与修订。
 
 **维护规则**：04并非通用经济学分析框架；新问题先登记研究领域、日期、证据与不同解释，必要时扩展研究范围，而非强行归入既有因果图。局部研究结论成熟后再修订相应专题；03及其他文章不在本次重绘。详见[AGENTS维护规范](./AGENTS.md#4a-可演进的研究总图与问题池2026-11-11试点)。
 
@@ -51,7 +51,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 | 01 | [投资哲学与风险纪律](./01-investment-philosophy-and-risk-principles.md) | 投资原则、资本生存、估值与杠杆纪律 |
 | 02 | [《周期真实义》陪读与通用经济分析框架](./02-cycle-reading-and-economic-research-framework.md) | 已读八篇、工业化/资本/库存/利润与全球经济框架 |
 | 03 | [金融周期与资产负债表风险](./03-financial-cycles-and-balance-sheet-risks.md) | 金融风险传播、再通胀/汇率、名义增长与主权债务动态 |
-| 04 | [AI产业与资本周期：阶段性研究、问题进展与风险传导](./04-ai-technology-commercialization-and-capital-cycles.md) | 截至各研究日期的AI研究覆盖、进度、证据、开放问题与局部传导机制；不是通用经济模型 |
+| 04 | [AI产业与资本周期：阶段性研究、问题进展与风险传导](./04-ai-technology-commercialization-and-capital-cycles.md) | 快照优先：产业、资本开支、股权与信用、宏观财政；历史比较和问题池独立保留 |
 | 05 | [风险监测指标与压力测试](./05-risk-monitoring-and-stress-testing.md) | 股权持仓与杠杆、项目进度、偿债压力和财政传导的前瞻指标 |
 | 06 | [投资研究判断：历史版本与待验证假设](./06-dated-investment-research-theses.md) | 42条按日期保存的历史判断、反证条件与修订 |
 | 07 | [清华五道口论坛（2026）：宏观政策与债务研究](./07-wudaokou-forum-macro-policy-2026.md) | 17位嘉宾发言讨论、综合及宏观政策假设 |
@@ -71,6 +71,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 | 日期 | 更新内容 | 研究入口 |
 | --- | --- | --- |
+| 2026-11-11 | 04全篇结构v1.3：借鉴CFA、Cochrane、Diátaxis及渐进展示方法，按研究快照—产业—投资—融资—宏观—历史反例—开放问题—证据重排文章；保留原1—10章节标题、14个索引ID及历史判断 | [04研究快照](./04-ai-technology-commercialization-and-capital-cycles.md#研究快照截至2026-11-11)、[04阅读导航](./04-ai-technology-commercialization-and-capital-cycles.md#阅读顺序) |
 | 2026-11-11 | 宏观再通胀、主权债务与AI研究串联，新增判断35—42；04经历v1.0主图、v1.1视觉优化，并在v1.2明确改为**特定时期的研究地图与进度档案**，保留局部因果图、历史证据和问题池。 | [03 名义债务与汇率](./03-financial-cycles-and-balance-sheet-risks.md)、[04 AI融资与现金流](./04-ai-technology-commercialization-and-capital-cycles.md)、[05 P节联合监测](./05-risk-monitoring-and-stress-testing.md)、[06 判断35—42](./06-dated-investment-research-theses.md) |
 | 2026-11-01 | 《黑天鹅》第五章已读：心理学证据与证实偏差、反例的评价尺度、证伪意识与证据评价能力 | [10 第十三节](./10-black-swan-reading-plan-and-uncertainty.md#十三2026-11-01第五章不能只靠过去的经验来判断证实偏差与证据权衡已读复盘) |
 | 2026-11-01 | 《黑天鹅》第四章已读：火鸡归纳问题、历史证据支持范围、扩大样本与识别结构性风险的独立讨论 | [10 第十二节](./10-black-swan-reading-plan-and-uncertainty.md#十二2026-11-01第四章1001天如何避免成为失败者火鸡问题与历史证据边界已读复盘) |

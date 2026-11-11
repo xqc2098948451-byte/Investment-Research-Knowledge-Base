@@ -81,6 +81,23 @@
 - System Dynamics Review作者指南：正负因果、反馈回路可辨识与图面节制：https://onlinelibrary.wiley.com/page/journal/10991727/homepage/forauthors.html
 - Nielsen Norman Group：先核心、后细节的渐进披露：https://www.nngroup.com/articles/progressive-disclosure/
 
+### 4A.2 04篇整篇阅读结构：快照、专题、反例与证据（2026-11-11）
+
+本篇属于**随时间演进的AI专题研究档案**，不是通用经济学理论，也不是必须给出目标价的券商报告。此处的结构从四类专业资料中借鉴阅读和研究维护方法，不照搬其机构格式。
+
+1. **顶部是日期快照**：展示截至哪一天、哪些属于可核验观察、哪些属于条件性推论、哪些尚未有足够数据；不要把“已研究”自动当成“已证实”。
+2. **研究地图是范围而不是因果定律**：记录本期涉及哪些领域及问题联系；局部风险图才解释必要条件、反向因果与反馈。
+3. **主体按读者问题排序**：产业/商业化 → 投资建设和资本回收 → 估值/融资/信用 → 宏观及财政延伸；历史比较及跨产业反例后置。
+4. **问题池与证据层独立**：开放问题提供后续验证入口；数据口径、出处与修订历史可以追溯，不无痕覆盖过去结论；05与06保持既有指标/判断归属。
+5. **锚点兼容**：重排04时保留原1—10及子章节原文字标题，旧章节数字不再代表阅读顺序；需要追溯的14个节点在附录维护；新领域可从问题池自然生长。
+6. **重新检查可读性与完整性**：首次阅读只需快照和专题路径；深入时能定位因果图、公司证据和反例；更新时能直接定位问题、版本与源。不得删除原始争议或把历史类比升级为已证实的当前事实。
+
+**参考方法（并非这些机构直接规定本仓库目录）**：
+- CFA Institute，Equity Valuation: Applications and Processes (2026)：https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/equity-valuation-applications-and-processes
+- Cochrane，Living Systematic Reviews (2026)：https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-21
+- Diátaxis，documentation architecture：https://diataxis.fr/
+- Nielsen Norman Group，Progressive Disclosure：https://www.nngroup.com/articles/progressive-disclosure/
+
 ## 5. 书籍陪读笔记规范（2026-10-20 确认）
 
 适用于经济学、金融、投资及相关书籍的逐章陪读总结。目标是沉淀**可迁移的分析机制和讨论形成的判断**，而非逐段复述原书。章节优先使用本规范；多章归纳出的**通用研究框架**应与其来源同置于书籍专题（如现02），明确标记“跨篇提炼／非原书章节”；书外独立扩展（如现03金融周期专题）单独注明来源与日期。
