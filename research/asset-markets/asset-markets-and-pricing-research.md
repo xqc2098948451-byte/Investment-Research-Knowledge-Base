@@ -45,6 +45,7 @@ flowchart LR
 | 产业：实际付费与利润来源 | [AI价值链的现金回收](../industry/04-ai-technology-commercialization-and-capital-cycles.md#42-终端收入怎样支持上游硬件利润) |
 | 金融系统：估值损失与信用传导 | [风险从股权进入债权和机构网络](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播) |
 | 国际经济：汇率与跨境风险溢价 | [跨境融资冲击与资产表现](../global/cross-border-monetary-and-capital-flows.md#2-全球冲击如何分别作用于国家产业与资产) |
+| 实际数据：估值、现金流与信用监测 | [可核验指标与反例](../tracking/05-risk-monitoring-and-stress-testing.md#二核心指标口径与反证) |
 
 联动窗口指向影响资产定价的具体机制；本篇仅评价这些机制如何进入价格与持有收益，不把外部专题内容合并到资产研究正文。
 
@@ -122,5 +123,5 @@ flowchart LR
 ## 来源及修订
 
 - **2026-10-26**：[金融街论坛——政策利率、国债收益率、低波红利](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)。
-- **2026-11-11**：[金融周期与资产负债表风险](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[AI资本周期阶段性研究](../industry/04-ai-technology-commercialization-and-capital-cycles.md)、[专题监测与历史判断](../tracking/05-risk-monitoring-and-stress-testing.md)。
+- **2026-11-11**：[金融周期与资产负债表风险](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[AI资本周期阶段性研究](../industry/04-ai-technology-commercialization-and-capital-cycles.md)、[当前风险监测指标及压力情景](../tracking/05-risk-monitoring-and-stress-testing.md#二核心指标口径与反证)。
 - **2026-11-11（结构首版）**：新增金融资产市场的独立研究层，保留产业/宏观/金融系统的跨层接口；没有重新核验此前所有统计数据，也没有产生具体交易建议。

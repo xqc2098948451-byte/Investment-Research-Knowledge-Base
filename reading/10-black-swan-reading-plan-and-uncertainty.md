@@ -427,7 +427,7 @@
 
 - 书籍的认识论、概率分布和作者论证留在本文件；已经形成并确认的稳定投资纪律见 [01 投资哲学与风险纪律](../system/01-investment-philosophy-and-risk-principles.md)，不直接根据读书计划改写纪律。
 - 金融危机传播、杠杆及偿付能力机制见 [03 金融周期与资产负债表风险](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)；AI基础设施与商业化错配见 [04 技术革命与AI资本周期](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)。
-- 可事前观察的流动性、信用和压力测试指标见 [05 风险监测指标与压力测试](../research/tracking/05-risk-monitoring-and-stress-testing.md)；阶段性历史判断见 [06](../research/tracking/06-dated-investment-research-theses.md)。
+- 可事前观察的流动性、信用和压力测试指标见[当前风险监测](../research/tracking/05-risk-monitoring-and-stress-testing.md#二核心指标口径与反证)；研究假设与待解问题见[AI产业问题池](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md#92-研究问题池2026-11-11基线)。
 
 ### 序言阅读讨论索引
 

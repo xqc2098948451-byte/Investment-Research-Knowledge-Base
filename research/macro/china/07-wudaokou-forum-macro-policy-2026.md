@@ -51,6 +51,7 @@ flowchart LR
 | 信用风险分担及政策救助 | [政策救助与风险迁移](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md#3-政策救助的稳定效应与风险迁移) |
 | AI生产率与应用价值 | [AI应用与商业化的机制](../../industry/04-ai-technology-commercialization-and-capital-cycles.md#3-ai技术与应用范式) |
 | 政策利率和国债收益 | [固定收益定价和久期](../../asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |
+| 论坛观点如何进入实证核验 | [当前可测与不可测的指标](../../tracking/05-risk-monitoring-and-stress-testing.md#一监测问题及现有资料状态) |
 
 本篇保存各位嘉宾的原始论证和讨论争议；联动链接只跳到后续研究对应的小节，不代表嘉宾共同认可这些后续推论。
 
@@ -374,7 +375,7 @@ flowchart LR
 2. **AI生产率增长不等于宏观需求同步增长**。若资本收益集中而新就业、工资或实际购买力增长不足，可能引发供需错配、价格利润承压、投资回报下降和信用收缩。该负反馈为有条件的风险机制，不是AI必然导致衰退的预言。
 3. **价格下降与新需求是重要反向机制**。AI降低商品和服务价格可能提高实际购买力；新服务、新职业与资本再投资也可能创造需求。因此不能要求名义工资必须与生产率等比例增长。
 4. **历史大萧条不可简化为“生产过剩导致危机”**。1929年后的大萧条还涉及银行危机、货币收缩与债务通缩；其启示是有效需求、金融信用和企业现金流可能互相强化，而非仅凭产能判断经济崩溃。
-5. **技术成功、公司盈利与投资周期成功必须分开判断**。AI长期可能提高社会生产率，但某轮高杠杆资本开支或股权估值仍可能失败，具体机制见合并后的 [04](../../industry/04-ai-technology-commercialization-and-capital-cycles.md)，历史阶段判断见 [06](../../tracking/06-dated-investment-research-theses.md)，不重复建立周期预测。
+5. **技术成功、公司盈利与投资周期成功必须分开判断**。AI长期可能提高社会生产率，但某轮高杠杆资本开支或股权估值仍可能失败，具体机制见合并后的 [04](../../industry/04-ai-technology-commercialization-and-capital-cycles.md)，待核验的阶段认识见[AI产业研究问题池](../../industry/04-ai-technology-commercialization-and-capital-cycles.md#92-研究问题池2026-11-11基线)，不重复建立周期预测。
 
 **阶段性收束**：
 

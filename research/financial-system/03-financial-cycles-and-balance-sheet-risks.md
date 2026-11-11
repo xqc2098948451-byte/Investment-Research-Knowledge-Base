@@ -47,6 +47,7 @@ flowchart LR
 | 跨国产业：AI直接/间接融资 | [AI产业的融资层级与合同义务](../industry/04-ai-technology-commercialization-and-capital-cycles.md#6-股权债务私募信贷与系统传染) |
 | 金融资产：信用紧缩与资产回报 | [利率、利差及股债资产共振](../asset-markets/asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益) |
 | 国际融资：币种错配与流动性 | [美元融资与跨境风险](../global/cross-border-monetary-and-capital-flows.md#2-全球冲击如何分别作用于国家产业与资产) |
+| 风险验证：现金偿付及机构敞口 | [现金缺口与机构传染测试](../tracking/05-risk-monitoring-and-stress-testing.md#三压力测试偿付能力资金期限与传染网络) |
 
 这里比较的是金融系统的制度和传染机制；国别宏观数据、产业融资细节和资产价格的实证判断均留在对应正文。
 

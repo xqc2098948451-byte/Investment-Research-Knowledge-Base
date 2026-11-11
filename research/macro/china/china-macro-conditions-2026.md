@@ -39,6 +39,7 @@ flowchart LR
 | 跨国产业：中国需求如何影响建设 | [终端收入支持产业资本回报的条件](../../industry/04-ai-technology-commercialization-and-capital-cycles.md#42-终端收入怎样支持上游硬件利润) |
 | 金融资产：收益率与久期 | [国债收益率及持有期价格风险](../../asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |
 | 国际经济：贸易与汇率反馈 | [海外需求、汇率及资本流动](../../global/cross-border-monetary-and-capital-flows.md#2-全球冲击如何分别作用于国家产业与资产) |
+| 国内金融压力：资金链及政策指标 | [中国资金与债市观测](../../tracking/05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) |
 
 中国国内经济事实仍由本篇解释；其他研究只承接相应的信用、产业、资产或跨境传导，不形成无国别区分的宏观结论。
 
