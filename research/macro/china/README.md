@@ -3,6 +3,7 @@
 | 文档 | 适合什么阅读任务 |
 | --- | --- |
 | [中国宏观｜需求、价格、汇率与部门资产负债表](./china-macro-conditions-2026.md) | 查看已形成的中国国内宏观问题、时点证据及与金融系统/产业/资产的接口 |
+| [人口空间集中｜城镇化率、都市圈与被动城镇化](./china-urbanization-metropolitan-concentration-2026.md) | 对比中国与发达经济体人口集中度，区分官方事实、李迅雷观点与线性情景 |
 | [五道口论坛：宏观政策与17位嘉宾](./07-wudaokou-forum-macro-policy-2026.md) | 查原始嘉宾观点、讨论中的政策分歧与未完成核验 |
 | [金融街论坛：利率、国债与红利](./09-financial-street-forum-rates-bonds-dividends-2026.md) | 查政策拟议/公告/执行状态和当时的金融市场讨论 |
 
