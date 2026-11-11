@@ -64,7 +64,7 @@ b_t=\frac{1+i_{\mathrm{eff},t}}{1+g_{\mathrm{nom},t}}b_{t-1}+d_t
 - https://www.cbo.gov/publication/61986
 - https://www.imf.org/en/blogs/articles/2026/10/13/rising-sovereign-yields-raise-the-fiscal-stakes
 
-**与AI专题的连接**：AI提高生产率，只有在持续形成广泛的实际产出、名义收入和应税利润后，才可能改善政府税收与债务动态；技术潜力、上市公司市值、资本开支和实际财政增收不可互相替代。AI产业的具体融资—投资—税基链条仅在[04第7节](../research/04-ai-technology-commercialization-and-capital-cycles.md)展开；前瞻指标见[05的H、P节](./05-risk-monitoring-and-stress-testing.md)。
+**与AI专题的连接**：AI提高生产率，只有在持续形成广泛的实际产出、名义收入和应税利润后，才可能改善政府税收与债务动态；技术潜力、上市公司市值、资本开支和实际财政增收不可互相替代。AI产业的具体融资—投资—税基链条仅在[04第7节](../../industry/04-ai-technology-commercialization-and-capital-cycles.md)展开；前瞻指标见[05的H、P节](../../tracking/05-risk-monitoring-and-stress-testing.md)。
 
 **待验证问题**：中国低核心通胀与上游成本上涨能否同时缓解；人民币实际有效汇率及出口利润的净变化；美国有效平均债务成本与名义GDP增速差、基本赤字如何共同变化；AI引致的税基增长能否覆盖其融资与其他财政支出压力。
 
@@ -171,7 +171,7 @@ AI 资产上涨
 
 泡沫调整时至少有三条财政路径：① 股价/资本利得兑现减少，相关税收受扰；② 投资下降经就业、企业利润、消费传向实际与名义GDP；③ 风险偏好下降可能压低无风险利率，但财政赤字、期限溢价及通胀压力也可能推高长期国债利率，因此不能从“AI股灾”单向预测美债上涨或下跌。
 
-研究时优先记录：**生产率水平与广泛行业应用**、税收收入/GDP、基本赤字/GDP、有效平均国债利率与名义GDP增速的差额，并区分事前预期与已实现税收。主权债务公式、2026财年财政基准见[03第5.3节](../research/03-financial-cycles-and-balance-sheet-risks.md)；指标口径见[05 H节](./05-risk-monitoring-and-stress-testing.md)。
+研究时优先记录：**生产率水平与广泛行业应用**、税收收入/GDP、基本赤字/GDP、有效平均国债利率与名义GDP增速的差额，并区分事前预期与已实现税收。主权债务公式、2026财年财政基准见[03第5.3节](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md)；指标口径见[05 H节](../../tracking/05-risk-monitoring-and-stress-testing.md)。
 
 **替代情景**：股市估值下跌并不否定AI技术，设施利用率提高、算力价格下降仍可能促进应用扩散。财政净效应应按多年实际经济与税收轨迹检验，不能以当期科技股市值替代。
 

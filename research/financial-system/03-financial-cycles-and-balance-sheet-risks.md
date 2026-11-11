@@ -54,9 +54,9 @@ flowchart LR
 
 ## 研究边界
 
-- [02](../reading/02-cycle-reading-and-economic-research-framework.md)是**书籍来源、逐篇复盘及书内讨论形成的通用经济分析方法**的统一入口。
+- [02](../../reading/02-cycle-reading-and-economic-research-framework.md)是**书籍来源、逐篇复盘及书内讨论形成的通用经济分析方法**的统一入口。
 - 本文件仅保留上述阅读之外（或在其基础上进一步扩展）的**长期金融脆弱性、触发器、政策风险迁移与股债损失传播**；不把2008之后的金融体系分析归因于2000年代原书。
-- 稳定投资纪律归 [01](../system/01-investment-philosophy-and-risk-principles.md)，AI特殊融资结构归 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，可观察指标及偿付/流动性压力测试归 [05](./05-risk-monitoring-and-stress-testing.md)。
+- 稳定投资纪律归 [01](../../system/01-investment-philosophy-and-risk-principles.md)，AI特殊融资结构归 [04](../industry/04-ai-technology-commercialization-and-capital-cycles.md)，可观察指标及偿付/流动性压力测试归 [05](../tracking/05-risk-monitoring-and-stress-testing.md)。
 
 **旧编号对应**：旧06第14、15、16、17节分别对应本文件第1、2、3、4节；旧第1—13节在现02的跨篇提炼中按照逻辑主题重组，原版可由Git历史回溯。
 
@@ -258,7 +258,7 @@ flowchart TB
 
 2000科技股泡沫与2008次贷危机可以作为**不同传导渠道的对照**，不是互斥的资产分类。金融危机的破坏力应分析资产负债表网络和现金时间表，而不只是资产最大跌幅。
 
-AI场景中的简化损失顺序示例及项目、股东层融资穿透见 [04 第6节](../research/04-ai-technology-commercialization-and-capital-cycles.md)。
+AI场景中的简化损失顺序示例及项目、股东层融资穿透见 [04 第6节](../industry/04-ai-technology-commercialization-and-capital-cycles.md)。
 
 ## 5. 金融系统与国别宏观的传导接口
 
