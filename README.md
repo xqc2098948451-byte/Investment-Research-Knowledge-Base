@@ -36,6 +36,12 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 周期不是日历：历史提供反馈机制，不提供必然的危机时点
 ```
 
+## 持续演化的研究工作流（04试点）
+
+**阅读路径**：[04 AI研究总图](./04-ai-technology-commercialization-and-capital-cycles.md#ai研究总图) → 根据稳定节点ID进入机制正文及必要局部放大图 → 在[04第9节问题池](./04-ai-technology-commercialization-and-capital-cycles.md#9-投资研究提问与监测)跟踪未解决问题 → 在[05](./05-risk-monitoring-and-stress-testing.md#p-2026-11-11ai持仓集中资本开支兑现与信用传染联合前瞻指标)核对前瞻指标 → 在[06](./06-dated-investment-research-theses.md)查看带日期判断与反证。
+
+**维护规则**：新问题先定位节点、写反向解释与证据缺口；仅当重要因果关系或边界发生实质改变，才扩展总图。04是第一篇试点，03及其他专题不在本次集中重绘。详细标准见[AGENTS图谱维护规范](./AGENTS.md#4a-可演进的研究总图与问题池2026-11-11试点)。
+
 ## 文件索引
 
 仓库研究文章统一编号为 **01—10**。编号按研究逻辑排列，不再反映原始创建时间；章节内部的阅读顺序、嘉宾序号及历史判断编号维持原义。
@@ -45,7 +51,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 | 01 | [投资哲学与风险纪律](./01-investment-philosophy-and-risk-principles.md) | 投资原则、资本生存、估值与杠杆纪律 |
 | 02 | [《周期真实义》陪读与通用经济分析框架](./02-cycle-reading-and-economic-research-framework.md) | 已读八篇、工业化/资本/库存/利润与全球经济框架 |
 | 03 | [金融周期与资产负债表风险](./03-financial-cycles-and-balance-sheet-risks.md) | 金融风险传播、再通胀/汇率、名义增长与主权债务动态 |
-| 04 | [技术革命与AI产业商业化、资本周期](./04-ai-technology-commercialization-and-capital-cycles.md) | AI商业化、基础设施融资、企业现金流与估值/信用风险 |
+| 04 | [技术革命与AI产业商业化、资本周期](./04-ai-technology-commercialization-and-capital-cycles.md) | AI统一传导总图、14个稳定节点、问题池、商业化与股债风险机制 |
 | 05 | [风险监测指标与压力测试](./05-risk-monitoring-and-stress-testing.md) | 股权持仓与杠杆、项目进度、偿债压力和财政传导的前瞻指标 |
 | 06 | [投资研究判断：历史版本与待验证假设](./06-dated-investment-research-theses.md) | 42条按日期保存的历史判断、反证条件与修订 |
 | 07 | [清华五道口论坛（2026）：宏观政策与债务研究](./07-wudaokou-forum-macro-policy-2026.md) | 17位嘉宾发言讨论、综合及宏观政策假设 |
@@ -65,7 +71,7 @@ Repository role: `EVOLVING_RESEARCH_KNOWLEDGE_BASE`
 
 | 日期 | 更新内容 | 研究入口 |
 | --- | --- | --- |
-| 2026-11-11 | 宏观再通胀/人民币汇率/美国主权债务与AI投资泡沫研究串联；区分股权集中、OCF/FCF/CapEx、主动减投与债权违约路径，补充2026财报核验和判断35—42 | [03 名义债务与汇率](./03-financial-cycles-and-balance-sheet-risks.md)、[04 AI融资与现金流](./04-ai-technology-commercialization-and-capital-cycles.md)、[05 P节联合监测](./05-risk-monitoring-and-stress-testing.md)、[06 判断35—42](./06-dated-investment-research-theses.md) |
+| 2026-11-11 | 宏观再通胀/人民币汇率/美国主权债务与AI投资泡沫研究串联；补充2026财报核验及判断35—42。本日后续以04为试点新增可演化总图、稳定节点与问题池，05/06补上节点映射，AGENTS明确图谱维护规则。 | [03 名义债务与汇率](./03-financial-cycles-and-balance-sheet-risks.md)、[04 AI融资与现金流](./04-ai-technology-commercialization-and-capital-cycles.md)、[05 P节联合监测](./05-risk-monitoring-and-stress-testing.md)、[06 判断35—42](./06-dated-investment-research-theses.md) |
 | 2026-11-01 | 《黑天鹅》第五章已读：心理学证据与证实偏差、反例的评价尺度、证伪意识与证据评价能力 | [10 第十三节](./10-black-swan-reading-plan-and-uncertainty.md#十三2026-11-01第五章不能只靠过去的经验来判断证实偏差与证据权衡已读复盘) |
 | 2026-11-01 | 《黑天鹅》第四章已读：火鸡归纳问题、历史证据支持范围、扩大样本与识别结构性风险的独立讨论 | [10 第十二节](./10-black-swan-reading-plan-and-uncertainty.md#十二2026-11-01第四章1001天如何避免成为失败者火鸡问题与历史证据边界已读复盘) |
 | 2026-10-29 | 《黑天鹅》第三章《极端斯坦与平均斯坦》已读：两种随机世界的定义、极端值影响与统计适用边界 | [10 第十一节](./10-black-swan-reading-plan-and-uncertainty.md#十一2026-10-29第三章极端斯坦与平均斯坦定义特点及统计含义已读复盘) |
