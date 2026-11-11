@@ -601,7 +601,7 @@
 
 ## 8. 使用与链接
 
-- 宏观长期结构、资本和库存周期的书籍衍生通用研究方法，见 [02《周期真实义》跨篇提炼](../reading/02-cycle-reading-and-economic-research-framework.md)；书外金融危机及信用传染机制见 [03](../research/03-financial-cycles-and-balance-sheet-risks.md)。本文件专注于**空间配置与主权货币制度**，不重复已记录的机制。
+- 宏观长期结构、资本和库存周期的书籍衍生通用研究方法，见 [02《周期真实义》跨篇提炼](../reading/02-cycle-reading-and-economic-research-framework.md)；书外金融危机及信用传染机制见 [03](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)。本文件专注于**空间配置与主权货币制度**，不重复已记录的机制。
 - 本专题没有自动生成任何“2026年城市赢家”、土地交易报价、房地产配置比例或地方债信用评级。当期事实和政策必须另行核验。
 - 理论背景关键词：agglomeration economies、spatial equilibrium、optimal currency area（最优货币区）、fiscal federalism、original sin / monetary sovereignty（概念需区分）、transfer problem（国际转移问题）、Lewis turning point。
 

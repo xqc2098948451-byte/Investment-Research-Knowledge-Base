@@ -6,7 +6,7 @@
 > 覆盖范围：截至2026-10-17共同讨论并明确读完的八篇文章。  
 > 编排方法：按本次陪读的**已读顺序**编号，而非冒充出版社的正式章节编号；文章标题以阅读记录为准。  
 > 证据边界：这是对读书讨论的归纳，**不是原文逐段摘录或全部历史预测的验证报告**。作者观点、我们对机制的解释、事后修正及研究假设须分开。  
-> **定位（2026-10-28）**：包含八篇已读文章的逐篇复盘及由讨论提炼的**通用经济分析框架**。逐篇证据与跨篇归纳属于同一研究链，不是两套独立理论；通用框架不是原书第九篇。书外金融周期、危机救助与股债损失传播另见 [03](../research/03-financial-cycles-and-balance-sheet-risks.md)，投资纪律见 [01](../system/01-investment-philosophy-and-risk-principles.md)。
+> **定位（2026-10-28）**：包含八篇已读文章的逐篇复盘及由讨论提炼的**通用经济分析框架**。逐篇证据与跨篇归纳属于同一研究链，不是两套独立理论；通用框架不是原书第九篇。书外金融周期、危机救助与股债损失传播另见 [03](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)，投资纪律见 [01](../system/01-investment-philosophy-and-risk-principles.md)。
 
 ## 陪读状态与使用方式（2026-11-11结构修订）
 
@@ -443,7 +443,7 @@
 6. **从经济判断回到资产价格**：技术和产业繁荣、企业自由现金流、股东回报、购买价格与持有资金期限是不同问题。
 7. **给出反证**：优先使用判断当时即可取得的现实数据，注明来源和日期；无法核实则写“未验证”，不能用事后高低点和幸存者倒推唯一正确路径。
 
-**使用边界**：此节是书内八篇讨论抽象后的**通用经济分析框架**，不是新写的原书章节，更不是资产配置规则。后续独立展开的长期金融周期、政策救助、触发器和股权/债权损失机制统一见 [03书外金融专题](../research/03-financial-cycles-and-balance-sheet-risks.md)；AI的特殊资本结构见 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，事前监测口径见 [05](../research/05-risk-monitoring-and-stress-testing.md)，长期投资纪律见 [01](../system/01-investment-philosophy-and-risk-principles.md)。
+**使用边界**：此节是书内八篇讨论抽象后的**通用经济分析框架**，不是新写的原书章节，更不是资产配置规则。后续独立展开的长期金融周期、政策救助、触发器和股权/债权损失机制统一见 [03书外金融专题](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)；AI的特殊资本结构见 [04](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)，事前监测口径见 [05](../research/tracking/05-risk-monitoring-and-stress-testing.md)，长期投资纪律见 [01](../system/01-investment-philosophy-and-risk-principles.md)。
 
 ## 后续阅读如何继续维护
 

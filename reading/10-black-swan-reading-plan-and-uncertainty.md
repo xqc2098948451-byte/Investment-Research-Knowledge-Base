@@ -70,7 +70,7 @@
 
 **第三，不能只从已发生危机的样本总结规律。** 假如若干危机前均发生信用扩张，也应检查有多少信用扩张时期**没有**发生危机；否则存在结果选择偏差、后见之明偏差，并可能将必要条件误作充分条件。历史机制识别需要对照案例、反例和事前可观察的信息。
 
-**第四，案例仅用于区分传播机制。** 对话中以2000年互联网泡沫与2008年金融危机作比较：估值损失与产业投资收缩，不必然形成债务链式违约；若抵押、杠杆和金融网络深度绑定，资产跌价可能被放大为系统性信用问题。这是用于提出研究问题的结构性比较，具体严重程度与因果权重仍需资料验证；详细金融传播机制沿用[03 金融周期与资产负债表风险](../research/03-financial-cycles-and-balance-sheet-risks.md)，不在此重复全文。
+**第四，案例仅用于区分传播机制。** 对话中以2000年互联网泡沫与2008年金融危机作比较：估值损失与产业投资收缩，不必然形成债务链式违约；若抵押、杠杆和金融网络深度绑定，资产跌价可能被放大为系统性信用问题。这是用于提出研究问题的结构性比较，具体严重程度与因果权重仍需资料验证；详细金融传播机制沿用[03 金融周期与资产负债表风险](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)，不在此重复全文。
 
 ### 8.4 投资研究推论与适用边界
 
@@ -283,7 +283,7 @@
 3. **因果机制**：解释为什么过去稳定、未来又可能发生状态转换；注意可反证的替代解释。
 4. **适用边界**：明确历史证据支持何种结论、哪些潜在条件尚未经过检验。
 
-**投资研究含义**：连续稳定盈利本身不能证明一种策略没有严重尾部风险。需要研究收益来源、杠杆、流动性、强制退出机制及历史样本中的清盘主体。但不能反过来断言稳定收益策略必然暗含灾难性风险。具体资产或配置规则仍沿用[01 投资哲学与风险纪律](../system/01-investment-philosophy-and-risk-principles.md)和[05 风险监测与压力测试](../research/05-risk-monitoring-and-stress-testing.md)，本节不新设交易纪律。
+**投资研究含义**：连续稳定盈利本身不能证明一种策略没有严重尾部风险。需要研究收益来源、杠杆、流动性、强制退出机制及历史样本中的清盘主体。但不能反过来断言稳定收益策略必然暗含灾难性风险。具体资产或配置规则仍沿用[01 投资哲学与风险纪律](../system/01-investment-philosophy-and-risk-principles.md)和[05 风险监测与压力测试](../research/tracking/05-risk-monitoring-and-stress-testing.md)，本节不新设交易纪律。
 
 ### 12.5 本章收束与后续问题
 
@@ -426,8 +426,8 @@
 ### 与其他专题的分工
 
 - 书籍的认识论、概率分布和作者论证留在本文件；已经形成并确认的稳定投资纪律见 [01 投资哲学与风险纪律](../system/01-investment-philosophy-and-risk-principles.md)，不直接根据读书计划改写纪律。
-- 金融危机传播、杠杆及偿付能力机制见 [03 金融周期与资产负债表风险](../research/03-financial-cycles-and-balance-sheet-risks.md)；AI基础设施与商业化错配见 [04 技术革命与AI资本周期](../research/04-ai-technology-commercialization-and-capital-cycles.md)。
-- 可事前观察的流动性、信用和压力测试指标见 [05 风险监测指标与压力测试](../research/05-risk-monitoring-and-stress-testing.md)；阶段性历史判断见 [06](../research/06-dated-investment-research-theses.md)。
+- 金融危机传播、杠杆及偿付能力机制见 [03 金融周期与资产负债表风险](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)；AI基础设施与商业化错配见 [04 技术革命与AI资本周期](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)。
+- 可事前观察的流动性、信用和压力测试指标见 [05 风险监测指标与压力测试](../research/tracking/05-risk-monitoring-and-stress-testing.md)；阶段性历史判断见 [06](../research/tracking/06-dated-investment-research-theses.md)。
 
 ### 序言阅读讨论索引
 
