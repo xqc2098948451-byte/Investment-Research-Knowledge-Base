@@ -49,6 +49,8 @@ flowchart LR
 | 中国政策工具如何影响资金条件 | [金融街论坛：政策利率和资金市场](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md#4-政策利率走廊与资金市场分层) |
 | 中国价格、收入与融资 | [中国宏观：需求与成本型通胀](../macro/china/china-macro-conditions-2026.md#中国物价与名义现金流需求型与成本型冲击的区别) |
 | 美国财政与名义融资成本 | [美国宏观：债务与名义增长](../macro/united-states/us-fiscal-debt-and-ai-2026.md#美国财政债务口径原0353-主权债务的正确比较口径) |
+| 国际货币：美元融资与跨境条件 | [美元与跨境货币网络](../global/cross-border-monetary-and-capital-flows.md#1-现有讨论全球需求美元金融网络与替代成本) |
+| 宏观政策：收入、清欠及有效投资 | [五道口宏观政策分歧](../macro/china/07-wudaokou-forum-macro-policy-2026.md#93-主要政策分歧资金投入何处如何恢复内生增长) |
 
 ## 一、监测问题及现有资料状态
 

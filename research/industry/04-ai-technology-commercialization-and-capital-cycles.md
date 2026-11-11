@@ -57,6 +57,7 @@ flowchart LR
 | 金融系统：损失承担和信用链 | [权益损失、债务与传染机制](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播) |
 | 金融资产：产业盈利如何进入证券价格 | [行业指数、ETF与实际股东收益](../asset-markets/asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) |
 | 国际经济：跨境订单与资本 | [全球需求及跨境风险传导](../global/cross-border-monetary-and-capital-flows.md#2-全球冲击如何分别作用于国家产业与资产) |
+| 资金承受：AI项目现金与信用压力 | [资金与信用压力测试](../tracking/05-risk-monitoring-and-stress-testing.md#三压力测试偿付能力资金期限与传染网络) |
 
 这里只标注产业的外部输入与反馈。宏观财政、金融机构网络和ETF定价等具体论证请直接查阅目标正文，不能从本篇的产业研究图推导它们已发生。
 
