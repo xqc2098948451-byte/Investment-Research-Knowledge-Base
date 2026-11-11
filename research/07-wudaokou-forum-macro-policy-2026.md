@@ -375,7 +375,7 @@ AI 既可能提高生产率、创造持续收入并改善债务可持续性，�
 2. **AI生产率增长不等于宏观需求同步增长**。若资本收益集中而新就业、工资或实际购买力增长不足，可能引发供需错配、价格利润承压、投资回报下降和信用收缩。该负反馈为有条件的风险机制，不是AI必然导致衰退的预言。
 3. **价格下降与新需求是重要反向机制**。AI降低商品和服务价格可能提高实际购买力；新服务、新职业与资本再投资也可能创造需求。因此不能要求名义工资必须与生产率等比例增长。
 4. **历史大萧条不可简化为“生产过剩导致危机”**。1929年后的大萧条还涉及银行危机、货币收缩与债务通缩；其启示是有效需求、金融信用和企业现金流可能互相强化，而非仅凭产能判断经济崩溃。
-5. **技术成功、公司盈利与投资周期成功必须分开判断**。AI长期可能提高社会生产率，但某轮高杠杆资本开支或股权估值仍可能失败，具体机制见合并后的 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，历史阶段判断见 [06](../system/06-dated-investment-research-theses.md)，不重复建立周期预测。
+5. **技术成功、公司盈利与投资周期成功必须分开判断**。AI长期可能提高社会生产率，但某轮高杠杆资本开支或股权估值仍可能失败，具体机制见合并后的 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，历史阶段判断见 [06](./06-dated-investment-research-theses.md)，不重复建立周期预测。
 
 **阶段性收束**：
 
@@ -517,4 +517,4 @@ AI 既可能提高生产率、创造持续收入并改善债务可持续性，�
 - AI的净生产率、就业和实际工资效应，以及其商业现金流能否覆盖资本开支和新增信用；
 - 全球美元资产负债结构、货币替代成本、国际人民币安全资产真实需求与金融开放风险。
 
-**去重及来源说明**：本节仅为跨嘉宾综合；具体个人论证见第3节，经济反馈机制见第1节，数据验证路径见第6节。AI技术、商业化及融资机制参见 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，监测口径参见 [05](../system/05-risk-monitoring-and-stress-testing.md)；宏观经济分析步骤的书籍衍生框架参见 [02](../reading/02-cycle-reading-and-economic-research-framework.md)；金融风险转移的书外扩展见 [03](../research/03-financial-cycles-and-balance-sheet-risks.md)。主办方完整速记与报告链接见本文开头第0节。
+**去重及来源说明**：本节仅为跨嘉宾综合；具体个人论证见第3节，经济反馈机制见第1节，数据验证路径见第6节。AI技术、商业化及融资机制参见 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，监测口径参见 [05](./05-risk-monitoring-and-stress-testing.md)；宏观经济分析步骤的书籍衍生框架参见 [02](../reading/02-cycle-reading-and-economic-research-framework.md)；金融风险转移的书外扩展见 [03](../research/03-financial-cycles-and-balance-sheet-risks.md)。主办方完整速记与报告链接见本文开头第0节。

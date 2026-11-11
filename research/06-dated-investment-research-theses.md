@@ -19,7 +19,7 @@
 | 2026-10-26 | 32—34 | [利率制度、国债与红利资产](#2026-10-26金融街论坛之后的境内股债制度观察) |
 | 2026-11-11 | 35—42 | [再通胀、主权债务与AI资本周期联合复核](#2026-11-11宏观名义约束与ai估值资本开支信用风险联合复核) |
 
-**阅读方法**：AI机制见 [04](./04-ai-technology-commercialization-and-capital-cycles.md)；从《周期真实义》陪读提炼的一般经济分析步骤见 [02跨篇提炼](../reading/02-cycle-reading-and-economic-research-framework.md)；金融危机的后续独立扩展见 [03](./03-financial-cycles-and-balance-sheet-risks.md)。可观察指标见 [05](../system/05-risk-monitoring-and-stress-testing.md)。编号不代表2026-10-28重新验证；判断23—25仅为历史竞争性假设，原编号09的OpenAI公司战略专题已删除（现09为金融街论坛研究）。
+**阅读方法**：AI机制见 [04](./04-ai-technology-commercialization-and-capital-cycles.md)；从《周期真实义》陪读提炼的一般经济分析步骤见 [02跨篇提炼](../reading/02-cycle-reading-and-economic-research-framework.md)；金融危机的后续独立扩展见 [03](./03-financial-cycles-and-balance-sheet-risks.md)。可观察指标见 [05](./05-risk-monitoring-and-stress-testing.md)。编号不代表2026-10-28重新验证；判断23—25仅为历史竞争性假设，原编号09的OpenAI公司战略专题已删除（现09为金融街论坛研究）。
 
 ## 当前核心判断
 
@@ -112,11 +112,11 @@ AI → 生产率提高 → 潜在增长提高
 
 ## 需要重点验证的问题
 
-本期关注的终端AI付费、应用收入、云厂商CapEx、GPU利用率、私募融资、项目杠杆及金融传染等问题，已集中为 [05 A—I、K—N节的监测口径](../system/05-risk-monitoring-and-stress-testing.md)。基础设施调整后的应用价值迁移见 [04 第4节](./04-ai-technology-commercialization-and-capital-cycles.md)，宏观生产率与债务假设见 [04 第7节](./04-ai-technology-commercialization-and-capital-cycles.md)。**原始问题属于本日研究基线，后续直接在相应专题维护指标，避免复制清单。**
+本期关注的终端AI付费、应用收入、云厂商CapEx、GPU利用率、私募融资、项目杠杆及金融传染等问题，已集中为 [05 A—I、K—N节的监测口径](./05-risk-monitoring-and-stress-testing.md)。基础设施调整后的应用价值迁移见 [04 第4节](./04-ai-technology-commercialization-and-capital-cycles.md)，宏观生产率与债务假设见 [04 第7节](./04-ai-technology-commercialization-and-capital-cycles.md)。**原始问题属于本日研究基线，后续直接在相应专题维护指标，避免复制清单。**
 
 ## 当前策略思想
 
-本期行动取向是**不依赖预测崩盘时点、避免高杠杆强制卖出、保留流动性、对高凸性机会控制损失上限**。作为阶段性快照保留；完整的稳定投资纪律见 [01 第5、8—11节](../system/01-investment-philosophy-and-risk-principles.md)，情景与监测的对应关系见 [05 J节](../system/05-risk-monitoring-and-stress-testing.md)。不据此自动改变配置或产品规则。
+本期行动取向是**不依赖预测崩盘时点、避免高杠杆强制卖出、保留流动性、对高凸性机会控制损失上限**。作为阶段性快照保留；完整的稳定投资纪律见 [01 第5、8—11节](../system/01-investment-philosophy-and-risk-principles.md)，情景与监测的对应关系见 [05 J节](./05-risk-monitoring-and-stress-testing.md)。不据此自动改变配置或产品规则。
 
 ---
 
@@ -272,7 +272,7 @@ Loss Absorbing Capacity
 
 ## 2026-10-08｜新增待验证问题
 
-本轮新增的第一损失股权层、收入冲击下的DSCR、到期墙、PIK与non-accrual、半流动基金赎回、银行/保险传染及Hyperscaler自由现金流问题，统一进入 [05 K—N节](../system/05-risk-monitoring-and-stress-testing.md) 的压力测试和指标定义。
+本轮新增的第一损失股权层、收入冲击下的DSCR、到期墙、PIK与non-accrual、半流动基金赎回、银行/保险传染及Hyperscaler自由现金流问题，统一进入 [05 K—N节](./05-risk-monitoring-and-stress-testing.md) 的压力测试和指标定义。
 
 **另需保留的宏观问题**：AI股权财富及CapEx收益能否传导至居民工资、广泛就业和持续消费，还是更多留在资产与资本投入端？这属于需求与分配的研究假设，相关讨论见 [07 第3.17、9.3节](./07-wudaokou-forum-macro-policy-2026.md)。
 
@@ -384,7 +384,7 @@ OpenAI 已公开说明其覆盖算力、模型、开发者平台与产品的全�
 
 - **AI能力/收入与价值捕获**：模型改进、成本下降、部署收益、平台经济租的相对速度，见 [04 第3—5节](./04-ai-technology-commercialization-and-capital-cycles.md)。
 - **新能源汽车、医药、航空航天**：出清与现金流、临床与支付概率、认证交付及服务经济性，见 [04 第8节](./04-ai-technology-commercialization-and-capital-cycles.md)。
-- **OpenAI研发、产品与伙伴生态**：核心模型投资回报、平台自营边界、伙伴竞争和转换成本，历史判断保留于本文件23—25，可观察的公开指标见 [05 M节](../system/05-risk-monitoring-and-stress-testing.md)；原编号09的OpenAI公司战略专项已删除（现09另为金融街论坛研究）。
+- **OpenAI研发、产品与伙伴生态**：核心模型投资回报、平台自营边界、伙伴竞争和转换成本，历史判断保留于本文件23—25，可观察的公开指标见 [05 M节](./05-risk-monitoring-and-stress-testing.md)；原编号09的OpenAI公司战略专项已删除（现09另为金融街论坛研究）。
 
 ---
 
@@ -442,7 +442,7 @@ D1/D2缺少全产业公开口径，D3仅用于终端收入方向性验证，不�
 
 ### 待验证问题（续）
 
-第27—32项围绕同口径AI股债融资比例、SPV与合同义务、**股权持有人上层借款**、终端真实付费、强制清算节点及对银行/保险/养老金的传染展开。融资事实、证据边界与间接杠杆案例见 [04 第6节](./04-ai-technology-commercialization-and-capital-cycles.md)；D1/D2/D3的统计限制、现金流与流动性压力测试见 [05 N节](../system/05-risk-monitoring-and-stress-testing.md)。历史问题保留于此索引，不再重复完整数据采集清单。
+第27—32项围绕同口径AI股债融资比例、SPV与合同义务、**股权持有人上层借款**、终端真实付费、强制清算节点及对银行/保险/养老金的传染展开。融资事实、证据边界与间接杠杆案例见 [04 第6节](./04-ai-technology-commercialization-and-capital-cycles.md)；D1/D2/D3的统计限制、现金流与流动性压力测试见 [05 N节](./05-risk-monitoring-and-stress-testing.md)。历史问题保留于此索引，不再重复完整数据采集清单。
 
 ---
 
@@ -454,7 +454,7 @@ D1/D2缺少全产业公开口径，D3仅用于终端收入方向性验证，不�
 
 **阶段性判断**：部分AI基础设施仍处投资扩张阶段，但不代表全产业已进入成熟商业化，也不能推出AI股票仍处牛市早期。特定硬件供应商利润和大型云厂商CapEx不能证明下游所有项目的ROIC；公开财务数据、来源和阶段反例见 [04 第7.4节](./04-ai-technology-commercialization-and-capital-cycles.md)。
 
-**核验条件**：终端客户持续付费、有效任务ROI、CapEx/FCF、设备订单及取消率、GPU利用率与租价、供应商盈利预期和项目再融资约束。具体指标口径见 [05](../system/05-risk-monitoring-and-stress-testing.md)，融资传导见 [04 第6节](./04-ai-technology-commercialization-and-capital-cycles.md)。本文件只保存带日期的阶段判断。
+**核验条件**：终端客户持续付费、有效任务ROI、CapEx/FCF、设备订单及取消率、GPU利用率与租价、供应商盈利预期和项目再融资约束。具体指标口径见 [05](./05-risk-monitoring-and-stress-testing.md)，融资传导见 [04 第6节](./04-ai-technology-commercialization-and-capital-cycles.md)。本文件只保存带日期的阶段判断。
 
 ## 2026-10-26｜金融街论坛之后的境内股债制度观察
 
@@ -476,7 +476,7 @@ D1/D2缺少全产业公开口径，D3仅用于终端收入方向性验证，不�
 
 利率下行可能利好国债价格和红利资产折现估值，但若来源于经济疲弱，银行息差、盈利与分红可能承压；通胀/期限溢价上行可能让国债和红利股同时下跌。被动ETF降低管理成本，不等于上市公司净分配或股东总回报改善。需区分所持红利指数权重、TSR、股息覆盖率、银行净息差与国债期限曲线。
 
-**专题与验证口径**：见 [09金融街论坛政策专题](./09-financial-street-forum-rates-bonds-dividends-2026.md) 及 [05风险监测O节](../system/05-risk-monitoring-and-stress-testing.md)。以上均是2026-10-26阶段研究快照，不覆盖旧判断，不触发实际配置调整。
+**专题与验证口径**：见 [09金融街论坛政策专题](./09-financial-street-forum-rates-bonds-dividends-2026.md) 及 [05风险监测O节](./05-risk-monitoring-and-stress-testing.md)。以上均是2026-10-26阶段研究快照，不覆盖旧判断，不触发实际配置调整。
 
 ## 2026-11-11｜宏观名义约束与AI估值—资本开支—信用风险联合复核
 
@@ -512,7 +512,7 @@ D1/D2缺少全产业公开口径，D3仅用于终端收入方向性验证，不�
 
 **用户假设**：风险承受能力偏低的部分主动/指数基金持有人可能在泡沫破裂时造成踩踏。**修正**：强制卖盘是否出现更取决于杠杆、保证金、基金赎回结构、做市深度与共同风险因子；被动市值加权基金不会仅因成分股下跌自动卖出。
 
-**验证**：ETF一级净申赎、杠杆去化、主经纪商余额、保证金和市场深度；指标在[05 P节](../system/05-risk-monitoring-and-stress-testing.md)。
+**验证**：ETF一级净申赎、杠杆去化、主经纪商余额、保证金和市场深度；指标在[05 P节](./05-risk-monitoring-and-stress-testing.md)。
 
 ### 判断40：头部科技企业FCF恶化不等于经营现金流已恶化，更不等于马上无力投资
 
@@ -524,12 +524,12 @@ D1/D2缺少全产业公开口径，D3仅用于终端收入方向性验证，不�
 
 **核心新假设**：当AI新增投资的预期回报低于其资本成本，即使巨头仍持有现金，也可能自愿减少CapEx。上游订单和数据中心现金回收随后下降，才可能在SPV、贷款和债券市场显现违约风险。这个路径无需先发生银行危机。
 
-**反证/验证**：若巨头继续投资且实际项目ROIC改善、运营商现金流足以覆盖债务，则该传导失效。对应[04第6.12节](./04-ai-technology-commercialization-and-capital-cycles.md)与[05 P节](../system/05-risk-monitoring-and-stress-testing.md)。
+**反证/验证**：若巨头继续投资且实际项目ROIC改善、运营商现金流足以覆盖债务，则该传导失效。对应[04第6.12节](./04-ai-technology-commercialization-and-capital-cycles.md)与[05 P节](./05-risk-monitoring-and-stress-testing.md)。
 
 ### 判断42：估值泡沫破裂、实体投资逆转、系统性信用收缩是三种不同结局
 
 **研究修正**：债权及担保网络决定系统性金融传染的关键路径，但股权财富效应、市场杠杆强平和实体投资缩减也能在没有大规模违约时伤害GDP与税收；不能把“股市暴跌”等同于“2008式系统危机”，也不能仅因债务融资存在就断言其必然发生。
 
-**验证**：是否出现跨机构资产负债表被迫缩减、非AI资产抛售和授信冻结，且资本开支/利润/税收在何种顺序变化。监测见[05 K、N、P节](../system/05-risk-monitoring-and-stress-testing.md)。
+**验证**：是否出现跨机构资产负债表被迫缩减、非AI资产抛售和授信冻结，且资本开支/利润/税收在何种顺序变化。监测见[05 K、N、P节](./05-risk-monitoring-and-stress-testing.md)。
 
 **修订关系**：35—38补充判断9、10与宏观债务约束；39—42扩展判断18、26—31，将原先较抽象的“AI信用化”落实到2026年最新财报口径、项目进度、股权市场结构和可验证的反证条件。**不是对旧版的无痕覆盖**，也不是资产配置或自动交易授权。
