@@ -15,14 +15,14 @@
 | 目录 | 主类型 | 应存储的内容 | 不应该做的事 |
 | --- | --- | --- | --- |
 | [reading/](./reading/README.md) | 书籍陪读 | 书籍/版本、实际已读范围、**原书记忆线索/案例**、当时疑惑、作者论证、讨论修正及跨章联系 | 强制复述或自测、虚构个人阅读记忆、把未读当已读 |
-| [research/](./research/README.md) | 现象或资料驱动独立研究 | 经济现象、当期快照、来源事实、竞争性机制、证据反例、问题及日期修订 | 强制套用通用经济模型、把论坛各位嘉宾的表述混成统一结论 |
-| [system/](./system/README.md) | 研究工具、原则和历史归档 | 已明确形成的投资原则、风险监测指标与压力测试、有日期的研究判断 | 将所有研究正文再复制一遍、把阶段判断作为交易策略默认值 |
+| [research/](./research/README.md) | 现象或资料驱动独立研究 | 经济现象、**专题监测指标与有日期的判断档案**、当期快照、来源事实、竞争性机制、证据反例及修订 | 强制套用通用经济模型、把论坛各位嘉宾的表述混成统一结论 |
+| [system/](./system/README.md) | **通用经济研究框架** | 从阅读与独立研究提炼出的跨国家/行业/周期方法、条件性经济机制、风险分析方法、投资哲学与纪律 | AI与政策专项指标、当期行情、未验证历史判断或统一的危机日历 |
 
 ### 2.1 当前文档归属（保留原历史编号）
 
 - reading：[02《周期真实义》八篇已读](./reading/02-cycle-reading-and-economic-research-framework.md)、[08《大国大城》前七章读完且本轮结项](./reading/08-great-cities-spatial-economics-and-debt.md)（第8—9章未读）、[10《黑天鹅》序言及第1—5章](./reading/10-black-swan-reading-plan-and-uncertainty.md)（6—18章仍是计划）。
-- research：[03金融周期](./research/03-financial-cycles-and-balance-sheet-risks.md)、[04 AI资本周期](./research/04-ai-technology-commercialization-and-capital-cycles.md)、[07五道口论坛](./research/07-wudaokou-forum-macro-policy-2026.md)、[09金融街论坛](./research/09-financial-street-forum-rates-bonds-dividends-2026.md)。
-- system：[01投资原则](./system/01-investment-philosophy-and-risk-principles.md)、[05前瞻监测](./system/05-risk-monitoring-and-stress-testing.md)、[06研究判断的42项历史版本](./system/06-dated-investment-research-theses.md)。
+- research：[03金融周期](./research/03-financial-cycles-and-balance-sheet-risks.md)、[04 AI资本周期](./research/04-ai-technology-commercialization-and-capital-cycles.md)、[05特定时期风险监测](./research/05-risk-monitoring-and-stress-testing.md)、[06带日期研究判断](./research/06-dated-investment-research-theses.md)、[07五道口论坛](./research/07-wudaokou-forum-macro-policy-2026.md)、[09金融街论坛](./research/09-financial-street-forum-rates-bonds-dividends-2026.md)。
+- system：[经济研究方法](./system/economic-research-methods.md)、[经济运行机制](./system/economic-mechanisms.md)、[金融风险分析方法](./system/financial-risk-methods.md)、[01投资哲学与风险纪律](./system/01-investment-philosophy-and-risk-principles.md)。原system/05、06仅保留迁移入口。
 - 根目录原01—10文件是兼容迁移入口；**唯一维护正文在新路径**。迁移前的旧目录和更新记录保存在[历史档案](./system/REPOSITORY_HISTORY.md)。新增文件名称不必受原01—10编号约束；未经必要不要反复改名。
 
 ## 3. 陪读写作结构：记忆线索优先
@@ -57,12 +57,23 @@ reading的主要用途是**读者以后重看笔记时，通过熟悉的概念�
 - 实线仅是有机制的条件性传导，不代表已被当前数据识别为因果；虚线标明相关、共同冲击或反馈。图下注明反例、未满足条件和证据缺口。
 - 不因图好看而强行添加新议题或补充不存在的事实；一份文章中的关联内容能在图上找到入口，局部细节在正文深入。
 
+### 4.2 跨专题通用内容的提炼与更新
+
+只在明确其**跨国家、跨行业、跨周期**的适用逻辑、限制和证伪条件后，才由阅读/独立研究提炼到system。不得因为一种机制在AI或中国案例中看似成立，就宣布其在其他国家和行业必然有效。
+
+**必要步骤**：原案例与证据日期 → 提炼变量、因果方向及条件 → 比较不同国家/行业/周期的相似案例和反例 → 明确可能失效的制度/金融约束 → 写成可复用分析方法或条件性机制，注明来自哪个原专题 → 后续反证到来时更新条件。
+
+- [经济研究方法](./system/economic-research-methods.md)管因果识别与口径；
+- [经济运行机制](./system/economic-mechanisms.md)管需求供给、成本利润、增长债务等条件性传导；
+- [金融风险方法](./system/financial-risk-methods.md)管权益损失、债务付款、信用/流动性传染；
+- [投资哲学与风险纪律](./system/01-investment-philosophy-and-risk-principles.md)管稳定约束，不自动转化成具体账户的仓位或交易参数。
+
 ## 5. 去重与版本归属
 
 - 02书籍导出的经济分析框架来源仍在02的已读跨篇区域；03金融危机与债务机制属于独立研究，不能写成周金涛原文。
-- 04研究当期AI产业机制和阶段证据；05记录指标、偿付/流动性压力测试与可测性；06只保存带日期的历史判断和证伪。交叉引用而不复制各专题的大段正文。
+- 04研究当期AI产业机制和阶段证据；**research/05**记录特定时期指标及压力情景；**research/06**保存带日期的历史判断和证伪；**system**只保留抽象后可跨情境复核的研究方法、经济机制和投资纪律。专题记录与通用规律互相引用，不机械复制全文。
 - 股权损失、债权减值和银行/非银信用收缩分开核验；损失吸收、现金偿债、机构网络不能机械相加。缺全行业股债融资口径时写“不可测”，不可用单笔案例估总体。
-- 06已经记录的42条历史判断必须保留其形成日期与争议；新证据改变结论时添加修订关系，不把旧快照重新命名为今日评级。
+- 06（现research目录）已经记录的42条历史判断必须保留形成日期与争议；新证据改变结论时添加修订关系，不把旧快照当作通用经济规律或今日评级。
 
 ## 6. Git提交前的检查
 

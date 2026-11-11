@@ -443,7 +443,7 @@
 6. **从经济判断回到资产价格**：技术和产业繁荣、企业自由现金流、股东回报、购买价格与持有资金期限是不同问题。
 7. **给出反证**：优先使用判断当时即可取得的现实数据，注明来源和日期；无法核实则写“未验证”，不能用事后高低点和幸存者倒推唯一正确路径。
 
-**使用边界**：此节是书内八篇讨论抽象后的**通用经济分析框架**，不是新写的原书章节，更不是资产配置规则。后续独立展开的长期金融周期、政策救助、触发器和股权/债权损失机制统一见 [03书外金融专题](../research/03-financial-cycles-and-balance-sheet-risks.md)；AI的特殊资本结构见 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，事前监测口径见 [05](../system/05-risk-monitoring-and-stress-testing.md)，长期投资纪律见 [01](../system/01-investment-philosophy-and-risk-principles.md)。
+**使用边界**：此节是书内八篇讨论抽象后的**通用经济分析框架**，不是新写的原书章节，更不是资产配置规则。后续独立展开的长期金融周期、政策救助、触发器和股权/债权损失机制统一见 [03书外金融专题](../research/03-financial-cycles-and-balance-sheet-risks.md)；AI的特殊资本结构见 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，事前监测口径见 [05](../research/05-risk-monitoring-and-stress-testing.md)，长期投资纪律见 [01](../system/01-investment-philosophy-and-risk-principles.md)。
 
 ## 后续阅读如何继续维护
 

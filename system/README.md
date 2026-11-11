@@ -1,10 +1,28 @@
-# 跨专题研究系统｜System
+# 跨专题通用经济研究框架｜System
 
-本目录保存已沉淀的原则、风险工具与版本记录，不与陪读或研究论文混写。
+**定位（2026-11-11）**：从陪读和独立研究中提炼的、可用于不同国家、行业和经济周期的**研究方法、条件性经济运行机制、投资哲学与风险纪律**。
 
-- [01｜投资哲学与风险纪律](./01-investment-philosophy-and-risk-principles.md)
-- [05｜风险监测指标与压力测试](./05-risk-monitoring-and-stress-testing.md)
-- [06｜有日期的历史研究判断（截至2026-11-11共42项）](./06-dated-investment-research-theses.md)
-- [迁移前README与旧版索引](./REPOSITORY_HISTORY.md)（仅审计，不是当前目录）
+“通用”指能够移植**分析问题的方式和带适用前提的机制**，不等于所有国家、行业及历史时期都产生相同结果。每篇保持来源链接、边界、反例和可证伪性，不能用一国或一轮行情推出普遍预测。
 
-[返回总目录](../README.md)
+| 通用篇章 | 主要职责 |
+| --- | --- |
+| [经济研究方法](./economic-research-methods.md) | 研究单位、实际/名义、存量/流量、平均/边际、冲击识别、反证与跨情境适用性 |
+| [经济运行机制](./economic-mechanisms.md) | 供需和通胀、成本与利润、资本投入和回报、人口与资源配置、汇率、主权债务动态 |
+| [金融风险分析](./financial-risk-methods.md) | 股权与债权损失、偿付能力/现金流期限、资金错配、风险传染、压力测试方法 |
+| [投资哲学与风险纪律](./01-investment-philosophy-and-risk-principles.md) | 长期价值与证券价格、避免强制退出、杠杆与尾部风险约束 |
+
+## 从专题提炼为通用知识
+
+**读书或观察现象 → 在reading/research记录来源与争议 → 找到可复用变量、必要条件和反例 → 跨国家/行业/周期检验 → 在本目录提炼方法与机制 → 后续新证据继续修订。**
+
+- 原书章节及当时的讨论仍在[reading](../reading/README.md)，通用方法不冒充作者原文。
+- AI企业财报、政策执行状态、专题指标、历史判断仍在[research](../research/README.md)，不写进通用经济理论。
+- 本目录中的条件性机制**不是**数学定律、危机时间表或用户账户的交易规则。
+
+## 已从system移回独立研究的记录
+
+- 原05的AI/中国债市专项指标现由[research/05](../research/05-risk-monitoring-and-stress-testing.md)维护。
+- 原06的42项有日期的研究判断现由[research/06](../research/06-dated-investment-research-theses.md)维护。
+- 两个旧位置保留导航入口，不再维护正文，避免把特定时期的跟踪记录误当通用规律。
+
+[返回仓库首页](../README.md)

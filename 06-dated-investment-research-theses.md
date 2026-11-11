@@ -1,6 +1,6 @@
 # 迁移导航｜06｜投资研究判断：历史版本与待验证假设
 
-本文件为历史路径兼容入口；**唯一维护的正文**已移至[新路径](./system/06-dated-investment-research-theses.md)。
+本文件为历史路径兼容入口；**唯一维护的正文**已移至[新路径](./research/06-dated-investment-research-theses.md)。
 
 原有章节内容没有删除，旧Git版本仍可回溯。链接如含章节锚点，请在新正文按相同标题跳转。
 

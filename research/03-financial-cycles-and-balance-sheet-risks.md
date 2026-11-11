@@ -21,7 +21,7 @@
 
 - [02](../reading/02-cycle-reading-and-economic-research-framework.md)是**书籍来源、逐篇复盘及书内讨论形成的通用经济分析方法**的统一入口。
 - 本文件仅保留上述阅读之外（或在其基础上进一步扩展）的**长期金融脆弱性、触发器、政策风险迁移与股债损失传播**；不把2008之后的金融体系分析归因于2000年代原书。
-- 稳定投资纪律归 [01](../system/01-investment-philosophy-and-risk-principles.md)，AI特殊融资结构归 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，可观察指标及偿付/流动性压力测试归 [05](../system/05-risk-monitoring-and-stress-testing.md)。
+- 稳定投资纪律归 [01](../system/01-investment-philosophy-and-risk-principles.md)，AI特殊融资结构归 [04](../research/04-ai-technology-commercialization-and-capital-cycles.md)，可观察指标及偿付/流动性压力测试归 [05](./05-risk-monitoring-and-stress-testing.md)。
 
 **旧编号对应**：旧06第14、15、16、17节分别对应本文件第1、2、3、4节；旧第1—13节在现02的跨篇提炼中按照逻辑主题重组，原版可由Git历史回溯。
 
@@ -264,7 +264,7 @@ b_t=\frac{1+i_{\mathrm{eff},t}}{1+g_{\mathrm{nom},t}}b_{t-1}+d_t
 - https://www.cbo.gov/publication/61986
 - https://www.imf.org/en/blogs/articles/2026/10/13/rising-sovereign-yields-raise-the-fiscal-stakes
 
-**与AI专题的连接**：AI提高生产率，只有在持续形成广泛的实际产出、名义收入和应税利润后，才可能改善政府税收与债务动态；技术潜力、上市公司市值、资本开支和实际财政增收不可互相替代。AI产业的具体融资—投资—税基链条仅在[04第7节](../research/04-ai-technology-commercialization-and-capital-cycles.md)展开；前瞻指标见[05的H、P节](../system/05-risk-monitoring-and-stress-testing.md)。
+**与AI专题的连接**：AI提高生产率，只有在持续形成广泛的实际产出、名义收入和应税利润后，才可能改善政府税收与债务动态；技术潜力、上市公司市值、资本开支和实际财政增收不可互相替代。AI产业的具体融资—投资—税基链条仅在[04第7节](../research/04-ai-technology-commercialization-and-capital-cycles.md)展开；前瞻指标见[05的H、P节](./05-risk-monitoring-and-stress-testing.md)。
 
 **待验证问题**：中国低核心通胀与上游成本上涨能否同时缓解；人民币实际有效汇率及出口利润的净变化；美国有效平均债务成本与名义GDP增速差、基本赤字如何共同变化；AI引致的税基增长能否覆盖其融资与其他财政支出压力。
 

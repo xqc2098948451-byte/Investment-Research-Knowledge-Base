@@ -8,9 +8,9 @@
 | --- | --- | --- |
 | 读完原文后，通过关键案例与当时的讨论线索找回记忆 | **书籍陪读** | [reading/](./reading/README.md) |
 | 从经济现象、AI财报、政策、访谈或论坛发言形成可检验判断 | **独立研究** | [research/](./research/README.md) |
-| 查询风险纪律、指标定义和带日期的旧判断 | **研究系统** | [system/](./system/README.md) |
+| 查询跨国家、行业、周期可迁移的经济研究方法、运行机制与风险纪律 | **跨专题通用框架** | [system/](./system/README.md) |
 
-**分流原则**：原著章节为学习对象 → 陪读；经济现象/资料引发的问题 → 独立研究；跨专题工具及历史记录 → 研究系统。论坛材料属于来源驱动的独立研究，不能直接当书籍陪读。
+**分流原则**：原著章节为学习对象 → 陪读；特定经济现象、公司数据、政策及带日期的判断/监测 → 独立研究；经陪读和独立研究提炼、具备**跨国家／行业／周期可迁移性的研究方法、条件性经济规律、投资哲学和风险纪律** → 跨专题通用框架。通用不等于不受制度与时期约束。
 
 ## 书籍陪读：reading/
 
@@ -26,18 +26,25 @@
 - [04｜AI产业与资本周期：2026年阶段性研究及问题池](./research/04-ai-technology-commercialization-and-capital-cycles.md)
 - [07｜五道口论坛：17位嘉宾来源观点、独立讨论与未完成核验](./research/07-wudaokou-forum-macro-policy-2026.md)
 - [09｜金融街论坛：利率、债券、红利与政策状态](./research/09-financial-street-forum-rates-bonds-dividends-2026.md)
+- [05｜AI及中国债市专项风险监测和压力测试（按原研究期）](./research/05-risk-monitoring-and-stress-testing.md)
+- [06｜截至2026-11-11形成的42条历史判断及反证](./research/06-dated-investment-research-theses.md)
 
 **独立研究时**：观察与来源日期 → 问题 → 竞争解释 → 条件性传导 → 可得证据和反例 → 研究进度与修订；股票估值、企业现金流、信用违约和宏观增长须逐层区分。
 
-## 研究系统：system/
+## 跨专题通用经济研究框架：system/
 
-- [01｜投资哲学和风险纪律](./system/01-investment-philosophy-and-risk-principles.md)
-- [05｜前瞻风险指标与压力测试](./system/05-risk-monitoring-and-stress-testing.md)
-- [06｜带日期的42条历史判断、争议与反证](./system/06-dated-investment-research-theses.md)
+这是从阅读和独立研究中**抽象出来的通用方法与经济运行规律**，而不是存放具体公司的当期数据、未证实的历史判断或政策监测清单。
+
+- [经济研究方法：问题口径、因果识别、反证与跨情境迁移](./system/economic-research-methods.md)
+- [经济运行机制：供需、价格利润、资本回报、资源配置、汇率与债务](./system/economic-mechanisms.md)
+- [金融风险方法：股权/债权损失、现金缺口、网络传染及压力测试](./system/financial-risk-methods.md)
+- [01｜投资哲学与风险纪律](./system/01-investment-philosophy-and-risk-principles.md)
+
+**来源可追溯**：每个通用机制都保留原来的陪读和研究来源及适用条件；不同国家、行业、周期若出现有力反例，应及时修订，而不是照搬前一轮行情结论。
 
 ## 以后怎样持续添加内容
 
-新增书籍用[陪读模板](./reading/_TEMPLATE.md)；新增经济现象研究用[独立研究模板](./research/_TEMPLATE.md)。原01—10编号仍作为历史文章身份，不是目录的机械阅读顺序。各篇的作者原话、实际读者问题、AI推论、外部证据必须分清来源。
+新增书籍用[陪读模板](./reading/_TEMPLATE.md)；新增经济现象研究用[独立研究模板](./research/_TEMPLATE.md)。新的方法应先在原专题经证据和反例检验，再提炼至[跨专题通用框架](./system/README.md)。原01—10编号仍作为历史文章身份，不是目录的机械阅读顺序。各篇的作者原话、实际读者问题、AI推论、外部证据必须分清来源。
 
 所有旧根目录01—10文件均保留了**迁移提示**，并指向各自唯一的新正文；[迁移前README及旧研究更新索引](./system/REPOSITORY_HISTORY.md)保留审计用途。新研究不应再修改旧根目录入口文件。
 
