@@ -36,7 +36,17 @@ flowchart LR
     A -.->|"估值与融资成本反馈"| I
 ~~~
 
-**跨层归属**：国别宏观分别见[中国](../macro/china/china-macro-conditions-2026.md)及[美国](../macro/united-states/us-fiscal-debt-and-ai-2026.md)；产业见[AI研究](../industry/04-ai-technology-commercialization-and-capital-cycles.md)；金融机构和非银融资见[系统比较](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)；国际资本与外汇联系见[全球接口](../global/cross-border-monetary-and-capital-flows.md)。证券价格与持有期收益的实证判断才由本文负责；不同国家影响强度不可直接视为相同。
+**联动窗口｜直达关联正文**
+
+| 对应的研究问题 | 目标章节 |
+| --- | --- |
+| 中国：价格环境与货币变化 | [人民币汇率与企业成本](../macro/china/china-macro-conditions-2026.md#人民币汇率与进口价格相对价格出口收入与政策权衡) |
+| 美国：国债供给和名义增长 | [美国主权债务和有效利率](../macro/united-states/us-fiscal-debt-and-ai-2026.md#美国财政债务口径原0353-主权债务的正确比较口径) |
+| 产业：实际付费与利润来源 | [AI价值链的现金回收](../industry/04-ai-technology-commercialization-and-capital-cycles.md#42-终端收入怎样支持上游硬件利润) |
+| 金融系统：估值损失与信用传导 | [风险从股权进入债权和机构网络](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播) |
+| 国际经济：汇率与跨境风险溢价 | [跨境融资冲击与资产表现](../global/cross-border-monetary-and-capital-flows.md#2-全球冲击如何分别作用于国家产业与资产) |
+
+联动窗口指向影响资产定价的具体机制；本篇仅评价这些机制如何进入价格与持有收益，不把外部专题内容合并到资产研究正文。
 
 ## 当前研究边界与分工
 

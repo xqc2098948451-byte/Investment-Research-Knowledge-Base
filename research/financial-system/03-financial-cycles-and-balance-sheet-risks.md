@@ -38,7 +38,17 @@ flowchart LR
     G -->|"外币融资和跨境风险"| F
 ~~~
 
-**链接与归属**：[中国宏观](../macro/china/china-macro-conditions-2026.md)独立研究国内需求/价格/地方财政；[美国宏观](../macro/united-states/us-fiscal-debt-and-ai-2026.md)独立研究财政债务与生产率；[产业](../industry/04-ai-technology-commercialization-and-capital-cycles.md)负责技术和商业化；[金融资产](../asset-markets/asset-markets-and-pricing-research.md)负责价格与收益；[跨境金融](../global/cross-border-monetary-and-capital-flows.md)负责国际货币联系。这里只比较金融制度及风险传播，不合并各国宏观数据。
+**联动窗口｜直达关联正文**
+
+| 对应的研究问题 | 目标章节 |
+| --- | --- |
+| 中国：通胀、进口成本与债务人回款 | [中国价格冲击与偿债现金流](../macro/china/china-macro-conditions-2026.md#中国物价与名义现金流需求型与成本型冲击的区别) |
+| 美国：有效利率与主权债务 | [美国债务与有效融资成本](../macro/united-states/us-fiscal-debt-and-ai-2026.md#美国财政债务口径原0353-主权债务的正确比较口径) |
+| 跨国产业：AI直接/间接融资 | [AI产业的融资层级与合同义务](../industry/04-ai-technology-commercialization-and-capital-cycles.md#6-股权债务私募信贷与系统传染) |
+| 金融资产：信用紧缩与资产回报 | [利率、利差及股债资产共振](../asset-markets/asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益) |
+| 国际融资：币种错配与流动性 | [美元融资与跨境风险](../global/cross-border-monetary-and-capital-flows.md#2-全球冲击如何分别作用于国家产业与资产) |
+
+这里比较的是金融系统的制度和传染机制；国别宏观数据、产业融资细节和资产价格的实证判断均留在对应正文。
 
 ## 研究入口与日期快照｜2026-11-11
 
