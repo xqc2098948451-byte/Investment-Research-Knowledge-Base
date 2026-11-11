@@ -1,57 +1,40 @@
-# 投资研究知识库｜陪读、独立研究与研究系统
+# 投资研究知识库｜从学习到经济与市场应用
 
-> **人阅读与辅助修改，AI主要负责写入和维护。** 本仓库保存有来源、日期与争议的持续研究材料，不是实时市场评级、资产配置指令或自动交易授权。
+> **使用模式**：人主要阅读、讨论并辅助修改；AI主要整理、检索和维护。这里不复制金融基础课程，而是把已经学到的知识应用到现实宏观经济、产业、金融系统与金融资产研究；不是实时交易建议或产品配置指令。
 
-## 阅读导航
-
-| 我现在想做什么？ | 类型 | 入口 |
+| 入口 | 读者在这里看到什么 | AI在这里写什么 |
 | --- | --- | --- |
-| 读完原文后，通过关键案例与当时的讨论线索找回记忆 | **书籍陪读** | [reading/](./reading/README.md) |
-| 从国家宏观、产业、金融系统和金融资产市场的联系中形成可检验判断 | **独立研究** | [research/](./research/README.md) |
-| 查询跨国家、行业、周期可迁移的经济研究方法、运行机制与风险纪律 | **跨专题通用框架** | [system/](./system/README.md) |
+| **[reading｜书籍陪读](./reading/README.md)** | 已读章节的关键故事、记忆线索、原书机制及当时的疑惑/修正 | 已确认阅读的章节与讨论，不自动生成测试或未读笔记 |
+| **[research｜应用研究](./research/README.md)** | 现实国家、产业、金融系统与金融资产的研究地图、证据、问题、结论和跨层联系 | 按研究对象写入有时间边界的专题，主图和跨层接口图在开头 |
+| **[system｜通用经济框架](./system/README.md)** | 可跨国家/产业/周期使用的研究方法、经济运行机制与投资纪律 | 从已讨论的内容抽象条件性机制及限制，不把当期判断提升为定律 |
 
-**仓库分工**：本仓库负责把已经学习过的经济与金融知识应用于真实研究，并将**国家宏观、跨国产业、金融系统比较和金融资产市场**连接起来。personal-finance-knowledge 是基础概念、金融数学与投资工具的**学习课程仓库**，本次不修改；实际债券、股票指数、ETF等金融资产研究属于本仓库的research。reading记录读书过程，system提炼跨情境方法。
+## Research｜按研究对象查找
 
-## 书籍陪读：reading/
+| 研究层级 | 阅读入口 | 组织规则 |
+| --- | --- | --- |
+| **国家/社会宏观** | [中国](./research/macro/china/README.md) · [美国](./research/macro/united-states/README.md) | **不同国家分开**；已讨论的收入、财政、通胀与社会部门按本国制度解释 |
+| **国际经济连接** | [国际货币与跨境资本](./research/global/README.md) | 联系各国贸易、外需、汇率、国际收支、资本与融资 |
+| **跨国产业** | [AI与其他产业研究](./research/industry/README.md) | 按产业共性组织，比较不同国家的条件，不发展单家公司深度研究 |
+| **金融系统比较** | [金融周期与资产负债表](./research/financial-system/README.md) | 银行、非银、信用和政策机制统一研究，但明确各国制度差异 |
+| **金融资产市场** | [债券、行业指数与ETF](./research/asset-markets/README.md) | 把宏观、产业和融资条件转化成可检验的价格、风险溢价及回报研究 |
+| **证据与判断档案** | [指标和历史判断](./research/tracking/README.md) | 记录特定时期的监测、压力情景与原有42条日期判断 |
 
-- [02｜周金涛《周期真实义》八篇已读复习与跨篇提炼](./reading/02-cycle-reading-and-economic-research-framework.md)（八篇是实际阅读顺序，不是全书章节统计）
-- [08｜陆铭《大国大城》前七章已读、已结项；第8—9章未读](./reading/08-great-cities-spatial-economics-and-debt.md)
-- [10｜塔勒布《黑天鹅》序言及1—5章已读；6—18章是未完成计划](./reading/10-black-swan-reading-plan-and-uncertainty.md)
+**读图方式**：每篇research文章开头先看**本篇主图**，再看**跨层接口图**；复杂机制的局部图在正文。不把所有国家和产业画成一张看似必然的宏观因果图。
 
-**陪读资料的用途**：读完后再次回看时，通过原书关键词、具体案例、当时讨论的疑惑、修正后的认识及章节间联系，唤起以前的阅读记忆。**无需主动复述、答题或测试**；未读计划不能冒充已读。
+## Reading｜已读书籍与记忆线索
 
-## 现象及资料驱动研究：research/
+| 书籍 | 确认的阅读状态 | 打开 |
+| --- | --- | --- |
+| 周金涛《周期真实义》 | 按实际讨论顺序读完8篇 | [逐篇复习](./reading/02-cycle-reading-and-economic-research-framework.md) |
+| 陆铭《大国大城》 | 前7章已读、本轮结项；第8—9章未读 | [七章回顾](./reading/08-great-cities-spatial-economics-and-debt.md) |
+| 塔勒布《黑天鹅》 | 序言与前5章已读；6—18章仍是计划 | [章节及读后讨论](./reading/10-black-swan-reading-plan-and-uncertainty.md) |
 
-- [03｜金融周期、通胀、人民币汇率与主权债务](./research/03-financial-cycles-and-balance-sheet-risks.md)
-- [04｜AI产业与资本周期：2026年阶段性研究及问题池](./research/04-ai-technology-commercialization-and-capital-cycles.md)
-- [07｜五道口论坛：17位嘉宾来源观点、独立讨论与未完成核验](./research/07-wudaokou-forum-macro-policy-2026.md)
-- [09｜金融街论坛：利率、债券、红利与政策状态](./research/09-financial-street-forum-rates-bonds-dividends-2026.md)
-- [金融资产市场研究｜国债、行业指数、ETF、风险溢价与跨层传导](./research/asset-markets-and-pricing-research.md)
-- [05｜AI及中国债市专项风险监测和压力测试（按原研究期）](./research/05-risk-monitoring-and-stress-testing.md)
-- [06｜截至2026-11-11形成的42条历史判断及反证](./research/06-dated-investment-research-theses.md)
+**学习与应用的仓库边界**：[personal-finance-knowledge](https://github.com/xqc2098948451-byte/personal-finance-knowledge) 是金融理论和工具的课程学习库；**本仓库负责应用与连接知识，包括金融资产市场研究**。两者没有自动同步和写入关系，此次重构仅修改本仓库。
 
-**独立研究时**：观察与来源日期 → 问题 → 竞争解释 → 条件性传导 → 可得证据和反例 → 研究进度与修订。**行业共性研究不等于个股深度分析**；金融系统解释信用及融资机制，金融资产研究解释这些变化如何进入国债、行业指数、ETF等资产的价格与回报。
+## 维护与来源
 
-## 跨专题通用经济研究框架：system/
+- [AGENTS｜AI写入规则](./AGENTS.md)：先定位唯一正文，保留作者/读者/AI归因、事实来源、数据时期、历史反例及人工修改。
+- [research文章模板](./research/_TEMPLATE.md) · [reading陪读模板](./reading/_TEMPLATE.md)。
+- 研究经过的历史版本由Git保存；正式目录仅有reading/research/system，不创建旧路径跳转文件。
 
-这是从阅读和独立研究中**抽象出来的通用方法与经济运行规律**，而不是存放具体公司的当期数据、未证实的历史判断或政策监测清单。
-
-- [经济研究方法：问题口径、因果识别、反证与跨情境迁移](./system/economic-research-methods.md)
-- [经济运行机制：供需、价格利润、资本回报、资源配置、汇率与债务](./system/economic-mechanisms.md)
-- [金融风险方法：股权/债权损失、现金缺口、网络传染及压力测试](./system/financial-risk-methods.md)
-- [01｜投资哲学与风险纪律](./system/01-investment-philosophy-and-risk-principles.md)
-
-**来源可追溯**：每个通用机制都保留原来的陪读和研究来源及适用条件；不同国家、行业、周期若出现有力反例，应及时修订，而不是照搬前一轮行情结论。
-
-## 阅读与AI维护的分工
-
-**人类读者**：从上面的主题链接进入正文，直接查看关键结论、具体证据、当时的疑问及修订过程；可以修改Markdown或要求AI修正。文章编号只是稳定的文件识别，不要求按编号阅读。
-
-**AI写入者**：先阅读[AGENTS写入规范](./AGENTS.md)与目标目录README，再核对已有正文和研究来源；用户明确授权后才写入。**只将研究产出写入本仓库，不把金融市场研究搬到学习课程仓库**。新增文件使用现有三个目录，避免重复创建同义文章。普通内容修订不需要更新首页；新增或改变文章入口时才调整导航。
-
-[陪读笔记模板](./reading/_TEMPLATE.md) · [独立研究模板](./research/_TEMPLATE.md) · [通用经济研究框架](./system/README.md)
-
-## 治理与专业依据
-
-仓库角色为 EVOLVING_RESEARCH_KNOWLEDGE_BASE，与[Personal-Asset-Management](https://github.com/xqc2098948451-byte/Personal-Asset-Management)的产品规则及交易授权完全隔离。知识库内容不自动更改配置、久期、风险阈值、业务规则或代码部署。详见[AGENTS维护约定](./AGENTS.md)。
-
+**治理**：本知识库独立于 [Personal-Asset-Management](https://github.com/xqc2098948451-byte/Personal-Asset-Management) 的产品基线。研究不自动修改个人资产配置、持仓、风险阈值或软件部署。
