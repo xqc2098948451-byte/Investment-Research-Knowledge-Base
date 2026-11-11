@@ -41,13 +41,25 @@ flowchart LR
     D -->|"反证与新观察"| R
 ~~~
 
-入口：[AI产业](../industry/04-ai-technology-commercialization-and-capital-cycles.md) · [金融系统](../financial-system/03-financial-cycles-and-balance-sheet-risks.md) · [中国宏观](../macro/china/china-macro-conditions-2026.md) · [美国宏观](../macro/united-states/us-fiscal-debt-and-ai-2026.md) · [金融资产](../asset-markets/asset-markets-and-pricing-research.md) · [指标监测](./05-risk-monitoring-and-stress-testing.md)。**每条判断仍须按实际形成日期和当时可用数据理解**。
+**联动窗口｜直达关联正文**（下列链接定位到目标文章的小节，而非文章首页）
+
+| 连接方向 | 阅读目标（直接定位正文） |
+| --- | --- |
+| 产业判断：建设阶段与资本回报 | [AI产业阶段的机构证据](../industry/04-ai-technology-commercialization-and-capital-cycles.md#73-2026-10-08机构信号阶段坐标) |
+| 金融传染：权益损失与债权传导 | [股债损失与系统性传播](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播) |
+| 中国宏观：再通胀与现金流 | [中国价格与偿债现金流](../macro/china/china-macro-conditions-2026.md#中国物价与名义现金流需求型与成本型冲击的区别) |
+| 美国宏观：财政与主权债务 | [美国债务与名义增长](../macro/united-states/us-fiscal-debt-and-ai-2026.md#美国财政债务口径原0353-主权债务的正确比较口径) |
+| 金融资产：ETF与市场集中度 | [指数与非自愿卖盘](../asset-markets/asset-markets-and-pricing-research.md#21-2026-11-11持仓集中etf赎回与非自愿卖盘) |
+| 监测：候选指标与反证 | [05指标矩阵](./05-risk-monitoring-and-stress-testing.md#二核心指标监测矩阵观察什么为何重要如何反证) |
+| 压力测试：怎样测试融资风险 | [05压力测试程序](./05-risk-monitoring-and-stress-testing.md#四压力测试程序覆盖冲击三张表传播局限) |
+
+关联说明：06保留形成时的判断，只有核验对应证据之后，才能在原判断下补充支持、削弱或修订记录。
 
 ## 一、档案定位：判断登记簿，不是实时买卖评级
 
 本篇按照**形成日期**保存42条既有研究判断，包括宏观、产业、金融系统、资产市场及不同方案的竞争性假设。截至**2026-11-11**的历史材料不等于本时点全部获得新证据验证，也不代表今天仍应持有相同立场。
 
-**判断与监测的分工**：[05](./05-risk-monitoring-and-stress-testing.md)负责**指标定义、原始观测和压力情景**；本篇负责**研究命题、理由、反证条件、不同版本之间的修订**。经济机制的完整推导仍留在各[research专题](../README.md)，通用方法留在[system](../../system/README.md)。
+**判断与监测的分工**：[05监测矩阵与数据记录](./05-risk-monitoring-and-stress-testing.md#二核心指标监测矩阵观察什么为何重要如何反证)负责**指标定义、原始观测和压力情景**；本篇负责**研究命题、理由、反证条件、不同版本之间的修订**。经济机制的完整推导仍留在各[research专题](../README.md)，通用方法留在[system](../../system/README.md)。
 
 | 研究材料 | 应当记录 | 不应发生 |
 | --- | --- | --- |

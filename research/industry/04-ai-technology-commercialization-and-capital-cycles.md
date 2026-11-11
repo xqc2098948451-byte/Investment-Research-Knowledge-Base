@@ -49,7 +49,17 @@ flowchart LR
     G -->|"国际订单/资金流动"| A
 ~~~
 
-**相应正文归属**：[美国宏观与财政债务](../macro/united-states/us-fiscal-debt-and-ai-2026.md)、[中国宏观](../macro/china/china-macro-conditions-2026.md)、[金融系统](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[金融资产市场](../asset-markets/asset-markets-and-pricing-research.md)、[国际经济](../global/cross-border-monetary-and-capital-flows.md)。这些箭头表示需要检验的接口，不把宏观债务推导或指数投资工具研究重复写入产业正文。
+**联动窗口｜直达关联正文**
+
+| 对应的研究问题 | 目标章节 |
+| --- | --- |
+| 美国：生产率与税基 | [AI影响美国财政与居民收入的假设](../macro/united-states/us-fiscal-debt-and-ai-2026.md#ai资本周期传向美国宏观来自原产业研究04的条件性假设) |
+| 中国：成本与有效需求 | [中国需求、价格与企业现金流](../macro/china/china-macro-conditions-2026.md#中国物价与名义现金流需求型与成本型冲击的区别) |
+| 金融系统：损失承担和信用链 | [权益损失、债务与传染机制](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播) |
+| 金融资产：产业盈利如何进入证券价格 | [行业指数、ETF与实际股东收益](../asset-markets/asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) |
+| 国际经济：跨境订单与资本 | [全球需求及跨境风险传导](../global/cross-border-monetary-and-capital-flows.md#2-全球冲击如何分别作用于国家产业与资产) |
+
+这里只标注产业的外部输入与反馈。宏观财政、金融机构网络和ETF定价等具体论证请直接查阅目标正文，不能从本篇的产业研究图推导它们已发生。
 
 ### 当前已覆盖的研究领域与进度
 

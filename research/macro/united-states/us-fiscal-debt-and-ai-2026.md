@@ -31,7 +31,16 @@ flowchart LR
     U <-->|"美元融资、贸易和资本流动"| X
 ~~~
 
-接口：具体产业投资与商业化见[04 AI产业](../../industry/04-ai-technology-commercialization-and-capital-cycles.md)；制度与信用传播见[03金融系统](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md)；收益率与资产价格见[金融资产研究](../../asset-markets/asset-markets-and-pricing-research.md)；跨境联系见[国际经济](../../global/cross-border-monetary-and-capital-flows.md)。
+**联动窗口｜直达关联正文**
+
+| 对应的研究问题 | 目标章节 |
+| --- | --- |
+| 产业：AI建设阶段与收入兑现 | [AI资本扩张阶段的事实及反例](../../industry/04-ai-technology-commercialization-and-capital-cycles.md#74-2026-10-18基础设施阶段复核) |
+| 金融系统：损失传导 | [金融机构的损失与被迫缩表](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播) |
+| 金融资产：美国国债与收益率 | [债券收益率、期限溢价及久期](../../asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |
+| 全球货币：美元与外部资本 | [美元网络、外需与国际融资](../../global/cross-border-monetary-and-capital-flows.md#1-现有讨论全球需求美元金融网络与替代成本) |
+
+美国的税基、财政和名义增长事实以本文为准；产业潜力、金融机构资产负债表、证券价格及美元国际网络分别在目标章节检验。
 
 ## 研究快照（非实时评级）
 

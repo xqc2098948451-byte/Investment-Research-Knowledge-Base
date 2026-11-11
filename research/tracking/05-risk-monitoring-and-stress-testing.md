@@ -42,7 +42,18 @@ flowchart LR
     R -->|"更新支持/反证"| T
 ~~~
 
-入口：[AI产业](../industry/04-ai-technology-commercialization-and-capital-cycles.md) · [金融系统](../financial-system/03-financial-cycles-and-balance-sheet-risks.md) · [中国宏观](../macro/china/china-macro-conditions-2026.md) · [金融资产](../asset-markets/asset-markets-and-pricing-research.md) · [判断档案](./06-dated-investment-research-theses.md)。本篇只维护指标及情景，不复制这些专题的研究结论。
+**联动窗口｜直达关联正文**（下列链接定位到目标文章的小节，而非文章首页）
+
+| 连接方向 | 阅读目标（直接定位正文） |
+| --- | --- |
+| 产业端：实际收入与资本回收 | [AI终端收入与硬件利润](../industry/04-ai-technology-commercialization-and-capital-cycles.md#42-终端收入怎样支持上游硬件利润) |
+| 机构风险：损失与传染 | [股债损失及跨机构传播](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播) |
+| 中国宏观：价格与现金流 | [需求型／成本型通胀](../macro/china/china-macro-conditions-2026.md#中国物价与名义现金流需求型与成本型冲击的区别) |
+| 金融资产：持仓与强制卖出 | [ETF申赎与被迫卖盘](../asset-markets/asset-markets-and-pricing-research.md#21-2026-11-11持仓集中etf赎回与非自愿卖盘) |
+| 中国政策：短端流动性 | [隔夜利率与资金分层](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md#4-政策利率走廊与资金市场分层) |
+| 历史判断：需要复核什么 | [按研究命题查判断](./06-dated-investment-research-theses.md#二研究命题群以因果问题连接不同历史判断) |
+
+关联说明：A—P是监测定义；某个指标出现变化，只能进入上述专题对应小节进一步检验，不能直接生成市场结论。
 
 ## 一、监测任务与研究状态（截至2026-11-11）
 
@@ -61,7 +72,7 @@ flowchart LR
 
 本节是**阅读和更新的工作索引**。A—P原始详细定义在本文附录保持唯一版本；**表内不新设虚构阈值或今日实时值**。
 
-| 指标层次（对应旧ID） | 关联[06判断](./06-dated-investment-research-theses.md) | 事前可观察的主要代理 | 可能支持的风险假设 | 强反例或限制 |
+| 指标层次（对应旧ID） | 关联[06研究命题](./06-dated-investment-research-theses.md#二研究命题群以因果问题连接不同历史判断) | 事前可观察的主要代理 | 可能支持的风险假设 | 强反例或限制 |
 | --- | --- | --- | --- | --- |
 | 最终需求兑现（A、N/D3） | 1、3—6、17、31、40—41 | 外部客户持续付费、客户续约/取消、独立收入及项目可验证效益 | 建设需求缺乏终端支撑 | 产业内部转售可能重复计算；真实客户收入不可得时填不可测 |
 | 资本投入与产能（B、C、D） | 3—5、13、17、31、40—41 | 已宣布/不可取消CapEx、订单、利用率、租价、库存及资产残值 | CapEx快于真实需求，形成未来供给错配 | 设备降价也可能来自效率提升、利用率口径可能不统一 |
@@ -74,7 +85,7 @@ flowchart LR
 
 **关联编号**是需要新数据支持或反证的历史判断索引，**不意味着已有证据足以支持全部判断**。
 
-**跨层阅读**：产业A—D、M的背景见[AI产业](../industry/04-ai-technology-commercialization-and-capital-cycles.md)；F/G/N/K/L/P的合同及传染机制见[金融系统](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)；O见[中国政策资料](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)；I及ETF相关观察见[金融资产研究](../asset-markets/asset-markets-and-pricing-research.md)。
+**跨层阅读的精准入口**：A—D、M的终端经济性参见[AI产业的终端收入分析](../industry/04-ai-technology-commercialization-and-capital-cycles.md#42-终端收入怎样支持上游硬件利润)；F/G/N/K/L/P的风险传播参见[金融系统的损失传播](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播)；O的政策口径参见[金融街论坛的政策效果识别](../macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md#8-前瞻监测与政策效果识别)；I的持仓拥挤和ETF市场机制参见[金融资产的ETF市场结构](../asset-markets/asset-markets-and-pricing-research.md#21-2026-11-11持仓集中etf赎回与非自愿卖盘)。
 
 ## 三、指标登记规范：以可复核的数据替代主观预警灯
 

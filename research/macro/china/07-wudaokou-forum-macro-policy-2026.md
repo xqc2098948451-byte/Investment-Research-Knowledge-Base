@@ -42,7 +42,17 @@ flowchart LR
     F -->|"政策对收益率的研究线索"| A
 ~~~
 
-入口：[中国宏观](./china-macro-conditions-2026.md)、[国际经济](../../global/cross-border-monetary-and-capital-flows.md)、[金融系统](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[跨国AI产业](../../industry/04-ai-technology-commercialization-and-capital-cycles.md)、[金融资产](../../asset-markets/asset-markets-and-pricing-research.md)。原17位嘉宾及跨主题综合完整留在本文，**这些接口只承担研究分流和引用**。
+**联动窗口｜直接定位到关联研究的正文**
+
+| 联系什么问题 | 直接阅读的小节 |
+| --- | --- |
+| 中国需求、就业与财政修复 | [中国需求与价格的机制正文](china-macro-conditions-2026.md#中国国内需求成本和汇率的机制分析) |
+| 美元及人民币国际货币体系 | [美元融资网络与货币替代](../../global/cross-border-monetary-and-capital-flows.md#1-现有讨论全球需求美元金融网络与替代成本) |
+| 信用风险分担及政策救助 | [政策救助与风险迁移](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md#3-政策救助的稳定效应与风险迁移) |
+| AI生产率与应用价值 | [AI应用与商业化的机制](../../industry/04-ai-technology-commercialization-and-capital-cycles.md#3-ai技术与应用范式) |
+| 政策利率和国债收益 | [固定收益定价和久期](../../asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |
+
+本篇保存各位嘉宾的原始论证和讨论争议；联动链接只跳到后续研究对应的小节，不代表嘉宾共同认可这些后续推论。
 
 ## 来源驱动研究状态（2026-10-19）
 
