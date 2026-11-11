@@ -19,10 +19,8 @@
 - AI企业财报、政策执行状态、专题指标、历史判断仍在[research](../research/README.md)，不写进通用经济理论。
 - 本目录中的条件性机制**不是**数学定律、危机时间表或用户账户的交易规则。
 
-## 已从system移回独立研究的记录
+## 写入边界
 
-- 原05的AI/中国债市专项指标现由[research/05](../research/05-risk-monitoring-and-stress-testing.md)维护。
-- 原06的42项有日期的研究判断现由[research/06](../research/06-dated-investment-research-theses.md)维护。
-- 两个旧位置保留导航入口，不再维护正文，避免把特定时期的跟踪记录误当通用规律。
+特定公司的财报、专项指标、政策执行状态和带日期的研究判断，保存在[独立研究](../research/README.md)，不写成跨周期定律。新的通用机制先在来源专题获得讨论及反例检验，再补到本目录，并保留来源链接。
 
 [返回仓库首页](../README.md)

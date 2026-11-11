@@ -1,8 +1,8 @@
 # 投资研究知识库｜陪读、独立研究与研究系统
 
-> 目录重构：2026-11-11。这里是持续演进的个人研究资料，不是实时市场评级、资产配置指令或自动交易授权。
+> **人阅读与辅助修改，AI主要负责写入和维护。** 本仓库保存有来源、日期与争议的持续研究材料，不是实时市场评级、资产配置指令或自动交易授权。
 
-## 选择阅读入口
+## 阅读导航
 
 | 我现在想做什么？ | 类型 | 入口 |
 | --- | --- | --- |
@@ -42,14 +42,15 @@
 
 **来源可追溯**：每个通用机制都保留原来的陪读和研究来源及适用条件；不同国家、行业、周期若出现有力反例，应及时修订，而不是照搬前一轮行情结论。
 
-## 以后怎样持续添加内容
+## 阅读与AI维护的分工
 
-新增书籍用[陪读模板](./reading/_TEMPLATE.md)；新增经济现象研究用[独立研究模板](./research/_TEMPLATE.md)。新的方法应先在原专题经证据和反例检验，再提炼至[跨专题通用框架](./system/README.md)。原01—10编号仍作为历史文章身份，不是目录的机械阅读顺序。各篇的作者原话、实际读者问题、AI推论、外部证据必须分清来源。
+**人类读者**：从上面的主题链接进入正文，直接查看关键结论、具体证据、当时的疑问及修订过程；可以修改Markdown或要求AI修正。文章编号只是稳定的文件识别，不要求按编号阅读。
 
-所有旧根目录01—10文件均保留了**迁移提示**，并指向各自唯一的新正文；[迁移前README及旧研究更新索引](./system/REPOSITORY_HISTORY.md)保留审计用途。新研究不应再修改旧根目录入口文件。
+**AI写入者**：先阅读[AGENTS写入规范](./AGENTS.md)与目标目录README，再核对已有正文和研究来源；用户明确授权后才写入。新增文件使用现有三个目录，避免重复创建同义文章。普通内容修订不需要更新首页；新增或改变文章入口时才调整导航。
+
+[陪读笔记模板](./reading/_TEMPLATE.md) · [独立研究模板](./research/_TEMPLATE.md) · [通用经济研究框架](./system/README.md)
 
 ## 治理与专业依据
 
 仓库角色为 EVOLVING_RESEARCH_KNOWLEDGE_BASE，与[Personal-Asset-Management](https://github.com/xqc2098948451-byte/Personal-Asset-Management)的产品规则及交易授权完全隔离。知识库内容不自动更改配置、久期、风险阈值、业务规则或代码部署。详见[AGENTS维护约定](./AGENTS.md)。
 
-专业方法（组合借鉴、不是直接照搬）：[Cornell Notes](https://lsc.cornell.edu/notes.html)、[墨尔本大学批判性阅读](https://students.unimelb.edu.au/academic-skills/reading-writing-and-referencing/reading-and-note-taking/how-to-read-effectively-and-critically)、[CFA事实与意见分离](https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-b)、[Cochrane持续研究更新](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-21)、[Diátaxis文档分类](https://diataxis.fr/)。
