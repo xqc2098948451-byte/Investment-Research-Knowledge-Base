@@ -5,7 +5,7 @@
 | 研究层级 | 当前已有资料 | 入口 |
 | --- | --- | --- |
 | **国别宏观** | 中国的收入、通胀、汇率、地方财政；美国的名义增长、财政债务及AI生产率问题 | [国家宏观总目录](./macro/README.md) |
-| **国际经济联系** | 经常账户、全球最终需求、美元及人民币跨境融资与资本流动 | [跨境经济](./global/README.md) |
+| **国际经济联系** | 经常账户、美元跨境融资与资本流动，战争能源冲击与滞胀比较 | [跨境经济](./global/README.md) |
 | **跨国产业** | AI技术、商业化、基础设施资本开支、价值捕获和融资约束 | [产业研究](./industry/README.md) |
 | **金融系统比较** | 信用扩张、杠杆与流动性、股债损失、央行政策及国家制度差异 | [金融系统](./financial-system/README.md) |
 | **金融资产市场** | 国债收益率、股债风险、行业指数、ETF、风险溢价与持有收益 | [金融资产](./asset-markets/README.md) |
@@ -16,6 +16,7 @@
 - [中国宏观｜收入、物价与汇率](./macro/china/china-macro-conditions-2026.md)；[中国人口空间集中｜城镇化、都市圈与被动城镇化](./macro/china/china-urbanization-metropolitan-concentration-2026.md)；[美国宏观｜财政债务与AI](./macro/united-states/us-fiscal-debt-and-ai-2026.md)。
 - [五道口论坛17位嘉宾讨论](./macro/china/07-wudaokou-forum-macro-policy-2026.md)与[金融街论坛政策资料](./macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)是**有来源与日期的论坛研究**；其中跨国货币、产业与资产问题经图中接口连接到其他文章，不当成单一国家的全面宏观结论。
 - [AI跨国产业](./industry/04-ai-technology-commercialization-and-capital-cycles.md)、[金融系统与资产负债表](./financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[金融资产定价研究](./asset-markets/asset-markets-and-pricing-research.md)。
+- [1970年代滞胀与2026年能源冲击](./global/1970s-stagflation-and-2026-energy-shock.md)：区分能源成本冲击、持续性通胀、美元跨境传导及情景反证。
 
 ## 跨层边界
 
