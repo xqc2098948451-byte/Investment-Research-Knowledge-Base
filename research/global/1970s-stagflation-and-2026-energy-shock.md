@@ -44,7 +44,7 @@ flowchart LR
 | --- | --- |
 | 中国为何可能上游成本涨、终端物价温和 | [中国：需求型与成本型价格冲击](../macro/china/china-macro-conditions-2026.md#中国物价与名义现金流需求型与成本型冲击的区别) |
 | 美元国际货币与跨境资金传导 | [全球：美元网络与全球冲击](./cross-border-monetary-and-capital-flows.md#2-全球冲击如何分别作用于国家产业与资产) |
-| 美元加息何时变成外债危机 | [金融系统：1997年亚洲危机与1982年拉美对照](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#1997年亚洲金融危机外币债务与银行挤兑) |
+| 美元加息何时变成外债危机 | [金融系统：1982年拉美外债危机](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#1982年拉美债务危机) |
 | 供给冲击怎样改变企业利润 | [通用机制：供需冲击与成本利润](../../system/economic-mechanisms.md#1-需求与供给冲击同一价格方向可有相反经济含义) |
 | 通胀与增长如何传入股债价格 | [金融资产：同一宏观冲击下的不同收益](../asset-markets/asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益) |
 
