@@ -6,10 +6,13 @@
 
 | 通用篇章 | 主要职责 |
 | --- | --- |
+| [统一研究框架｜经济运行到投资判断](./integrated-economic-and-investment-framework.md) | 跨层知识地图、三条条件性反馈、历史案例比较、已读范围和研究流程；只做接口，不复制各专题证据 | 
 | [经济研究方法](./economic-research-methods.md) | 研究单位、实际/名义、存量/流量、平均/边际、冲击识别、反证与跨情境适用性 |
 | [经济运行机制](./economic-mechanisms.md) | 供需和通胀、成本与利润、资本投入和回报、人口与资源配置、汇率、主权债务动态 |
 | [金融风险分析](./financial-risk-methods.md) | 股权与债权损失、偿付能力/现金流期限、资金错配、风险传染、压力测试方法 |
 | [投资哲学与风险纪律](./01-investment-philosophy-and-risk-principles.md) | 长期价值与证券价格、避免强制退出、杠杆与尾部风险约束 |
+
+**推荐使用顺序**：先看[统一研究框架](./integrated-economic-and-investment-framework.md)判断应研究哪一层，再按实际问题进入经济研究方法、经济机制、金融风险或投资纪律；具体事实回到[research](../research/README.md)核对。统一框架是导航和跨层联动，不是第五份同义的理论全文。
 
 ## 从专题提炼为通用知识
 
