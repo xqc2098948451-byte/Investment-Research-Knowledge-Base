@@ -8,6 +8,20 @@
 | **[research｜应用研究](./research/README.md)** | 现实国家、产业、金融系统与金融资产的研究地图、证据、问题、结论和跨层联系 | 按研究对象写入有时间边界的专题，主图和跨层接口图在开头 |
 | **[system｜通用经济框架](./system/README.md)** | 可跨国家/产业/周期使用的研究方法、经济运行机制与投资纪律 | 从已讨论的内容抽象条件性机制及限制，不把当期判断提升为定律 |
 
+## 第一站｜已学内容如何形成统一解释框架（核对日：2026-11-16）
+
+**[经济运行、金融周期与投资判断：统一研究框架](./system/integrated-economic-and-investment-framework.md)** 是本仓库的跨专题总入口：从真实资源配置、有效需求、产业利润、信用与国际资金，走到证券定价、尾部风险和投资者能否持续持有。它是一套**分析顺序与反证程序**，不是一个固定时间表或已经证实的宏观预测模型。
+
+| 从既有学习提出的问题 | 已有材料与当前边界 |
+| --- | --- |
+| 工业化、人口迁移、房地产与利润轮动如何影响经济增长？ | [《周期真实义》八篇](./reading/02-cycle-reading-and-economic-research-framework.md)和[《大国大城》七章](./reading/08-great-cities-spatial-economics-and-debt.md)提供来源；需分清历史背景、边际回报与机制条件 |
+| 居民储蓄、私人去杠杆与政府扩内需是否矛盾？ | [CF40专题及中国宏观](./research/macro/china/china-macro-conditions-2026.md)与[经济机制](./system/economic-mechanisms.md)区分会计恒等式、有效需求与财政回报 |
+| 为什么一次市场冲击会扩散成金融危机，甚至对冲策略也会失败？ | [危机与资产负债表案例](./research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)及[风险方法](./system/financial-risk-methods.md)区分损失、保证金和传染 |
+| AI商业化和资本开支如何转化为资产回报？ | [AI产业](./research/industry/04-ai-technology-commercialization-and-capital-cycles.md)与[证券定价](./research/asset-markets/asset-markets-and-pricing-research.md)分开看终端现金、资本回收与买入价格 |
+| 如何对待不可预测性与历史案例？ | [《黑天鹅》已读部分](./reading/10-black-swan-reading-plan-and-uncertainty.md)约束样本外推；[风险监测](./research/tracking/05-risk-monitoring-and-stress-testing.md)仍是指标方案而非已完成的概率预测 |
+
+**复习建议**：先看统一框架的六层研究地图，再按表格直达原始已读或专题证据；需要独立应用时使用文末的七步研究流程。三个目录各保留唯一正文，避免再复制一套“总复习版”的专题全文。
+
 ## Research｜按研究对象查找
 
 | 研究层级 | 阅读入口 | 组织规则 |

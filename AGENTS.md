@@ -25,6 +25,8 @@
 - system：[经济研究方法](./system/economic-research-methods.md)、[经济运行机制](./system/economic-mechanisms.md)、[金融风险分析方法](./system/financial-risk-methods.md)、[01投资哲学与风险纪律](./system/01-investment-philosophy-and-risk-principles.md)。
 - **根目录仅维护README和AGENTS；正文只允许位于reading、research、system。research正文位于各研究对象子目录；不再在research根目录平铺专题文章。** 既有编号属于稳定文件名，不要求按编号阅读；新文章使用有辨识度的路径，不另建旧路径别名或同义正文副本。历史版本由Git提交记录保存。
 
+**总框架入口**：[经济运行、金融周期与投资判断](./system/integrated-economic-and-investment-framework.md)只维护从已学习内容提炼的跨层问题、条件性联动、历史比较和反证流程；不成为reading已读章节的替代品、不收纳research的实时数据、也不复制现有system三个方法正文。**先更新唯一来源，再在跨层关系实质变化时更新总框架**，避免形成第五份重复专题。它的“截至某日学习回顾”只是目录状态，不代表书籍后续章节已读或专题假设已证实。
+
 ## 2.2 AI写入协议（供自动执行）
 
 **目标是正文利于人阅读、写入过程便于AI可靠维护**。默认保持标准Markdown，不强制为每段添加机器字段或生成长篇历史日志。
@@ -98,6 +100,7 @@ reading的主要用途是**读者以后重看笔记时，通过熟悉的概念�
 
 **必要步骤**：原案例与证据日期 → 提炼变量、因果方向及条件 → 比较不同国家/行业/周期的相似案例和反例 → 明确可能失效的制度/金融约束 → 写成可复用分析方法或条件性机制，注明来自哪个原专题 → 后续反证到来时更新条件。
 
+- [跨层统一研究框架](./system/integrated-economic-and-investment-framework.md)负责定位问题与跨层接口，不承担各专题的一手证据、当期判断或完整方法推导；
 - [经济研究方法](./system/economic-research-methods.md)管因果识别与口径；
 - [经济运行机制](./system/economic-mechanisms.md)管需求供给、成本利润、增长债务等条件性传导；
 - [金融风险方法](./system/financial-risk-methods.md)管权益损失、债务付款、信用/流动性传染；
