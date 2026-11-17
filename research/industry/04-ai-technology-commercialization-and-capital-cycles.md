@@ -471,14 +471,14 @@ AI 终端收入
 - **Federal Reserve**：已经观察到部分软件/私募信贷资产质量担忧和半流动基金赎回压力，但 gate 和长期资本结构目前仍提供一定缓冲。
   - https://www.federalreserve.gov/publications/2026-may-financial-stability-report-funding-risks.htm
 
-##### 当前周期坐标（研究归纳，不是机构官方评级）
+##### 2026-10-08阶段性证据与未定判断（研究归纳，不是机构评级）
 
-```
-技术周期：中期
-AI 基础设施投资周期：中后期扩张
-股票估值周期：偏后期
-信用周期：由早中期向更深金融化过渡
-```
+| 层次 | 已有证据支持 | 尚不能判定 |
+| --- | --- | --- |
+| 技术与应用 | 机构未否定AI技术价值；收入和生产率仍是回报检验重点 | 组织级应用回报能否普遍兑现 |
+| 基础设施投资 | 资本开支扩张，外部融资的重要性上升 | 建设峰值及投资回报 |
+| 股票估值 | 高估值与持仓集中是机构关注的风险 | 缺少同口径估值和现金流对照，不能给出统一周期位置 |
+| 信用 | 债务及私募信贷的作用上升 | 全行业杠杆、到期缺口和金融机构传染程度 |
 
 最值得警惕的组合不是“AI 股票很贵”，而是：
 
@@ -523,7 +523,7 @@ AI应用与融资机制见本篇第3—6节；有效指标口径在[05核心指�
 
 ## C. 产业估值、融资结构与风险传导
 
-**证据与推论分开阅读**：历史融资合同、2026年公司披露的现金流及资本开支在**6.8、6.11节**；估值、权益/债权缓冲和Private Credit的条件性传导在**5、6.1—6.9节**；产业调整后的不同结果在**6.12节**。这些资料不是同一观察期，不能将各企业的单季与滚动十二个月数字直接合并。
+**证据与推论分开阅读**：历史融资合同、2026年公司披露的现金流及资本开支见[6.8 各层融资](#68-各层融资表外义务及间接杠杆)与[6.11 财务现金流](#611-2026-11-11经营现金流资本开支与债权成本的三层检验)；估值、权益/债权缓冲和Private Credit的条件性传导见[第5节](#5-实体资本纸面财富与估值叙事)和[第6节](#6-股权债务私募信贷与系统传染)；产业调整后的不同结果见[6.12 信息传导](#612-2026-11-11ai泡沫调整的信息传导估值资本开支和信用不是同一层)。这些资料不是同一观察期，不能将各企业的单季与滚动十二个月数字直接合并。
 
 **本部分只回答AI产业如何融资、谁承担价值未兑现的损失、何时会被迫削减投资**；指数基金的申赎及市场结构细节归[金融资产市场](../asset-markets/asset-markets-and-pricing-research.md)，美国财政与居民收入归[美国宏观](../macro/united-states/us-fiscal-debt-and-ai-2026.md)。
 
@@ -856,8 +856,6 @@ AI研究要进一步穿透**企业、项目SPV和股权持有人**：同一经�
 
 **不是每个价值被提前资本化的产业都会发生金融危机。** 必须再检验债务集中程度、到期日、流动性需求及与核心金融机构的连接。
 
-建议观察 D1（直接项目债务）、D2（股权持有人间接借款）、D3（终端付费兑现）三个不同维度，定义见 [05](../tracking/05-risk-monitoring-and-stress-testing.md) N节。
-
 **指标唯一入口**：直接项目债务D1、持有人间接借款D2和终端收入D3在 [05融资指标D1/D2/D3定义](../tracking/05-risk-monitoring-and-stress-testing.md#21-专项融资指标定义与使用边界) 统一定义，通用股权/债权资产负债表传播在 [03 第4节](../financial-system/03-financial-cycles-and-balance-sheet-risks.md) 维护。
 
 #### 6.10 2026-11-11｜产业与金融资产市场的集中持仓接口
@@ -879,7 +877,8 @@ AI研究要进一步穿透**企业、项目SPV和股权持有人**：同一经�
 原始来源（官方投资者关系/SEC，金额有四舍五入）：
 - Microsoft FY2027 Q1，2026-10-28：https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast
 - Meta 2026 Q3，2026-10-21：https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/
-- Alphabet 2026 Q3 10-Q，2026-10：https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm
+- Alphabet 2026 Q3单季OCF、CapEx及FCF，2026-10-28官方财报电话会：https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx
+- Alphabet 2026 Q3 10-Q，九个月累计现金流表：https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm
 - Amazon 2026 Q3，2026-11：https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/
 - Oracle FY2027 Q1，2026-09-10：https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx
 
