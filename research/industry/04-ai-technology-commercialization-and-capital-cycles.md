@@ -711,7 +711,7 @@ AI应用与融资机制见本篇第3—6节；有效指标口径在[05核心指�
 
 #### 6.5 稳定可能制造脆弱性
 
-**类型**：通用机制在AI融资中的应用。金融周期没有固定“危机倒计时”；稳定可能降低风险溢价、鼓励杠杆与期限错配。周期层次的书籍讨论来源见 [02跨篇提炼](../../reading/02-cycle-reading-and-economic-research-framework.md)；稳定累积脆弱性、触发与政策救助的书外扩展见 [03 第1—3节](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)。
+**类型**：通用机制在AI融资中的应用。金融周期没有固定“危机倒计时”；稳定可能降低风险溢价、鼓励杠杆与期限错配。周期层次的书籍讨论来源见 [02跨篇提炼](../../reading/02-cycle-reading-and-economic-research-framework.md#跨篇提炼从八篇陪读形成的通用经济研究框架非原书篇章)；稳定累积脆弱性、触发与政策救助的书外扩展见 [03 第1—3节](../financial-system/03-financial-cycles-and-balance-sheet-risks.md)。
 
 ##### 2008 是否完成了真正出清：待验证假设
 

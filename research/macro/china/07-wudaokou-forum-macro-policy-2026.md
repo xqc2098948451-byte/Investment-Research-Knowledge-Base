@@ -447,7 +447,7 @@ flowchart LR
 - AI的净生产率、就业和实际工资效应，以及其商业现金流能否覆盖资本开支和新增信用；
 - 全球美元资产负债结构、货币替代成本、国际人民币安全资产真实需求与金融开放风险。
 
-**去重及来源说明**：本节仅为跨嘉宾综合；具体个人论证见第3节，经济反馈机制见第1节，数据验证路径见第6节。AI技术、商业化及融资机制参见 [04](../../industry/04-ai-technology-commercialization-and-capital-cycles.md)，监测口径参见 [05](../../tracking/05-risk-monitoring-and-stress-testing.md)；宏观经济分析步骤的书籍衍生框架参见 [02](../../../reading/02-cycle-reading-and-economic-research-framework.md)；金融风险转移的书外扩展见 [03](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md)。主办方完整速记与报告链接见本文开头第0节。
+**去重及来源说明**：本节仅为跨嘉宾综合；具体个人论证见第3节，经济反馈机制见第1节，数据验证路径见第6节。AI技术、商业化及融资机制参见 [04](../../industry/04-ai-technology-commercialization-and-capital-cycles.md)，监测口径参见 [05](../../tracking/05-risk-monitoring-and-stress-testing.md)；宏观经济分析的[通用研究步骤](../../../system/economic-research-methods.md#一从现象走到可检验解释)及其[02八篇阅读来源](../../../reading/02-cycle-reading-and-economic-research-framework.md#跨篇提炼从八篇陪读形成的通用经济研究框架非原书篇章)分别维护；金融风险转移的书外扩展见 [03](../../financial-system/03-financial-cycles-and-balance-sheet-risks.md)。主办方完整速记与报告链接见本文开头第0节。
 
 ## 第三部分｜研究者自己的宏观机制与政策讨论
 
