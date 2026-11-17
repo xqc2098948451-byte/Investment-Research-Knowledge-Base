@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
+  <title id="title">《黑天鹅》火鸡故事：历史样本与规则断点</title>
+  <desc id="desc">火鸡故事中，连续被喂养的自身记录不能证明未来安全。加入其他火鸡的结果以及饲养机制，可能揭示自身样本遗漏的风险，但仍不能保证预测所有事件或准确日期。</desc>
+  <rect width="1200" height="610" fill="#f7f9fc"/>
+  <text x="46" y="58" fill="#12233d" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700">火鸡故事：观察真实，外推仍有限</text>
+  <text x="46" y="92" fill="#53647b" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18">故事中的历史记录与未来规则，是两个不同的问题。</text>
+
+  <rect x="44" y="119" width="1112" height="141" rx="17" fill="#ffffff" stroke="#cbd9ec" stroke-width="2"/>
+  <text x="74" y="154" fill="#28598a" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700">故事中的时间线</text>
+  <line x1="77" y1="205" x2="1107" y2="205" stroke="#aab8ca" stroke-width="5" stroke-linecap="round"/>
+  <line x1="77" y1="205" x2="908" y2="205" stroke="#2b6cb0" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="220" cy="205" r="10" fill="#2b6cb0"/>
+  <circle cx="520" cy="205" r="10" fill="#2b6cb0"/>
+  <circle cx="820" cy="205" r="10" fill="#2b6cb0"/>
+  <line x1="949" y1="173" x2="949" y2="235" stroke="#bd674a" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="76" y="240" fill="#3d5775" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17">过去连续被喂养：记录成立</text>
+  <text x="971" y="191" fill="#a04f35" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700">故事中的</text>
+  <text x="971" y="218" fill="#a04f35" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700">第 1001 天</text>
+  <text x="971" y="240" fill="#9d6d5e" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14">不等于现实可定时</text>
+
+  <rect x="44" y="285" width="340" height="232" rx="18" fill="#ffffff" stroke="#cbd9ec" stroke-width="2"/>
+  <rect x="44" y="285" width="340" height="11" rx="5" fill="#2b6cb0"/>
+  <circle cx="83" cy="338" r="21" fill="#e7f1fb"/>
+  <text x="83" y="346" text-anchor="middle" fill="#1b548d" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700">1</text>
+  <text x="121" y="345" fill="#173c67" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700">只看自身记录</text>
+  <text x="67" y="398" fill="#20364f" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19">看到：自己一直被喂养</text>
+  <text x="67" y="435" fill="#20364f" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19">不能推出：未来必然安全</text>
+  <rect x="67" y="463" width="294" height="34" rx="8" fill="#edf5fc"/>
+  <text x="214" y="486" text-anchor="middle" fill="#28598a" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15">样本真实，但范围有限</text>
+
+  <rect x="430" y="285" width="340" height="232" rx="18" fill="#ffffff" stroke="#cbd9ec" stroke-width="2"/>
+  <rect x="430" y="285" width="340" height="11" rx="5" fill="#23847d"/>
+  <circle cx="469" cy="338" r="21" fill="#e5f5f1"/>
+  <text x="469" y="346" text-anchor="middle" fill="#19685f" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700">2</text>
+  <text x="507" y="345" fill="#135f5d" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700">补入更广样本</text>
+  <text x="453" y="398" fill="#20364f" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19">寻找：其他火鸡的结局</text>
+  <text x="453" y="435" fill="#20364f" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19">留意：已消失的失败样本</text>
+  <rect x="453" y="463" width="294" height="34" rx="8" fill="#ebf7f4"/>
+  <text x="600" y="486" text-anchor="middle" fill="#236c65" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15">可能发现遗漏的风险</text>
+
+  <rect x="816" y="285" width="340" height="232" rx="18" fill="#ffffff" stroke="#cbd9ec" stroke-width="2"/>
+  <rect x="816" y="285" width="340" height="11" rx="5" fill="#b96c37"/>
+  <circle cx="855" cy="338" r="21" fill="#fff0e3"/>
+  <text x="855" y="346" text-anchor="middle" fill="#975526" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700">3</text>
+  <text x="893" y="345" fill="#92552c" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700">追问运行机制</text>
+  <text x="839" y="398" fill="#20364f" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19">询问：谁喂养、为什么</text>
+  <text x="839" y="435" fill="#20364f" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19">识别：可能的结构性断点</text>
+  <rect x="839" y="463" width="294" height="34" rx="8" fill="#fff3e9"/>
+  <text x="986" y="486" text-anchor="middle" fill="#965b30" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15">仍不能保证发现所有风险</text>
+
+  <rect x="44" y="539" width="1112" height="45" rx="12" fill="#e9eef5"/>
+  <text x="65" y="569" fill="#304761" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18">扩大样本与理解机制可以改善判断；故事中的第 1001 天不能用于预测现实事件的日期。</text>
+</svg>
