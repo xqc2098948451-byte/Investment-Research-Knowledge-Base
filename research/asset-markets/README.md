@@ -1,11 +1,13 @@
-# 金融资产市场与定价研究
+# 金融资产与定价
 
-[金融资产研究｜债券、行业指数、ETF与跨层风险溢价](./asset-markets-and-pricing-research.md)
+| 我想查什么 | 直达研究 |
+| --- | --- |
+| 政策利率如何传到长债？久期怎样影响持有收益？ | [固定收益的收益率、久期与资金期限](./asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |
+| 产业增长怎样传到股票、红利资产和行业ETF？ | [股票、行业指数和ETF回报](./asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) |
+| ETF成交、一级申赎与强制卖盘有何差异？ | [持仓集中、ETF赎回与非自愿卖盘](./asset-markets-and-pricing-research.md#21-2026-11-11持仓集中etf赎回与非自愿卖盘) |
+| 资产涨跌如何反馈到预期？股价为何可能早于经营拐点调整？ | [黄金价格反馈与AI估值重估](./asset-markets-and-pricing-research.md#22-2026-11-18黄金价格反馈与ai估值重估时间) |
+| 如何比较股债商品对同一冲击的反应？ | [跨资产情景](./asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益) · [普林格与美林投资时钟](./asset-markets-and-pricing-research.md#31-2026-11-13普林格六阶段和美林投资时钟两种周期判断方法) |
 
-**用途**：将宏观、产业和金融系统的研究映射到真实金融资产的**价格、现金流、风险溢价、收益率、持有期风险和市场传导**。以资产类别、行业指数或代表性龙头敞口为主，不开展单一公司成长史或全面个股估值。
+[证据状态与下一轮问题](./asset-markets-and-pricing-research.md#4-目前的证据状态与下一轮问题)汇总尚需补齐的期限溢价、指数成分与现金分配数据。
 
-**与学习仓库不同**：本目录保存实际市场现象、研究判断、证据、条件和反例；债券估值基础、基金课程及金融数学的学习计划不在这里重复。
-
-开头主图负责资产价格和回报逻辑，接口图连接[国别宏观](../macro/README.md)、[跨国产业](../industry/README.md)、[金融系统](../financial-system/README.md)与[国际经济](../global/README.md)。不要把这些领域的完整研究复制进一篇资产报告。
-
-[返回research](../README.md)
+[研究目录](../README.md) · [市场监测](../tracking/README.md) · [投资原则](../../system/01-investment-philosophy-and-risk-principles.md)

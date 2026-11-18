@@ -1,11 +1,11 @@
 # 国际经济与跨境传导
 
-[国际经济与跨境资本流动：需求、经常账户、美元与人民币](./cross-border-monetary-and-capital-flows.md)
+| 我想查什么 | 直达研究 |
+| --- | --- |
+| 贸易、储蓄、投资和跨境金融头寸怎样对应？ | [国际收支与国际资产负债主图](./cross-border-monetary-and-capital-flows.md#跨境研究主图贸易储蓄与国际资产负债) |
+| 美元为何同时用于融资、计价和储值？ | [全球需求、美元金融网络与替代成本](./cross-border-monetary-and-capital-flows.md#1-现有讨论全球需求美元金融网络与替代成本) |
+| 汇率承诺、外币短债和资本流动怎样相互约束？ | [不可能三角与资本流动](./cross-border-monetary-and-capital-flows.md#5-不可能三角与国际资本的流动性风险) · [共同货币与欧元区](./cross-border-monetary-and-capital-flows.md#4-欧元区共同货币竞争力与一体化约束) |
+| 石油美元如何影响贷款可得性和偿债条件？ | [石油美元循环与美元紧缩](./cross-border-monetary-and-capital-flows.md#7-1970年代石油美元循环与美元紧缩) |
+| 能源涨价在什么条件下会演化为滞胀？ | [1970年代与2026年能源冲击对照](./1970s-stagflation-and-2026-energy-shock.md#四1970年代与2026年的可比性和不可比性) · [判别指标](./1970s-stagflation-and-2026-energy-shock.md#六检验与观察优先事前可得指标不凭结果倒推) |
 
-[1970年代滞胀与2026年战争能源冲击：历史机制、国际传导与情景](./1970s-stagflation-and-2026-energy-shock.md)
-
-这是**国家之间的连接层**，研究贸易与最终需求、经常账户和国际收支、国际投资头寸、币种融资、资本流动与国际货币网络；新增战争能源供给冲击与长期通胀条件的历史对照。不是中国、美国或某个国家的内部宏观分析。
-
-**AI写入**：区分会计恒等式与因果识别、流量与金融头寸、美元计价/融资/储备功能；注明跨国样本与观察期，不从单一汇率变动推出因果方向。通过文章接口链接国别宏观、金融系统、产业和金融资产。
-
-[返回research](../README.md)
+[研究目录](../README.md) · [国别宏观](../macro/README.md) · [金融危机比较](../financial-system/README.md)
