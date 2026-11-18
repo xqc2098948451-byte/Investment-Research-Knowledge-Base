@@ -1,9 +1,11 @@
-# 跨国产业研究
+# 跨国产业与AI
 
-[AI产业与资本周期｜阶段性研究地图、证据与开放问题](./04-ai-technology-commercialization-and-capital-cycles.md)
+| 我想查什么 | 直达研究 |
+| --- | --- |
+| AI能力如何变成客户持续付费？ | [技术与应用范式](./04-ai-technology-commercialization-and-capital-cycles.md#3-ai技术与应用范式) |
+| 资本开支、利用率、设备更新如何影响资本回收？ | [AI与互联网资本开支比较](./04-ai-technology-commercialization-and-capital-cycles.md#4-ai与互联网资本开支产业价值迁移及错配) |
+| 合同、回款与债务到期怎样对齐？ | [商业化与再融资验证窗口](./04-ai-technology-commercialization-and-capital-cycles.md#614-2026-11-18商业化兑现债务到期与20272030年验证窗口) |
+| 铁路、互联网及其他行业提供什么对照？ | [历史参照与跨产业反例](./04-ai-technology-commercialization-and-capital-cycles.md#e-历史参照与跨产业反例) |
+| 哪些产业判断已有证据，哪些仍待反证？ | [现有研究快照](./04-ai-technology-commercialization-and-capital-cycles.md#研究快照截至2026-11-11) · [开放问题与证伪计划](./04-ai-technology-commercialization-and-capital-cycles.md#f-开放问题与证伪计划) |
 
-**研究单位是产业及产业链**：技术扩散、终端需求、商业化、资本开支、设备寿命、竞争格局、产业回报与融资风险。后发国家可以借鉴先发产业经验，但技术、制度、供应链、收入和资本条件不同，不预设相同时间表。
-
-**不要把国别宏观、金融系统、证券估值或单家公司经营发展当作产业主文**。龙头财报可用于产业证据；如需推断美国财政或中国需求，通过开头接口图链接国别；ETF与指数定价交由[金融资产研究](../asset-markets/README.md)。
-
-[返回research](../README.md)
+[研究目录](../README.md) · [市场定价](../asset-markets/README.md) · [经营与融资指标](../tracking/README.md)

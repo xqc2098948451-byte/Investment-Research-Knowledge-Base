@@ -1,9 +1,15 @@
-# 金融系统比较与风险传播
+# 金融系统与历史危机
 
-[金融周期、资产负债表风险与跨国制度比较](./03-financial-cycles-and-balance-sheet-risks.md)
+从信用、抵押品、资产负债表和融资合同切入，比较银行与非银机构如何吸收或传播冲击。
 
-**研究单位是金融系统**：信用创造、银行与非银机构、杠杆和抵押、期限与流动性错配、风险承担者和央行/监管政策。可以放在一套问题框架下比较中国、美国、日本、欧元区，但必须明确各国货币制度、银行/资本市场结构和政策边界。
+| 我想查什么 | 直达研究 |
+| --- | --- |
+| 为什么价格下跌有时会演化为强制缩表？ | [股债损失与系统性传播](./03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播) |
+| 怎样用企业数据检验信贷收缩影响就业？ | [2001年与2008年案例及安慰剂检验](./03-financial-cycles-and-balance-sheet-risks.md#2001年与2008年信贷收缩如何影响就业) |
+| 技术有长期价值，为什么建设融资仍可能断裂？ | [1873年铁路恐慌](./03-financial-cycles-and-balance-sheet-risks.md#1873年美国铁路恐慌真实技术价值债券融资与银行传染2026-11-18讨论) |
+| 外币债务和共同货币约束有什么区别？ | [1997年亚洲危机](./03-financial-cycles-and-balance-sheet-risks.md#1997年亚洲金融危机外币债务与银行挤兑) · [欧元区主权债务危机](./03-financial-cycles-and-balance-sheet-risks.md#欧元区主权债务危机制度缺口政策和反事实) |
+| 为什么价格对冲后仍可能缺现金？ | [英国养老金LDI](./03-financial-cycles-and-balance-sheet-risks.md#21-2022年英国养老金ldi危机对冲不等于现金流中性) · [俄罗斯危机与LTCM](./03-financial-cycles-and-balance-sheet-risks.md#1998年俄罗斯金融危机与ltcm本币债务违约收敛交易与尾部损失) |
 
-国家的通胀、消费和政府预算数据不在这里做完整国别研究；资产收益率与行业指数进入[金融资产](../asset-markets/README.md)。开头主图展示金融风险传导，接口图连接[国别宏观](../macro/README.md)及[产业](../industry/README.md)。
+其余案例与历史联系见[金融系统研究入口](./03-financial-cycles-and-balance-sheet-risks.md#研究入口与日期快照截至2026-11-17)和[跨危机比较](./03-financial-cycles-and-balance-sheet-risks.md#跨危机联系与周期嵌套)。候选案例与已讨论案例的进度以正文标记为准。
 
-[返回research](../README.md)
+[研究目录](../README.md) · [通用风险方法](../../system/financial-risk-methods.md) · [压力测试](../tracking/README.md)

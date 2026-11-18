@@ -1,17 +1,13 @@
-# 专题风险监测与压力测试
+# 风险监测与压力测试
 
-当前维护唯一的[风险监测与压力测试研究](./05-risk-monitoring-and-stress-testing.md)，用于记录**有效指标、证据口径、实际数据缺口与压力情景**，不是实时交易建议。
-
-| 研究任务 | 直达正文 |
+| 我想做什么 | 直达研究 |
 | --- | --- |
-| 查看监测对象与数据状态 | [研究任务及数据范围](./05-risk-monitoring-and-stress-testing.md#一监测问题及现有资料状态) |
-| 查看产业兑现、现金与流动性指标 | [核心指标和反证](./05-risk-monitoring-and-stress-testing.md#二核心指标口径与反证) |
-| 核对D1、D2、D3和DSCR | [专项融资指标](./05-risk-monitoring-and-stress-testing.md#21-专项融资指标定义与使用边界) |
-| 查看机构信用与流动性压力测试 | [测试和损失承担](./05-risk-monitoring-and-stress-testing.md#三压力测试偿付能力资金期限与传染网络) |
-| 查看中国债市与红利监测 | [政策及资产指标](./05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) |
+| 核对已有数据、指标口径和可能反证 | [监测范围](./05-risk-monitoring-and-stress-testing.md#一监测问题及现有资料状态) · [核心指标](./05-risk-monitoring-and-stress-testing.md#二核心指标口径与反证) |
+| 查项目债务化、间接杠杆与偿债现金覆盖口径 | [专项融资指标](./05-risk-monitoring-and-stress-testing.md#21-专项融资指标定义与使用边界) |
+| 区分损失吸收、当期付款与机构传染 | [压力测试流程](./05-risk-monitoring-and-stress-testing.md#三压力测试偿付能力资金期限与传染网络) |
+| 测算资本开支降速或债务展期受限的影响 | [资本开支降速情景](./05-risk-monitoring-and-stress-testing.md#31-2026-11-12ai资本开支降速的反向压力测试初步情景非预测) · [逐年融资缺口](./05-risk-monitoring-and-stress-testing.md#32-2026-11-18逐年债务到期再融资与收入兑现压力测试) |
+| 核对政策利率、流动性与红利指标 | [中国债市与红利监测](./05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) |
 
-**研究联动**：文章开头的联动窗口连接到[AI产业](../industry/04-ai-technology-commercialization-and-capital-cycles.md#4-ai与互联网资本开支产业价值迁移及错配)、[金融系统](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播)、[金融资产](../asset-markets/asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益)等现存正文，点击直达对应机制。
+每个压力结果都随输入假设变化。已披露的付款日、可取用资金、回款假设和风险传播条件，按[更新流程](./05-risk-monitoring-and-stress-testing.md#五更新流程与必要证据)分别记录。
 
-**维护方式**：不保留旧判断的独立档案、迁移导航或多份旧指标附件。现有研究结论留在各专题中，历史由Git提供。
-
-[返回研究目录](../README.md) · [AI维护规则](../../AGENTS.md)
+[研究目录](../README.md) · [产业问题](../industry/README.md) · [金融风险方法](../../system/financial-risk-methods.md)
