@@ -14,7 +14,7 @@
 | **AI产业经营**。终端付费、资本开支、设备寿命、项目回款或经营融资结构 | [AI产业与资本周期](./research/industry/04-ai-technology-commercialization-and-capital-cycles.md) |
 | **金融系统与危机案例**。银行和非银融资、杠杆、损失承担、强制出售或信用传染 | [金融周期与资产负债表风险](./research/financial-system/03-financial-cycles-and-balance-sheet-risks.md) |
 | **证券定价与回报**。债券久期与收益率、股票估值、指数、ETF、黄金或风险溢价 | [金融资产与定价研究](./research/asset-markets/asset-markets-and-pricing-research.md) |
-| **风险如何跟踪和测算**。新增或修订指标口径、逐期资金缺口或压力情景 | [风险监测与压力测试](./research/tracking/05-risk-monitoring-and-stress-testing.md) |
+| **统一风险监测与偿债压力测试**。纳入统一跟踪的专项指标、逐期资金缺口、偿债与流动性压力测试。专题自身的验证指标与条件情景随该专题维护 | [风险监测与压力测试](./research/tracking/05-risk-monitoring-and-stress-testing.md) |
 | **五道口论坛来源**。核对原发言、嘉宾观点分歧及该专题的验证计划 | [五道口论坛宏观政策资料](./research/macro/china/07-wudaokou-forum-macro-policy-2026.md) |
 | **金融街论坛来源**。核对原政策表述、工具规则和当时的执行状态 | [金融街论坛利率与债市资料](./research/macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md) |
 
