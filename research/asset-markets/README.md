@@ -6,6 +6,7 @@
 | 产业增长怎样传到股票、红利资产和行业ETF？ | [股票、行业指数和ETF回报](./asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) |
 | ETF成交、一级申赎与强制卖盘有何差异？ | [持仓集中、ETF赎回与非自愿卖盘](./asset-markets-and-pricing-research.md#21-2026-11-11持仓集中etf赎回与非自愿卖盘) |
 | 资产涨跌如何反馈到预期？股价为何可能早于经营拐点调整？ | [黄金价格反馈与AI估值重估](./asset-markets-and-pricing-research.md#22-2026-11-18黄金价格反馈与ai估值重估时间) |
+| 怎样检验当前AI估值要求的长期收入和FCFF是否能在产业中同时实现？ | [反向估值与合成谬误](./asset-markets-and-pricing-research.md#23-产业合成谬误的反向估值检验) |
 | 如何比较股债商品对同一冲击的反应？ | [跨资产情景](./asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益) · [普林格与美林投资时钟](./asset-markets-and-pricing-research.md#31-2026-11-13普林格六阶段和美林投资时钟两种周期判断方法) |
 
 [证据状态与下一轮问题](./asset-markets-and-pricing-research.md#4-目前的证据状态与下一轮问题)汇总尚需补齐的期限溢价、指数成分与现金分配数据。
