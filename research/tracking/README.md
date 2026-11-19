@@ -6,6 +6,7 @@
 | 查项目债务化、间接杠杆与偿债现金覆盖口径 | [专项融资指标](./05-risk-monitoring-and-stress-testing.md#21-专项融资指标定义与使用边界) |
 | 区分损失吸收、当期付款与机构传染 | [压力测试流程](./05-risk-monitoring-and-stress-testing.md#三压力测试偿付能力资金期限与传染网络) |
 | 测算资本开支降速或债务展期受限的影响 | [资本开支降速情景](./05-risk-monitoring-and-stress-testing.md#31-2026-11-12ai资本开支降速的反向压力测试初步情景非预测) · [逐年融资缺口](./05-risk-monitoring-and-stress-testing.md#32-2026-11-18逐年债务到期再融资与收入兑现压力测试) |
+| B端2027—2030年支出需要增长多少才能支撑算力运营商估值和偿债？ | [B端需求、反向估值与再融资情景](./05-risk-monitoring-and-stress-testing.md#33-b端实际付费与反向估值压力测试) |
 | 核对政策利率、流动性与红利指标 | [中国债市与红利监测](./05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) |
 
 每个压力结果都随输入假设变化。已披露的付款日、可取用资金、回款假设和风险传播条件，按[更新流程](./05-risk-monitoring-and-stress-testing.md#五更新流程与必要证据)分别记录。
