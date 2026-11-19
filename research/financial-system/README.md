@@ -6,6 +6,7 @@
 | --- | --- |
 | 为什么价格下跌有时会演化为强制缩表？ | [股债损失与系统性传播](./03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播) |
 | 怎样用企业数据检验信贷收缩影响就业？ | [2001年与2008年案例及安慰剂检验](./03-financial-cycles-and-balance-sheet-risks.md#2001年与2008年信贷收缩如何影响就业) |
+| 2001—2002年电信行业为何在真实技术进步中出现债务危机？供应商如何融资客户？ | [电信债务危机、融资与合成谬误](./03-financial-cycles-and-balance-sheet-risks.md#20012002年美国电信行业债务危机供需错配供应商融资与债权损失) |
 | 技术有长期价值，为什么建设融资仍可能断裂？ | [1873年铁路恐慌](./03-financial-cycles-and-balance-sheet-risks.md#1873年美国铁路恐慌真实技术价值债券融资与银行传染2026-11-18讨论) |
 | 外币债务和共同货币约束有什么区别？ | [1997年亚洲危机](./03-financial-cycles-and-balance-sheet-risks.md#1997年亚洲金融危机外币债务与银行挤兑) · [欧元区主权债务危机](./03-financial-cycles-and-balance-sheet-risks.md#欧元区主权债务危机制度缺口政策和反事实) |
 | 为什么价格对冲后仍可能缺现金？ | [英国养老金LDI](./03-financial-cycles-and-balance-sheet-risks.md#21-2022年英国养老金ldi危机对冲不等于现金流中性) · [俄罗斯危机与LTCM](./03-financial-cycles-and-balance-sheet-risks.md#1998年俄罗斯金融危机与ltcm本币债务违约收敛交易与尾部损失) |
