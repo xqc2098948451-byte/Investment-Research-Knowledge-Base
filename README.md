@@ -2,6 +2,20 @@
 
 这里整理对宏观经济、产业、金融系统与资产定价的研究。讨论后需要入库时，从下表按**本轮要回答的问题**找到主文，再定位已有小节或待验证问题。
 
+## 从投资问题出发
+
+**当前重点（2026-11-29）**：先补中美国债定价与持有风险，再逐步补齐其他核心资产、均值回归、组合管理、执行与验证。详见[投资能力补充路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)。每次围绕当前决策补一个知识点，不要求先完成全部研究。
+
+| 核心标的 | 当前研究入口 | 后续补足方向 |
+| --- | --- | --- |
+| 中国国债、美国国债 | [国债收益率、久期和期限结构](./research/asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) | 首先区分合同现金流、收益率、价格变化、持有期限及基金风险，再研究利率驱动与估值情景 |
+| 标普500、纳斯达克100 | [股票指数与ETF回报](./research/asset-markets/asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) | 指数盈利、估值、成分重叠、实际利率与风险溢价 |
+| 中国红利 | [股票与红利定价](./research/asset-markets/asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) · [专项监测](./research/tracking/05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) | 指数规则、分红覆盖、盈利周期及行业集中 |
+| 黄金 | [黄金价格反馈与估值边界](./research/asset-markets/asset-markets-and-pricing-research.md#22-2026-11-18黄金价格反馈与ai估值重估时间) | 实际利率、货币信用、央行需求及购买力 |
+| 现金及现金等价物 | [标的池与流动性约束](./system/01-investment-philosophy-and-risk-principles.md#8-有限投资标的池) | 资金期限、币种、短端收益、购买力及机会成本 |
+
+以上入口是已有研究与待补知识的导航，不代表各资产已形成独立估值模型。完整的宏观和产业研究仍可从下方主题表进入。决策首先遵循[有限理性与行动纪律](./system/01-investment-philosophy-and-risk-principles.md#7-有限理性与行动纪律)，基础课程、市场数据与实际账户管理分别由独立仓库维护，不在此重复建设。
+
 ## 按讨论主题定位正文
 
 | 本轮讨论要回答什么 | 更新哪篇主文 |
