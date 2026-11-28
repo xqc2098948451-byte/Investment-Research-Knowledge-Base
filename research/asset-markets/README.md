@@ -3,6 +3,7 @@
 | 我想查什么 | 直达研究 |
 | --- | --- |
 | 政策利率如何传到长债？久期怎样影响持有收益？ | [固定收益的收益率、久期与资金期限](./asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |
+| 国债研究先看哪些市场指标，再如何解释？ | [市场反应优先的国债研究](./asset-markets-and-pricing-research.md#11-市场反应优先的国债研究) |
 | 产业增长怎样传到股票、红利资产和行业ETF？ | [股票、行业指数和ETF回报](./asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) |
 | ETF成交、一级申赎与强制卖盘有何差异？ | [持仓集中、ETF赎回与非自愿卖盘](./asset-markets-and-pricing-research.md#21-2026-11-11持仓集中etf赎回与非自愿卖盘) |
 | 资产涨跌如何反馈到预期？股价为何可能早于经营拐点调整？ | [黄金价格反馈与AI估值重估](./asset-markets-and-pricing-research.md#22-2026-11-18黄金价格反馈与ai估值重估时间) |
