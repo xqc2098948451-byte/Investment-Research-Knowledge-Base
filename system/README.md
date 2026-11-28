@@ -10,6 +10,8 @@
 | 什么条件下，同一价格变化会产生不同经济含义？ | [供需、资本、汇率与债务机制](./economic-mechanisms.md) |
 | 如何分开核算损失、付款缺口和网络传染？ | [金融风险的三张表](./financial-risk-methods.md#2-压力测试要区分三张表) |
 | 怎样区分价值、买入价格、持有条件和不可逆损失？ | [投资哲学与风险纪律](./01-investment-philosophy-and-risk-principles.md) |
+| 何时停止研究并形成决策，如何在不确定性下低成本试错？ | [有限理性与行动纪律](./01-investment-philosophy-and-risk-principles.md#7-有限理性与行动纪律) |
+| 常规研究和投资关注哪些资产，何时才扩大范围？ | [有限投资标的池](./01-investment-philosophy-and-risk-principles.md#8-有限投资标的池) |
 
 ## 用方法读一个案例
 
