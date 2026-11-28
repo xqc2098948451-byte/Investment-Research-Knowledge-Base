@@ -11,6 +11,7 @@
 | 如何分开核算损失、付款缺口和网络传染？ | [金融风险的三张表](./financial-risk-methods.md#2-压力测试要区分三张表) |
 | 怎样区分价值、买入价格、持有条件和不可逆损失？ | [投资哲学与风险纪律](./01-investment-philosophy-and-risk-principles.md) |
 | 何时停止研究并形成决策，如何在不确定性下低成本试错？ | [有限理性与行动纪律](./01-investment-philosophy-and-risk-principles.md#7-有限理性与行动纪律) |
+| 如何优先观察市场反应，再按需研究基本面？ | [市场反应优先原则](./01-investment-philosophy-and-risk-principles.md#市场反应优先原则) |
 | 常规研究和投资关注哪些资产，何时才扩大范围？ | [有限投资标的池](./01-investment-philosophy-and-risk-principles.md#8-有限投资标的池) |
 
 [投资能力补充路线](./01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)：按核心资产定价、统计与均值回归、组合风险、执行、验证与复盘逐步补足能力；不替代独立金融课程的正式进阶要求。
