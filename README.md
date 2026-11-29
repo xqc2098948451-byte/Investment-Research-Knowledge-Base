@@ -1,10 +1,25 @@
 # 投资研究知识库
 
-本仓库是个人投资所需的**经济运行理论与金融市场机制知识基础**。通过理论学习、原书阅读、经济研究和历史案例积累可复用的认识，明确机制、证据与适用边界。投资哲学用于引导个人学习；实际投资由用户结合自己的市场观察、理论与实践经验逐步完善，不由知识库预先设计或执行。讨论后需要入库时，按**本轮要回答的知识问题**找到唯一主文。
+理解经济运行、金融市场与历史规律，积累能够反复查阅的理论和独立思考。实际投资由个人结合市场观察、理论与实践经验逐步完善。
+
+## 阅读入口
+
+- [通用理论与经济机制](./system/README.md) · [投资哲学](./system/01-investment-philosophy-and-risk-principles.md)
+- [历史案例与专题研究](./research/README.md) · [书籍陪读](./reading/README.md)
+- [金融资产定价](./research/asset-markets/README.md)
+
+**值得回看的问题**
+
+| 问题 | 相关认识 |
+| --- | --- |
+| 日本长期低迷为什么可能不是单纯的银行信贷紧缩？ | [《大衰退》：主银行制度与实际利率的质疑](./reading/richard-koo-great-recession-reading.md#第一章第一小节结构问题与银行问题无法解释日本经济的长期衰退) |
+| 为什么养老金对冲了利率风险仍会被迫卖出国债？ | [英国LDI危机：对冲不等于现金流中性](./research/financial-system/03-financial-cycles-and-balance-sheet-risks.md#21-2022年英国养老金ldi危机对冲不等于现金流中性) |
+| 技术有真实价值，为什么投资者仍可能亏损？ | [AI产业与资本周期](./research/industry/04-ai-technology-commercialization-and-capital-cycles.md#1-技术需求利润与投资回报不同命题) |
+| 国债收益率的历史均值为什么可能失效？ | [国债收益率周期与均值回归](./research/asset-markets/asset-markets-and-pricing-research.md#12-国债收益率的历史周期与均值回归) |
 
 ## 按讨论主题定位正文
 
-| 本轮讨论要回答什么 | 更新哪篇主文 |
+| 想理解的经济问题 | 知识正文 |
 | --- | --- |
 | **中国国内经济**。收入消费、物价、汇率对国内成本和出口的影响、房地产、地方债或清欠 | [中国宏观](./research/macro/china/china-macro-conditions-2026.md) |
 | **中国人口空间**。城镇化、都市圈人口、境内迁移或统计边界 | [中国人口空间集中](./research/macro/china/china-urbanization-metropolitan-concentration-2026.md) |
@@ -15,12 +30,12 @@
 | **金融系统与危机案例**。银行和非银融资、杠杆、损失承担、强制出售或信用传染 | [金融周期与资产负债表风险](./research/financial-system/03-financial-cycles-and-balance-sheet-risks.md) |
 | **证券定价与回报**。债券久期与收益率、股票估值、指数、ETF、黄金或风险溢价 | [金融资产与定价研究](./research/asset-markets/asset-markets-and-pricing-research.md) |
 | **风险机制、指标与压力测试**。理解风险传导、资金缺口、偿债、流动性与压力情景；指标作为知识参考，不设例行跟踪任务 | [风险监测与压力测试](./research/tracking/05-risk-monitoring-and-stress-testing.md) |
-| **五道口论坛来源**。核对原发言、嘉宾观点分歧及该专题的验证计划 | [五道口论坛宏观政策资料](./research/macro/china/07-wudaokou-forum-macro-policy-2026.md) |
-| **金融街论坛来源**。核对原政策表述、工具规则和当时的执行状态 | [金融街论坛利率与债市资料](./research/macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md) |
+| **五道口论坛来源**。宏观政策分歧与经济机制 | [五道口论坛宏观政策资料](./research/macro/china/07-wudaokou-forum-macro-policy-2026.md) |
+| **金融街论坛来源**。政策利率、债券及红利资产 | [金融街论坛利率与债市资料](./research/macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md) |
 
 ### 通用方法与原书记录
 
-| 本轮讨论要记录什么 | 更新哪篇主文 |
+| 想理解的通用问题 | 知识正文 |
 | --- | --- |
 | 可迁移的口径、因果识别、反事实或历史比较方法 | [经济研究方法](./system/economic-research-methods.md) |
 | 跨情境成立且带条件的经济机制 | [经济运行机制](./system/economic-mechanisms.md) |
@@ -31,7 +46,7 @@
 
 ## 从投资问题出发
 
-**当前学习重点（2026-11-29）**：先补充中美国债定价原理、收益率周期与风险机制，再按需要学习其他个人关注资产、概率统计、均值回归及组合风险等知识。详见[个人学习参考路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)。七类资产仅限定个人常规关注范围与学习优先级，不限制理论研究对象。对于具体投资疑问，可从自身市场观察出发，按需调用下列知识。
+**学习进度（2026-11-29）**：国债第一轮理论讨论已完成，详见[国债定价、周期、极端风险及相对估值](./research/asset-markets/README.md)。[个人学习参考路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)用于后续按需补知识，不限制独立经济理论研究。
 
 | 个人关注资产 | 知识查询入口 | 可继续学习的知识 |
 | --- | --- | --- |
@@ -41,14 +56,21 @@
 | 黄金 | [黄金价格反馈与估值边界](./research/asset-markets/asset-markets-and-pricing-research.md#22-2026-11-18黄金价格反馈与ai估值重估时间) | 实际利率、货币信用、央行需求及购买力 |
 | 现金及现金等价物 | [标的池与流动性约束](./system/01-investment-philosophy-and-risk-principles.md#8-有限投资标的池) | 资金期限、币种、短端收益、购买力及机会成本 |
 
-以上只是已有理论与待补知识的索引，不是资产监测计划、交易规则或配置方案。个人市场观察可参考[市场指标与风险证据](./research/tracking/05-risk-monitoring-and-stress-testing.md#市场指标与风险证据参考)。经济、产业、金融系统等独立研究不以当前交易需要为前提。基础课程、市场数据与实际账户管理分别由独立仓库维护，不在此重复建设。
+这些是个人关注资产的理论入口，不是交易规则。市场指标和风险证据可[按需查阅](./research/tracking/05-risk-monitoring-and-stress-testing.md#市场指标与风险证据参考)。
 
 ## 讨论后更新
 
-提出「把刚才的讨论更新到仓库」即可。AI 先读对应主文，找到已有结论、证据或问题，再按[写入协议](./AGENTS.md#22-ai写入协议供自动执行)更新。例：同一轮讨论若同时核对算力项目回款、测算现金缺口、分析估值，三项分别归[AI产业](./research/industry/04-ai-technology-commercialization-and-capital-cycles.md)、[风险监测](./research/tracking/05-risk-monitoring-and-stress-testing.md)及[资产定价](./research/asset-markets/asset-markets-and-pricing-research.md)，每项结论只在自己的主文展开。
+明确提出更新仓库时，按[维护规则](./AGENTS.md)记录有价值的认识、证据与边界。
 
 ## 目录与维护
 
-- [专题研究小节索引](./research/README.md) · [通用方法索引](./system/README.md) · [维护规则](./AGENTS.md)
-- [陪读模板](./reading/_TEMPLATE.md) · [独立研究模板](./research/_TEMPLATE.md)
-- [金融基础与工具课程](https://github.com/xqc2098948451-byte/personal-finance-knowledge) · [个人资产管理的独立治理](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md)
+<details>
+<summary>维护规则、模板与相关独立仓库</summary>
+
+[专题研究索引](./research/README.md) · [通用方法索引](./system/README.md) · [维护规则](./AGENTS.md)
+
+[陪读模板](./reading/_TEMPLATE.md) · [独立研究模板](./research/_TEMPLATE.md)
+
+[金融基础课程](https://github.com/xqc2098948451-byte/personal-finance-knowledge) · [市场数据](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment) · [个人资产管理](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md)
+
+</details>
