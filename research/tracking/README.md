@@ -1,7 +1,11 @@
 # 风险监测与压力测试
 
+常规市场监测先观察七类核心资产的实际反应，独立风险监测不等待价格确认；原AI、信用及中国债市专项按需调用。行情采集仍由独立市场监测仓库维护。
+
 | 我想做什么 | 直达研究 |
 | --- | --- |
+| 先看核心资产的哪些市场指标？ | [常规市场监测](./05-risk-monitoring-and-stress-testing.md#常规市场监测) |
+| 哪些风险不应等待价格确认？ | [独立风险监测](./05-risk-monitoring-and-stress-testing.md#独立风险监测) |
 | 核对已有数据、指标口径和可能反证 | [监测范围](./05-risk-monitoring-and-stress-testing.md#一监测问题及现有资料状态) · [核心指标](./05-risk-monitoring-and-stress-testing.md#二核心指标口径与反证) |
 | 查项目债务化、间接杠杆与偿债现金覆盖口径 | [专项融资指标](./05-risk-monitoring-and-stress-testing.md#21-专项融资指标定义与使用边界) |
 | 区分损失吸收、当期付款与机构传染 | [压力测试流程](./05-risk-monitoring-and-stress-testing.md#三压力测试偿付能力资金期限与传染网络) |
