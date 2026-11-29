@@ -4,7 +4,12 @@
 >
 > **仓库职责**：本篇回答“指标反映什么、按什么口径理解、如何检验风险机制、压力情景中谁承担损失”。具体产业、金融系统、国别或资产结论由对应的现存研究文章维护。用户可结合自身观察按需查阅，不设例行跟踪、提醒或交易任务；原始行情由独立市场监测仓库维护。
 
+**关键区别**：资产损失由谁吸收、各付款日能否筹到现金、损失会不会经共同债权人和抵押品传染，需要分别分析。压力测试揭示条件下的脆弱性，不提供危机概率或必然发生日期。
+
 ## 监测档案主图｜实际研究到哪些风险领域
+
+<details>
+<summary>展开原专项研究范围图</summary>
 
 ~~~mermaid
 flowchart TB
@@ -28,7 +33,12 @@ flowchart TB
 
 **说明**：这是已有A—P各组指标的**归档地图**，用于理解专题研究范围，不声称这些指标已组成有预测能力的统一评分模型；指标的观察期、领先/同步/滞后属性和可得性仍由正文逐节判断。
 
+</details>
+
 ## 跨层接口图｜指标应回到哪一份研究判断
+
+<details>
+<summary>展开相关专题与链接</summary>
 
 ~~~mermaid
 flowchart LR
@@ -59,7 +69,14 @@ flowchart LR
 | 国际货币：美元融资与跨境条件 | [美元与跨境货币网络](../global/cross-border-monetary-and-capital-flows.md#1-现有讨论全球需求美元金融网络与替代成本) |
 | 宏观政策：收入、清欠及有效投资 | [五道口宏观政策分歧](../macro/china/07-wudaokou-forum-macro-policy-2026.md#93-主要政策分歧资金投入何处如何恢复内生增长) |
 
+</details>
+
 ## 一、监测问题及现有资料状态
+
+下列状态属于原AI、融资与政策专题；各指标和情景不构成已经验证的统一预警模型。
+
+<details>
+<summary>展开历史研究范围与证据缺口</summary>
 
 本节保留原AI、融资与政策专项范围，研究的不是“什么时候崩盘”，而是**技术真实价值、产业投资回报、财务偿付压力及金融传染分别在什么条件下发生变化**。这四个层次可以不同步；本专题从自身理论与证据问题出发，不是资产研究或个人操作的前置清单。
 
@@ -72,6 +89,8 @@ flowchart LR
 | 政策能否改变风险传播？ | 政策公告、生效日期、实际操作、融资分层、国债供给 | 尚未发布的工具规则、实际使用与政策效果 |
 
 **状态**：这是截至原研究日期可识别的监测范围，并**未完成全行业数据采集及统计回测**；不设未经验证的预警评分、统一阈值和危机概率。
+
+</details>
 
 ## 二、核心指标、口径与反证
 
@@ -283,11 +302,16 @@ FCFF_{2030}=EV_0\frac{(WACC-g)(1+WACC)^4}{1+g}\approx96.1\text{亿美元/年}
 
 ## 五、更新流程与必要证据
 
+<details>
+<summary>展开维护及证据更新说明</summary>
+
 1. **从专题知识问题出发**：明确需要解释的现象、机制或风险，记录证据的观察期、报告发布时间、来源、统计口径和适用条件；区分新数据与口径变化。
 2. **检验机制与反例**：按需核对终端收入、利用率、现金偿债、机构资金链、价格反应或其他相关证据，保留有意义的竞争解释、关键反证和缺口。以理解机制和增加有效知识为目的，不要求输出当期投资判断或建立持续监测任务。
 3. **更新现存专题**：产业收入/资本开支归[AI研究](../industry/04-ai-technology-commercialization-and-capital-cycles.md#4-ai与互联网资本开支产业价值迁移及错配)，金融机构信用归[金融系统](../financial-system/03-financial-cycles-and-balance-sheet-risks.md#4-2026-10-08股债损失与系统性金融传播)，股债定价归[金融资产](../asset-markets/asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益)。
 4. **修改本篇仅保留最新有效方法/指标**：不按日期复制一套旧清单，不保存同名指标的多份历史值。过时且已被反证的观点直接修订并注明当前边界；早期版本由Git历史查询。
 5. **保持独立性**：研究监测不自动设置买卖阈值、不更新用户实际持仓或产品规则。
+
+</details>
 
 ## 市场指标与风险证据参考
 
@@ -326,9 +350,14 @@ FCFF_{2030}=EV_0\frac{(WACC-g)(1+WACC)^4}{1+g}\approx96.1\text{亿美元/年}
 
 ## 参考依据（方法适用边界）
 
+<details>
+<summary>展开详细来源与方法参考</summary>
+
 - [IMF｜2019 Financial Soundness Indicators Compilation Guide](https://www.imf.org/en/data/statistics/fsi-guide)：统计边界、数据可比性及金融机构稳健性指标。
 - [BCBS｜Principles for effective risk data aggregation and risk reporting](https://www.bis.org/committees/bcbs/basel-framework/standard/srp/36/inforce/2019-12-15/published/2019-12-15)：风险数据准确、完整、及时与可追溯。
 - [IMF｜Macro-Financial Stress Testing: Principles and Practices](https://www.elibrary.imf.org/display/book/9781484310717/ch002.xml)：损失吸收、逐期流动性与跨机构传染研究的分析方法。
 - [Federal Reserve｜Hypothetical Supervisory Stress Test Scenarios](https://www.federalreserve.gov/publications/2026-stress-test-scenarios.htm)：压力情景不等于经济预测。
 
 **当前状态**：仍缺乏同口径全行业的D1、D2、D3、债务到期、终端真实付费和跨机构敞口数据。本篇不宣称已完成这些实测项目。
+
+</details>
