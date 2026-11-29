@@ -1,14 +1,14 @@
 # 投资研究知识库
 
-这里整理对宏观经济、产业、金融系统与资产定价的研究。讨论后需要入库时，从下表按**本轮要回答的问题**找到主文，再定位已有小节或待验证问题。
+以有限投资标的和投资哲学为主线，组织市场观察、资产定价、宏观与产业解释及独立风险研究。讨论后需要入库时，按**本轮要回答的问题**找到唯一主文。
 
 ## 从投资问题出发
 
-**当前重点（2026-11-29）**：先补中美国债定价与持有风险，再逐步补齐其他核心资产、均值回归、组合管理、执行与验证。详见[投资能力补充路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)。每次围绕当前决策补一个知识点，不要求先完成全部研究。
+**当前重点（2026-11-29）**：先补中美国债定价与持有风险，再逐步补齐其他核心资产、均值回归、组合管理、执行与验证。详见[投资能力补充路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)。每次围绕当前决策补一个知识点，不要求先完成全部研究。遵循[市场反应优先原则](./system/01-investment-philosophy-and-risk-principles.md#市场反应优先原则)，优先使用[双线监测入口](./research/tracking/05-risk-monitoring-and-stress-testing.md#核心资产的双线监测职责)：常规市场观察发现问题，独立风险核验保护持有能力。宏观、产业与金融系统研究按需调用，研究深度及图表均以必要性为准。
 
 | 核心标的 | 当前研究入口 | 后续补足方向 |
 | --- | --- | --- |
-| 中国国债、美国国债 | [国债收益率、久期和期限结构](./research/asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) | 首先区分合同现金流、收益率、价格变化、持有期限及基金风险，再研究利率驱动与估值情景 |
+| 中国国债、美国国债 | [国债收益率、久期和期限结构](./research/asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) · [市场反应优先的国债研究](./research/asset-markets/asset-markets-and-pricing-research.md#11-市场反应优先的国债研究) | 首先区分合同现金流、收益率、价格变化、持有期限及基金风险，再研究利率驱动与估值情景 |
 | 标普500、纳斯达克100 | [股票指数与ETF回报](./research/asset-markets/asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) | 指数盈利、估值、成分重叠、实际利率与风险溢价 |
 | 中国红利 | [股票与红利定价](./research/asset-markets/asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) · [专项监测](./research/tracking/05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) | 指数规则、分红覆盖、盈利周期及行业集中 |
 | 黄金 | [黄金价格反馈与估值边界](./research/asset-markets/asset-markets-and-pricing-research.md#22-2026-11-18黄金价格反馈与ai估值重估时间) | 实际利率、货币信用、央行需求及购买力 |
