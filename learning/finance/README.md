@@ -1,10 +1,12 @@
 # 个人长期投资理财知识体系
 
+> 2026-12-01：本目录为 Investment-Research-Knowledge-Base 内的金融与经济学习模块，是原课程、知识检索、进度的活跃位置。文中“仓库根目录”在运行课程工具时指本模块目录 `learning/finance`；总仓库首页提供跨领域学习入口。
+
 **统一GPT入口：[GPT_START_HERE.md](GPT_START_HERE.md)**。使用ChatGPT项目指令时需由用户手动配置[PROJECT_INSTRUCTIONS.md](PROJECT_INSTRUCTIONS.md)中的规则；仓库文件不会自动改变项目设置。
 
 这是供 GPT 按需教学使用的个人理财与长期投资知识索引库。以简体中文 Markdown 维护八模块、三级课程、核心概念、依赖、来源入口、学习目标和能力标准；解释、案例、推导和练习由 GPT 根据实际学习情况动态生成，除非用户要求，不永久写入仓库。
 
-仓库保持 PRIVATE，默认分支为 `main`，暂不添加开源许可证。36 节 L1 课程保留大纲形式，不把逐课扩写完整教材作为默认建设任务。
+统一仓库保持 PRIVATE，默认分支为 `main`，暂不添加开源许可证。36 节 L1 课程保留大纲形式，不把逐课扩写完整教材作为默认建设任务。
 
 ## 经济学 × 理财：正式L2融合分析主线
 
@@ -186,7 +188,7 @@ Windows 若没有 `python3` 命令，可使用 `python` 运行相同脚本。脚
 
 结构检查通过不等于金融内容经过学术复核。金融事实准确性、来源权威性、外部网页内容、法律及产品规则的时效性，均需人工或 GPT 根据精确资料核验。脚本不联网、不写入 PROGRESS 或 CONTENT_STATUS，也不会自动升级来源状态。
 
-[GitHub Actions 配置](.github/workflows/validate.yml) 在 Push、Pull Request、手动触发时执行相同检查及回归测试，采用 `contents: read` 权限，不接入市场 API、不需要自定义 Secrets。工作流进入默认分支后，可从 Actions 页面手动运行。
+[原 GitHub Actions 配置](.github/workflows/validate.yml) 随迁移保留；统一仓库根目录 `.github/workflows/validate-learning.yml` 负责触发本模块检查及回归测试，采用 `contents: read` 权限，不接入市场 API、不需要自定义 Secrets。
 
 ## 名校教材、金融内容审核及统一使用入口
 

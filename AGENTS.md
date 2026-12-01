@@ -1,6 +1,6 @@
 # AGENTS｜投资研究知识库维护规则
 
-> 修订日期：2026-12-01。**AI为主要写入/维护者，人类主要阅读、提出意见和辅助编辑**。本仓库独立演进，不是自动交易授权、产品需求基线或资产配置指令。**本库整合通用金融知识、价格行为与经济研究；不自动修改原学习仓库、正式考核和个人进度**。
+> 修订日期：2026-12-01。**AI为主要写入/维护者，人类主要阅读、提出意见和辅助编辑**。本仓库独立演进，不是自动交易授权、产品需求基线或资产配置指令。**本库是经济研究、金融学习、技术分析与市场应用的统一私有仓库；课程和进度在 learning 内维护，不自动修改正式考核和个人进度**。
 
 ## 1. 何时可以写入、怎样保持独立判断
 
@@ -32,18 +32,19 @@
 - 陪读以书籍论证、原书记忆线索、当时疑问及讨论后认识为主。实际阅读范围集中在文首和阅读目录，章末不重复状态；知识去向仅在确有新提炼或有用关联时记录，不逐章列“未迁移”。保留能帮助理解的历史修正与原书位置；冗长出处可折叠。不能根据讨论次数或AI总结声称用户已掌握某项能力。
 - 优先就地最小修改。不要为统一格式批量改写实质性历史论证；不能确认是否冗余时，保留或按需折叠。不同专题的细节深度允许自然不同，真实问题与知识增量决定篇幅。
 
-## 2. 三类正文文件的唯一职责
+## 2. 四类正文的唯一职责
 
 | 目录 | 主类型 | 应存储的内容 | 不应该做的事 |
 | --- | --- | --- | --- |
 | [reading/](./reading/README.md) | 书籍陪读 | 书籍/版本、实际已读范围、**原书记忆线索/案例**、当时疑惑、作者论证、讨论修正及跨章联系 | 强制复述或自测、虚构个人阅读记忆、把未读当已读 |
 | [research/](./research/README.md) | **经济与金融机制的专题研究** | 国别宏观、跨国产业、金融系统比较、**金融资产定价与行业指数/ETF研究**，及专题指标、日期判断、反证 | 在此复制金融基础课程、开展个股深度研究、把不同研究层的完整正文混写 |
 | [system/](./system/README.md) | **通用经济研究框架** | 从阅读与独立研究提炼出的跨国家/行业/周期方法、通用经济金融基础、价格行为、应用学习方法、条件性经济机制、风险分析方法、投资哲学与纪律 | AI与政策专项指标、当期行情、未验证历史判断或统一的危机日历 |
+| [learning/](./learning/README.md) | **金融和价格行为完整课程及知识库** | 原有课程、来源、知识卡、练习、评估、学习状态及校验工具 | 复制专题研究正文、把市场应用当作正式通过或擅自更改进度 |
 
 ### 2.1 当前文档归属（保留原历史编号）
 
 - [仓库首页的主题表](./README.md#按讨论主题定位正文)是讨论后找主文的入口。各目录索引负责定位正文小节，实际阅读进度以[原书记录](./reading/README.md)及对应书籍正文为准。
-- **根目录仅维护README和AGENTS；正文只允许位于reading、research、system。research正文位于各研究对象子目录；不再在research根目录平铺专题文章。** 既有编号属于稳定文件名，不要求按编号阅读；新文章使用有辨识度的路径，不另建旧路径别名或同义正文副本。历史版本由Git提交记录保存。
+- **根目录以README、AGENTS为入口，GitHub Actions等工程配置另置；正文位于reading、research、system、learning。research正文位于各研究对象子目录；learning保留两套课程的内部路径和编号，不为导航重编号或移动证据。** 既有编号属于稳定文件名，不要求按编号阅读；新文章使用有辨识度的路径，不另建旧路径别名或同义正文副本。历史版本由Git提交记录保存。
 
 **总框架入口**：[经济运行、金融周期与投资判断](./system/integrated-economic-and-investment-framework.md)只维护从已学习内容提炼的跨层问题、条件性联动、历史比较和反证流程；不成为reading已读章节的替代品、不收纳research的实时数据、也不复制现有system三个方法正文。**先更新唯一来源，再在跨层关系实质变化时更新总框架**，避免形成第五份重复专题。它的“截至某日学习回顾”只是目录状态，不代表书籍后续章节已读或专题假设已证实。
 
@@ -125,13 +126,15 @@ reading的主要用途是**读者以后重看笔记时，通过熟悉的概念�
 - [经济运行机制](./system/economic-mechanisms.md)管需求供给、成本利润、增长债务等条件性传导；
 - [金融风险方法](./system/financial-risk-methods.md)管权益损失、债务付款、信用/流动性传染；
 - [投资哲学与风险纪律](./system/01-investment-philosophy-and-risk-principles.md)管稳定约束，不自动转化成具体账户的仓位或交易参数；
-- [金融与经济基础](./system/financial-knowledge-and-tools.md)管基础概念、模型和工具口径；[价格行为与技术分析](./system/market-price-behavior.md)管技术观察、结构与检验边界；[市场应用学习](./system/applied-market-learning.md)管小步学习与市场案例的接口，不复制各专题论证。
+- [金融与经济基础](./system/financial-knowledge-and-tools.md)和[价格行为与技术分析](./system/market-price-behavior.md)提供跨领域速查与应用提炼；详细课程和术语以[学习目录](./learning/README.md)对应正文为主。[市场应用学习](./system/applied-market-learning.md)管小步学习与市场案例的接口，不复制各专题论证。
 
-### 4.3 研究层级、跨仓库边界与接口图
+### 4.3 研究层级、学习模块及外部仓库边界
 
-**两个仓库承担不同任务**：
-- personal-finance-knowledge 与 price-action-learning-progress 保留原有学习课程、知识卡、正式考核及进度。研究库在[金融与经济基础](./system/financial-knowledge-and-tools.md)、[价格行为与技术分析](./system/market-price-behavior.md)、[市场应用学习](./system/applied-market-learning.md)维护独立整理的通用知识和应用方法。原私有仓库正文、个人记录、试卷、案例和进度不得因整合而公开；完整迁移前核对访问权限。不因本库变化自动写入原仓库、同步或改变学习进度。
-- Investment-Research-Knowledge-Base 是把已学知识应用于**国家宏观、跨国产业、金融系统和金融资产市场**的研究仓库。包括真实市场的债券收益率、行业指数、ETF结构、风险溢价与资产回报研究，以及价格结构和基本面的结合分析。
+**一个仓库内的分工**：
+- [learning/finance](./learning/finance/README.md) 与 [learning/price-action](./learning/price-action/README.md) 是完整金融及价格行为课程、知识卡、正式考核与进度的活跃维护位置。原两个仓库仅保留历史备份，不再作为默认读取或同步目标。本库保持私有，未经明确授权不得发布个人记录、测评或私有课程资料。
+- [金融与经济基础](./system/financial-knowledge-and-tools.md)、[价格行为与技术分析](./system/market-price-behavior.md)、[市场应用学习](./system/applied-market-learning.md)维护跨领域的精简提炼、快速解释及应用接口；详细定义和正式课程查 learning 的对应主文，不重复扩写。
+- 默认按问题学习与实际市场结合；正式课程与独立考核仅在用户明确选择时按模块规则执行。普通知识查询、市场分析或读书讨论不受课程通关门槛限制，不自动修改 [金融进度](./learning/finance/PROGRESS.md) 或 [价格行为状态](./learning/price-action/LEARNING_STATE.json)。各模块 AGENTS 的课程规则只管其模块，根目录的访问权限、写入授权与跨领域分工适用于全库。
+- 本仓库把已学知识应用于**国家宏观、跨国产业、金融系统和金融资产市场**的研究仓库。包括真实市场的债券收益率、行业指数、ETF结构、风险溢价与资产回报研究，以及价格结构和基本面的结合分析。
 - 金融资产研究以行业/指数与资产类别为主要研究单位，不专门研究单个公司的经营演化。为分析产业或指数可以使用龙头公司的财报，但不自动变成个股估值专题。
 
 **目录层次（新的唯一正文）**：[macro](./research/macro/README.md) → [中国](./research/macro/china/README.md)/[美国](./research/macro/united-states/README.md)；[global](./research/global/README.md)；[industry](./research/industry/README.md)；[financial-system](./research/financial-system/README.md)；[asset-markets](./research/asset-markets/README.md)；[tracking](./research/tracking/README.md)。不为未来国别提前创建无内容文件。

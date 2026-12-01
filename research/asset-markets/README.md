@@ -1,6 +1,6 @@
 # 金融资产与定价
 
-结合[价格行为与技术分析](../../system/market-price-behavior.md)观察实际价格结构，通过[金融与经济基础](../../system/financial-knowledge-and-tools.md)补充必要定价知识，并按[市场应用学习](../../system/applied-market-learning.md)处理真实问题。技术面不单独证明资产价值或行情原因。
+结合[价格行为与技术分析](../../system/market-price-behavior.md)观察实际价格结构，通过[金融与经济基础](../../system/financial-knowledge-and-tools.md)补充必要定价知识，并按[市场应用学习](../../system/applied-market-learning.md)处理真实问题。技术面不单独证明资产价值或行情原因。需要深化时从[统一学习目录](../../learning/README.md)调用具体课程与知识卡。
 
 | 我想查什么 | 直达研究 |
 | --- | --- |

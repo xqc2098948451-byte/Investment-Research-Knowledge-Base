@@ -19,7 +19,9 @@
 | 个人投资问题如何从市场观察调用理论？ | [市场反应优先原则](./01-investment-philosophy-and-risk-principles.md#市场反应优先原则) |
 | 个人常规投资关注哪些资产？（不限制理论研究对象） | [有限投资标的池](./01-investment-philosophy-and-risk-principles.md#8-有限投资标的池) |
 
-[投资能力补充路线](./01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)：个人学习的参考方向，接续国债进入股票指数定价；通过市场应用结合金融知识和价格行为，不规定全库理论研究顺序，不预建投资操作体系，也不替代独立课程的正式进阶要求。
+[投资能力补充路线](./01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)：个人学习的参考方向，接续国债进入股票指数定价；通过市场应用结合金融知识和价格行为，不规定全库理论研究顺序，不预建投资操作体系，也不替代[本仓库两套正式课程](../learning/README.md)的进阶要求。
+
+完整课程、知识卡、案例与实际进度从[统一学习目录](../learning/README.md)按需查阅；不重复维护课程正文。
 
 ## 用方法读一个案例
 

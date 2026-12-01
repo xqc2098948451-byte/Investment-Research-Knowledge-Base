@@ -4,10 +4,12 @@
 
 ## 阅读入口
 
+**[统一学习入口：金融课程、价格行为课程与知识检索](./learning/README.md)** · [边学边用](./system/applied-market-learning.md)
+
 - [通用理论与经济机制](./system/README.md) · [投资哲学](./system/01-investment-philosophy-and-risk-principles.md)
 - [历史案例与专题研究](./research/README.md) · [书籍陪读](./reading/README.md)
 - [金融资产定价](./research/asset-markets/README.md) · [金融与经济基础](./system/financial-knowledge-and-tools.md) · [价格行为与技术分析](./system/market-price-behavior.md)
-- **[边学边用：市场应用学习](./system/applied-market-learning.md)**
+- [完整金融课程](./learning/finance/README.md) · [完整价格行为课程](./learning/price-action/README.md)
 
 **值得回看的问题**
 
@@ -74,6 +76,6 @@
 
 [陪读模板](./reading/_TEMPLATE.md) · [独立研究模板](./research/_TEMPLATE.md)
 
-[金融基础课程（原私有学习仓库）](https://github.com/xqc2098948451-byte/personal-finance-knowledge) · [价格行为课程（原私有学习仓库）](https://github.com/xqc2098948451-byte/price-action-learning-progress) · [市场数据](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment) · [个人资产管理](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md)
+[统一学习目录](./learning/README.md) · [金融学习进度](./learning/finance/PROGRESS.md) · [价格行为学习状态](./learning/price-action/LEARNING_STATE.json) · [市场数据](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment) · [个人资产管理](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md)
 
 </details>

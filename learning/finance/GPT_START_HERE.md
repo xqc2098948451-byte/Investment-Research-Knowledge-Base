@@ -1,6 +1,6 @@
 # GPT_START_HERE｜私人金融知识库唯一读取入口
 
-**仓库**：`xqc2098948451-byte/personal-finance-knowledge`。这是GPT的知识**框架与来源索引**，不是完整教材。所有个人长期理财课程按照八个模块×三级能力层级组织。
+**仓库**：`xqc2098948451-byte/Investment-Research-Knowledge-Base` 内的 `learning/finance/` 模块。下文路径均相对本模块。这是GPT的知识**框架与来源索引**，不是完整教材。所有个人长期理财课程按照八个模块×三级能力层级组织。
 
 ## L2正式学习入口：经济学与金融投资分析融合
 
