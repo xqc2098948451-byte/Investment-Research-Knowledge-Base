@@ -1,0 +1,102 @@
+{
+  "schema_version": "3.1",
+  "updated_on": "2026-11-12",
+  "curriculum_version": "3.0",
+  "level": "L1",
+  "module": "L1-01",
+  "point": "L1-01.01",
+  "status": "not_started",
+  "level_progress": {
+    "L1": {
+      "completed_points": [],
+      "knowledge_exam": "not_started",
+      "historical_practice": {
+        "status": "not_started",
+        "bars_observed": 0,
+        "covered_scenarios": [],
+        "training_checks": []
+      },
+      "independent_assessment": "not_started"
+    },
+    "L2": {
+      "completed_points": [],
+      "knowledge_exam": "locked",
+      "historical_practice": {
+        "status": "locked",
+        "bars_observed": 0,
+        "covered_scenarios": [],
+        "training_checks": []
+      },
+      "independent_assessment": "locked"
+    },
+    "L3": {
+      "completed_points": [],
+      "knowledge_exam": "locked",
+      "historical_practice": {
+        "status": "locked",
+        "bars_observed": 0,
+        "covered_scenarios": [],
+        "training_checks": []
+      },
+      "independent_assessment": "locked"
+    }
+  },
+  "historical_data": {
+    "market": "BTCUSDT",
+    "timeframe": "4h",
+    "timezone": "UTC",
+    "new_practice_window": null,
+    "old_archive_branch": "archive/pre-v2-teaching-2026-10-28",
+    "old_history_not_valid_for_blind_assessment": true
+  },
+  "notes": "V3.1考核制度更改，但课程74个知识点ID和未开始进度不变。L1-01.01 not_started，绝不把当堂有提示回答视为mastered；正式新考试/历史训练/盲验收数据仍未制作。",
+  "adaptive_teaching": {
+    "method_version": "0.2",
+    "review_status": "no_learning_feedback_yet",
+    "learner_preferences": [
+      {
+        "preference": "允许根据实际学习体验逐步调整教学方法",
+        "source": "explicit_user_request",
+        "status": "active"
+      }
+    ],
+    "observed_difficulties": [],
+    "method_experiments": [],
+    "feedback_log": []
+  },
+  "curriculum_migration": {
+    "from": "2.0",
+    "to": "3.0",
+    "migration_date": "2026-11-12",
+    "point_ids_preserved": true,
+    "progress_reset": false,
+    "assessment_thresholds_changed": false,
+    "optional_track_progress": {}
+  },
+  "assessment_framework_version": "2.0",
+  "assessment": {
+    "point_mastery": {},
+    "module_checks": {},
+    "review_queue": [],
+    "level_diagnostics": {},
+    "assessment_segments": [],
+    "evidence_log": []
+  },
+  "assessment_migration": {
+    "from": "V3.0 / Assessment 1.0",
+    "to": "V3.1 / Assessment 2.0",
+    "effective_on": "2026-11-12",
+    "prior_official_assessments": 0,
+    "existing_scores_rejudged": false,
+    "legacy_rules": {
+      "knowledge_exam_pass_score": 80,
+      "independent_assessment_pass_score": 85,
+      "minimum_history_bars": {
+        "L1": 84,
+        "L2": 168,
+        "L3": 252
+      }
+    },
+    "new_rule": "competency-evidence-based, spaced unseen-case retrieval, mixed transfer, scenario coverage, two nonadjacent independent assessments"
+  }
+}

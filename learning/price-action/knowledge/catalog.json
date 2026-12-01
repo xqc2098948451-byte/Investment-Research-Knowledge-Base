@@ -1,0 +1,1732 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-11-12",
+  "note": "Course reference map only, not learner progress or verified original-source claims.",
+  "entries": [
+    {
+      "id": "L1-01.01",
+      "level": "L1",
+      "module": "L1-01",
+      "title": "OHLC与时间范围",
+      "summary": "分清一根已完成4小时K线的开盘、最高、最低、收盘和[开盘UTC,截止UTC)；价格区间与时间区间都要写明。",
+      "aliases": [
+        "OHLC",
+        "开高低收",
+        "4h",
+        "时间戳",
+        "K线基础"
+      ],
+      "related": [
+        "L1-01.02",
+        "L1-02.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1",
+        "D1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-01.01.md"
+    },
+    {
+      "id": "L1-01.02",
+      "level": "L1",
+      "module": "L1-01",
+      "title": "阳阴线与实体",
+      "summary": "根据C与O的关系描述实体方向和大小；方向不是下一根方向的确定预测。",
+      "aliases": [
+        "阳线",
+        "阴线",
+        "实体",
+        "K线基础"
+      ],
+      "related": [
+        "L1-01.01",
+        "L1-01.03",
+        "L1-02.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1",
+        "D1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-01.02.md"
+    },
+    {
+      "id": "L1-01.03",
+      "level": "L1",
+      "module": "L1-01",
+      "title": "上下影线",
+      "summary": "辨别H/L相对实体的延伸与回撤；影线只描述极值相对开收的位置。",
+      "aliases": [
+        "影线",
+        "上影线",
+        "下影线",
+        "K线基础"
+      ],
+      "related": [
+        "L1-01.02",
+        "L1-01.04",
+        "L1-02.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1",
+        "D1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-01.03.md"
+    },
+    {
+      "id": "L1-01.04",
+      "level": "L1",
+      "module": "L1-01",
+      "title": "收盘位置",
+      "summary": "用收盘价相对本根高低区间的位置描述收盘强弱，并说明总振幅与实际方向不同。",
+      "aliases": [
+        "收在高位",
+        "收盘强弱",
+        "收盘靠近高点",
+        "K线基础"
+      ],
+      "related": [
+        "L1-01.03",
+        "L1-02.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1",
+        "D1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-01.04.md"
+    },
+    {
+      "id": "L1-02.01",
+      "level": "L1",
+      "module": "L1-02",
+      "title": "连续价格推进",
+      "summary": "明确比较的对象是相邻收盘、高点还是低点，识别连续向某方向延伸的价格行为。",
+      "aliases": [
+        "连续上涨",
+        "连续下跌",
+        "价格推进",
+        "连续K线"
+      ],
+      "related": [
+        "L1-02.02",
+        "L1-03.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-02.01.md"
+    },
+    {
+      "id": "L1-02.02",
+      "level": "L1",
+      "module": "L1-02",
+      "title": "K线重叠",
+      "summary": "用相邻高低区间交集识别重叠程度；高重叠常提示双向波动，但不能直接证明区间已建立。",
+      "aliases": [
+        "重叠K线",
+        "区间重叠",
+        "连续K线"
+      ],
+      "related": [
+        "L1-02.01",
+        "L1-02.03",
+        "L1-03.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-02.02.md"
+    },
+    {
+      "id": "L1-02.03",
+      "level": "L1",
+      "module": "L1-02",
+      "title": "内包线与外包线",
+      "summary": "比较当前H/L与前一根H/L；边界相等时须采用预先说明的约定。",
+      "aliases": [
+        "inside bar",
+        "outside bar",
+        "包孕线",
+        "内包外包",
+        "连续K线"
+      ],
+      "related": [
+        "L1-02.02",
+        "L1-02.04",
+        "L1-03.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-02.03.md"
+    },
+    {
+      "id": "L1-02.04",
+      "level": "L1",
+      "module": "L1-02",
+      "title": "跟进与反击",
+      "summary": "区分前根强势、后根是否同向延伸/收盘，以及出现反向活动；关注连续性而非单根标签。",
+      "aliases": [
+        "follow through",
+        "跟进K线",
+        "反击",
+        "连续K线"
+      ],
+      "related": [
+        "L1-02.03",
+        "L1-03.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-02.04.md"
+    },
+    {
+      "id": "L1-03.01",
+      "level": "L1",
+      "module": "L1-03",
+      "title": "推动",
+      "summary": "用多根价格向同方向产生净位移的事实描述一段推动，标定其起止点和观察级别。",
+      "aliases": [
+        "推动波",
+        "impulse",
+        "推进",
+        "推动与回调"
+      ],
+      "related": [
+        "L1-03.02",
+        "L2-02.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-03.01.md"
+    },
+    {
+      "id": "L1-03.02",
+      "level": "L1",
+      "module": "L1-03",
+      "title": "回调",
+      "summary": "在已标定的推动背景下识别暂停/逆向移动，并避免在尚未确定背景时先给回调命名。",
+      "aliases": [
+        "pullback",
+        "回撤",
+        "推动与回调"
+      ],
+      "related": [
+        "L1-03.01",
+        "L1-03.03",
+        "L2-02.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-03.02.md"
+    },
+    {
+      "id": "L1-03.03",
+      "level": "L1",
+      "module": "L1-03",
+      "title": "推动与回调的联系",
+      "summary": "从时间顺序描述推动—停顿/回调—再观察的结构，区分走势已发生与继续的预期。",
+      "aliases": [
+        "推动回调",
+        "两段结构",
+        "推动与回调"
+      ],
+      "related": [
+        "L1-03.02",
+        "L1-03.04",
+        "L2-02.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-03.03.md"
+    },
+    {
+      "id": "L1-03.04",
+      "level": "L1",
+      "module": "L1-03",
+      "title": "推动持续性",
+      "summary": "比较连续新高/新低、实体、收盘位置与重叠变化，识别推动是否仍有延伸证据。",
+      "aliases": [
+        "趋势持续",
+        "推动衰减",
+        "推动与回调"
+      ],
+      "related": [
+        "L1-03.03",
+        "L2-02.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-03.04.md"
+    },
+    {
+      "id": "L1-04.01",
+      "level": "L1",
+      "module": "L1-04",
+      "title": "上涨特征",
+      "summary": "在固定观察范围内辨认向上位移、回调与高低点变化；趋势描述必须带尺度。",
+      "aliases": [
+        "上涨趋势",
+        "多头趋势",
+        "基本市场结构"
+      ],
+      "related": [
+        "L1-04.02",
+        "L2-01.02"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-04.01.md"
+    },
+    {
+      "id": "L1-04.02",
+      "level": "L1",
+      "module": "L1-04",
+      "title": "下跌特征",
+      "summary": "在固定观察范围内辨认向下位移与反弹，明确当前与更大背景方向可能不同。",
+      "aliases": [
+        "下跌趋势",
+        "空头趋势",
+        "基本市场结构"
+      ],
+      "related": [
+        "L1-04.01",
+        "L1-04.03",
+        "L2-01.02"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-04.02.md"
+    },
+    {
+      "id": "L1-04.03",
+      "level": "L1",
+      "module": "L1-04",
+      "title": "震荡特征",
+      "summary": "通过上下反复与重叠、边界附近往返描述区间候选，不必把每根K线硬分为趋势。",
+      "aliases": [
+        "横盘",
+        "震荡区间",
+        "基本市场结构"
+      ],
+      "related": [
+        "L1-04.02",
+        "L1-04.04",
+        "L2-01.02"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-04.03.md"
+    },
+    {
+      "id": "L1-04.04",
+      "level": "L1",
+      "module": "L1-04",
+      "title": "局部与整体",
+      "summary": "认识同一局部上行可能只是更大下跌中的反弹；先声明分析的时间跨度。",
+      "aliases": [
+        "大周期",
+        "小周期",
+        "局部整体",
+        "基本市场结构"
+      ],
+      "related": [
+        "L1-04.03",
+        "L2-01.02"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-04.04.md"
+    },
+    {
+      "id": "L1-05.01",
+      "level": "L1",
+      "module": "L1-05",
+      "title": "支撑阻力的意义",
+      "summary": "把支阻当作市场曾有显著反应的候选位置，而非未来一定反弹的机械定律。",
+      "aliases": [
+        "支撑",
+        "阻力",
+        "支撑与阻力"
+      ],
+      "related": [
+        "L1-05.02",
+        "L1-06.01"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-05.01.md"
+    },
+    {
+      "id": "L1-05.02",
+      "level": "L1",
+      "module": "L1-05",
+      "title": "关键高点低点",
+      "summary": "先说明为什么某个历史极值对当前观察有意义（前段端点、区间边界等），再判断是否被越过。",
+      "aliases": [
+        "前高",
+        "前低",
+        "关键价位",
+        "支撑与阻力"
+      ],
+      "related": [
+        "L1-05.01",
+        "L1-05.03",
+        "L1-06.01"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-05.02.md"
+    },
+    {
+      "id": "L1-05.03",
+      "level": "L1",
+      "module": "L1-05",
+      "title": "价格区域",
+      "summary": "区分单一价位与宽度不为零的反应带；边界划定应有可解释依据。",
+      "aliases": [
+        "供需区间",
+        "价格带",
+        "支阻区域",
+        "支撑与阻力"
+      ],
+      "related": [
+        "L1-05.02",
+        "L1-05.04",
+        "L1-06.01"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-05.03.md"
+    },
+    {
+      "id": "L1-05.04",
+      "level": "L1",
+      "module": "L1-05",
+      "title": "接近、触及与突破",
+      "summary": "按市场数据区分尚未触及、最高/最低触及、越过先前边界；说明收盘另行描述。",
+      "aliases": [
+        "触及",
+        "测试",
+        "越过",
+        "支撑与阻力"
+      ],
+      "related": [
+        "L1-05.03",
+        "L1-06.01"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-05.04.md"
+    },
+    {
+      "id": "L1-06.01",
+      "level": "L1",
+      "module": "L1-06",
+      "title": "突破事实",
+      "summary": "在预先标定的关键价位上判断H或L是否越过；如果只有相等触碰，应说明判定约定。",
+      "aliases": [
+        "breakout",
+        "突破",
+        "越过前高",
+        "基本突破"
+      ],
+      "related": [
+        "L1-06.02",
+        "L2-05.01"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-06.01.md"
+    },
+    {
+      "id": "L1-06.02",
+      "level": "L1",
+      "module": "L1-06",
+      "title": "盘中与收盘突破",
+      "summary": "明确最高/最低越界和收盘留在边界外是两层不同证据；不能混称同一种确认。",
+      "aliases": [
+        "盘中突破",
+        "收盘突破",
+        "假突破",
+        "基本突破"
+      ],
+      "related": [
+        "L1-06.01",
+        "L1-06.03",
+        "L2-05.01"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-06.02.md"
+    },
+    {
+      "id": "L1-06.03",
+      "level": "L1",
+      "module": "L1-06",
+      "title": "突破后跟进",
+      "summary": "将突破K本身和下一根/数根继续推动、收盘、回测区分，当前尚无未来K线时必须写“待观察”。",
+      "aliases": [
+        "跟进",
+        "突破延续",
+        "基本突破"
+      ],
+      "related": [
+        "L1-06.02",
+        "L1-06.04",
+        "L2-05.01"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-06.03.md"
+    },
+    {
+      "id": "L1-06.04",
+      "level": "L1",
+      "module": "L1-06",
+      "title": "突破后回落",
+      "summary": "将“越界后回到边界内”作为已知事实描述；进一步称为失败突破需要说明交易/结构判定条件。",
+      "aliases": [
+        "突破失败",
+        "收回区间",
+        "基本突破"
+      ],
+      "related": [
+        "L1-06.03",
+        "L2-05.01"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L1-06.04.md"
+    },
+    {
+      "id": "L2-01.01",
+      "level": "L2",
+      "module": "L2-01",
+      "title": "摆动高低点",
+      "summary": "区别简单单根极值与波段转折位置，明确观察窗口与确认要求。",
+      "aliases": [
+        "swing high",
+        "swing low",
+        "摆动高点",
+        "摆动结构"
+      ],
+      "related": [
+        "L2-01.02",
+        "L2-04.02"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-01.01.md"
+    },
+    {
+      "id": "L2-01.02",
+      "level": "L2",
+      "module": "L2-01",
+      "title": "HH/HL/LH/LL",
+      "summary": "在同一种摆动尺度上比较相邻摆动高低点，避免不同层次混用缩写。",
+      "aliases": [
+        "HH",
+        "HL",
+        "LH",
+        "LL",
+        "高高低高",
+        "摆动结构"
+      ],
+      "related": [
+        "L2-01.01",
+        "L2-01.03",
+        "L2-04.02"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-01.02.md"
+    },
+    {
+      "id": "L2-01.03",
+      "level": "L2",
+      "module": "L2-01",
+      "title": "候选与确认",
+      "summary": "区别正在形成的摆动与已达到明确规则的确认点；若用2左2右需声明这是自定算法。",
+      "aliases": [
+        "摆动确认",
+        "右侧确认",
+        "未来函数",
+        "摆动结构"
+      ],
+      "related": [
+        "L2-01.02",
+        "L2-01.04",
+        "L2-04.02"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-01.03.md"
+    },
+    {
+      "id": "L2-01.04",
+      "level": "L2",
+      "module": "L2-01",
+      "title": "观察层次",
+      "summary": "明确短期高低点可嵌套在较大摆动中；任何标签都要带时间尺度。",
+      "aliases": [
+        "时间框架",
+        "结构级别",
+        "摆动结构"
+      ],
+      "related": [
+        "L2-01.03",
+        "L2-04.02"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-01.04.md"
+    },
+    {
+      "id": "L2-02.01",
+      "level": "L2",
+      "module": "L2-02",
+      "title": "趋势推动回调",
+      "summary": "结合持续的同向位移与回调识别趋势背景，不要求每次反弹都延续。",
+      "aliases": [
+        "趋势回调",
+        "推动腿",
+        "趋势分析"
+      ],
+      "related": [
+        "L2-02.02",
+        "L2-06.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-02.01.md"
+    },
+    {
+      "id": "L2-02.02",
+      "level": "L2",
+      "module": "L2-02",
+      "title": "趋势线通道",
+      "summary": "说明连线依据、触点及渠道；未形成足够触点时图线只是候选而非事实。",
+      "aliases": [
+        "trendline",
+        "channel",
+        "趋势通道",
+        "趋势分析"
+      ],
+      "related": [
+        "L2-02.01",
+        "L2-02.03",
+        "L2-06.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-02.02.md"
+    },
+    {
+      "id": "L2-02.03",
+      "level": "L2",
+      "module": "L2-02",
+      "title": "趋势强弱",
+      "summary": "从回调深度、重叠、连续收盘和突破跟进等组合证据讨论强弱。",
+      "aliases": [
+        "强趋势",
+        "弱趋势",
+        "趋势分析"
+      ],
+      "related": [
+        "L2-02.02",
+        "L2-02.04",
+        "L2-06.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-02.03.md"
+    },
+    {
+      "id": "L2-02.04",
+      "level": "L2",
+      "module": "L2-02",
+      "title": "停顿与衰退",
+      "summary": "区分暂时停顿与有证据的强度下降；是否反转仍是另一命题。",
+      "aliases": [
+        "趋势衰竭",
+        "停顿",
+        "趋势分析"
+      ],
+      "related": [
+        "L2-02.03",
+        "L2-06.01"
+      ],
+      "source_ids": [
+        "B1",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-02.04.md"
+    },
+    {
+      "id": "L2-03.01",
+      "level": "L2",
+      "module": "L2-03",
+      "title": "区间形成",
+      "summary": "用反复双向运动与重叠形成区间候选，解释为什么初始阶段很难确认。",
+      "aliases": [
+        "交易区间形成",
+        "区间化",
+        "交易区间"
+      ],
+      "related": [
+        "L2-03.02",
+        "L2-05.03"
+      ],
+      "source_ids": [
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-03.01.md"
+    },
+    {
+      "id": "L2-03.02",
+      "level": "L2",
+      "module": "L2-03",
+      "title": "边界与内部结构",
+      "summary": "区分区间上/下边界候选及内部小趋势，讨论边界被测试时如何更新。",
+      "aliases": [
+        "区间上沿",
+        "区间下沿",
+        "边界",
+        "交易区间"
+      ],
+      "related": [
+        "L2-03.01",
+        "L2-03.03",
+        "L2-05.03"
+      ],
+      "source_ids": [
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-03.02.md"
+    },
+    {
+      "id": "L2-03.03",
+      "level": "L2",
+      "module": "L2-03",
+      "title": "区间双向预期（不等于交易指令）",
+      "summary": "认识区间中多空双方都有机会推动价格；此处讨论的是条件预期而非L3真实执行。",
+      "aliases": [
+        "双向预期",
+        "区间内交易",
+        "交易区间"
+      ],
+      "related": [
+        "L2-03.02",
+        "L2-03.04",
+        "L2-05.03"
+      ],
+      "source_ids": [
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-03.03.md"
+    },
+    {
+      "id": "L2-03.04",
+      "level": "L2",
+      "module": "L2-03",
+      "title": "区间与趋势转换",
+      "summary": "认识区间突破可能成为趋势，也可能回到区间；状态转换需要动态跟进证据。",
+      "aliases": [
+        "趋势变区间",
+        "区间突破",
+        "交易区间"
+      ],
+      "related": [
+        "L2-03.03",
+        "L2-05.03"
+      ],
+      "source_ids": [
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-03.04.md"
+    },
+    {
+      "id": "L2-04.01",
+      "level": "L2",
+      "module": "L2-04",
+      "title": "原趋势挑战",
+      "summary": "识别逆向运动、关键位测试或跟进减弱对旧趋势构成的挑战。",
+      "aliases": [
+        "趋势受挑战",
+        "反向强K",
+        "结构转换"
+      ],
+      "related": [
+        "L2-04.02",
+        "L2-06.04"
+      ],
+      "source_ids": [
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-04.01.md"
+    },
+    {
+      "id": "L2-04.02",
+      "level": "L2",
+      "module": "L2-04",
+      "title": "结构失效",
+      "summary": "区分对某一条具体结构假设的失效条件与更大行情方向改变。",
+      "aliases": [
+        "结构破坏",
+        "失效",
+        "结构转换"
+      ],
+      "related": [
+        "L2-04.01",
+        "L2-04.03",
+        "L2-06.04"
+      ],
+      "source_ids": [
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-04.02.md"
+    },
+    {
+      "id": "L2-04.03",
+      "level": "L2",
+      "module": "L2-04",
+      "title": "反转尝试",
+      "summary": "识别对原趋势方向的反击与试图建立新方向的初步信号，保留失败情景。",
+      "aliases": [
+        "reversal",
+        "结构转换"
+      ],
+      "related": [
+        "L2-04.02",
+        "L2-04.04",
+        "L2-06.04"
+      ],
+      "source_ids": [
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-04.03.md"
+    },
+    {
+      "id": "L2-04.04",
+      "level": "L2",
+      "module": "L2-04",
+      "title": "新趋势成立",
+      "summary": "要求新的方向出现足够的推进与跟进证据；确认标准应事前解释且有尺度。",
+      "aliases": [
+        "新趋势",
+        "反转确认",
+        "结构转换"
+      ],
+      "related": [
+        "L2-04.03",
+        "L2-06.04"
+      ],
+      "source_ids": [
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-04.04.md"
+    },
+    {
+      "id": "L2-05.01",
+      "level": "L2",
+      "module": "L2-05",
+      "title": "突破质量",
+      "summary": "综合越界幅度、收盘位置、背景和后续跟进评估质量，不把质量当确定胜率。",
+      "aliases": [
+        "强突破",
+        "突破与回踩"
+      ],
+      "related": [
+        "L2-05.02",
+        "L1-06.02"
+      ],
+      "source_ids": [
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-05.01.md"
+    },
+    {
+      "id": "L2-05.02",
+      "level": "L2",
+      "module": "L2-05",
+      "title": "跟进力度",
+      "summary": "分清突破后同向新位移、实体和重叠，以及后续没有跟进的情境。",
+      "aliases": [
+        "follow-through",
+        "突破与回踩"
+      ],
+      "related": [
+        "L2-05.01",
+        "L2-05.03",
+        "L1-06.02"
+      ],
+      "source_ids": [
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-05.02.md"
+    },
+    {
+      "id": "L2-05.03",
+      "level": "L2",
+      "module": "L2-05",
+      "title": "失败突破",
+      "summary": "描述越界后未能持续并重新进入区间的事实，说明更强反向结论还需何证据。",
+      "aliases": [
+        "failed breakout",
+        "假突破",
+        "突破与回踩"
+      ],
+      "related": [
+        "L2-05.02",
+        "L2-05.04",
+        "L1-06.02"
+      ],
+      "source_ids": [
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-05.03.md"
+    },
+    {
+      "id": "L2-05.04",
+      "level": "L2",
+      "module": "L2-05",
+      "title": "回踩与支阻互换",
+      "summary": "标记突破后的返回测试，观察原边界是否有实际价格响应；“互换”是候选解释。",
+      "aliases": [
+        "回踩",
+        "突破回测",
+        "支阻互换",
+        "突破与回踩"
+      ],
+      "related": [
+        "L2-05.03",
+        "L1-06.02"
+      ],
+      "source_ids": [
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-05.04.md"
+    },
+    {
+      "id": "L2-06.01",
+      "level": "L2",
+      "module": "L2-06",
+      "title": "行情背景尺度",
+      "summary": "从较长可见走势与近期位置联合描述市场环境，指出选择窗口的重要性。",
+      "aliases": [
+        "背景尺度",
+        "context",
+        "综合行情阅读"
+      ],
+      "related": [
+        "L2-06.02",
+        "L3-02.04"
+      ],
+      "source_ids": [
+        "B1",
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-06.01.md"
+    },
+    {
+      "id": "L2-06.02",
+      "level": "L2",
+      "module": "L2-06",
+      "title": "多层次联系",
+      "summary": "能用较大背景限制对局部强弱的解释，并允许局部与整体方向相反。",
+      "aliases": [
+        "多级别",
+        "大小周期",
+        "综合行情阅读"
+      ],
+      "related": [
+        "L2-06.01",
+        "L2-06.03",
+        "L3-02.04"
+      ],
+      "source_ids": [
+        "B1",
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-06.02.md"
+    },
+    {
+      "id": "L2-06.03",
+      "level": "L2",
+      "module": "L2-06",
+      "title": "动态更新判断",
+      "summary": "写下当前结论及可推翻它的下一条证据，再在新K线出来后更新。",
+      "aliases": [
+        "逐K更新",
+        "动态修正",
+        "综合行情阅读"
+      ],
+      "related": [
+        "L2-06.02",
+        "L2-06.04",
+        "L3-02.04"
+      ],
+      "source_ids": [
+        "B1",
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-06.03.md"
+    },
+    {
+      "id": "L2-06.04",
+      "level": "L2",
+      "module": "L2-06",
+      "title": "不确定性与条件分析",
+      "summary": "区分已知、可推断、未知和条件性预测；能解释为什么某时刻观望信息不足。",
+      "aliases": [
+        "不确定",
+        "竞争解释",
+        "反证",
+        "综合行情阅读"
+      ],
+      "related": [
+        "L2-06.03",
+        "L3-02.04"
+      ],
+      "source_ids": [
+        "B1",
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L2-06.04.md"
+    },
+    {
+      "id": "L3-01.01",
+      "level": "L3",
+      "module": "L3-01",
+      "title": "Setup/Signal/Entry",
+      "summary": "区分交易背景与准备形态（setup）、实际识别的信号K线（signal）、触发成交或模拟入场（entry）；三者时间不必重合。",
+      "aliases": [
+        "setup",
+        "signal",
+        "entry",
+        "触发入场",
+        "交易形态"
+      ],
+      "related": [
+        "L3-01.02",
+        "L3-02.03"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-01.01.md"
+    },
+    {
+      "id": "L3-01.02",
+      "level": "L3",
+      "module": "L3-01",
+      "title": "信号K质量",
+      "summary": "评估信号K的收盘位置、实体、影线及背景；质量只提供条件证据，不独立保证收益。",
+      "aliases": [
+        "信号K",
+        "signal bar",
+        "交易形态"
+      ],
+      "related": [
+        "L3-01.01",
+        "L3-01.03",
+        "L3-02.03"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-01.02.md"
+    },
+    {
+      "id": "L3-01.03",
+      "level": "L3",
+      "module": "L3-01",
+      "title": "H1/H2与L1/L2",
+      "summary": "按 Brooks 语境辨识回调中的首次/第二次向上或向下尝试，明确哪些是已完成形态、哪些尚待触发。",
+      "aliases": [
+        "H1",
+        "H2",
+        "L1",
+        "L2",
+        "二次入场",
+        "交易形态"
+      ],
+      "related": [
+        "L3-01.02",
+        "L3-01.04",
+        "L3-02.03"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-01.03.md"
+    },
+    {
+      "id": "L3-01.04",
+      "level": "L3",
+      "module": "L3-01",
+      "title": "交易形态背景",
+      "summary": "把局部信号放在当前趋势、区间边界、远近目标及反向力量中评价。",
+      "aliases": [
+        "形态背景",
+        "位置筛选",
+        "交易形态"
+      ],
+      "related": [
+        "L3-01.03",
+        "L3-02.03"
+      ],
+      "source_ids": [
+        "B1",
+        "B2",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-01.04.md"
+    },
+    {
+      "id": "L3-02.01",
+      "level": "L3",
+      "module": "L3-02",
+      "title": "趋势机会",
+      "summary": "在已识别趋势背景下比较顺势回调和追涨追跌的风险、目标空间及失效条件。",
+      "aliases": [
+        "顺势机会",
+        "追涨",
+        "机会筛选"
+      ],
+      "related": [
+        "L3-02.02",
+        "L3-03.02"
+      ],
+      "source_ids": [
+        "B2",
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-02.01.md"
+    },
+    {
+      "id": "L3-02.02",
+      "level": "L3",
+      "module": "L3-02",
+      "title": "区间机会",
+      "summary": "识别区间内预期变化和上下边界可能发生的失败交易；优先明确不能确定与取消条件。",
+      "aliases": [
+        "区间交易",
+        "逆势",
+        "机会筛选"
+      ],
+      "related": [
+        "L3-02.01",
+        "L3-02.03",
+        "L3-03.02"
+      ],
+      "source_ids": [
+        "B2",
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-02.02.md"
+    },
+    {
+      "id": "L3-02.03",
+      "level": "L3",
+      "module": "L3-02",
+      "title": "突破与反转筛选",
+      "summary": "比较顺势突破、失败突破与反转尝试的证据强度，要求具体可执行条件。",
+      "aliases": [
+        "突破筛选",
+        "反转筛选",
+        "机会筛选"
+      ],
+      "related": [
+        "L3-02.02",
+        "L3-02.04",
+        "L3-03.02"
+      ],
+      "source_ids": [
+        "B2",
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-02.03.md"
+    },
+    {
+      "id": "L3-02.04",
+      "level": "L3",
+      "module": "L3-02",
+      "title": "观望与放弃",
+      "summary": "将不下单作为有条件的有效决策；事前写清信息不足、价格空间不足或风险不可接受。",
+      "aliases": [
+        "观望",
+        "不交易",
+        "放弃",
+        "机会筛选"
+      ],
+      "related": [
+        "L3-02.03",
+        "L3-03.02"
+      ],
+      "source_ids": [
+        "B2",
+        "B3",
+        "G1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-02.04.md"
+    },
+    {
+      "id": "L3-03.01",
+      "level": "L3",
+      "module": "L3-03",
+      "title": "入场方式触发",
+      "summary": "分清计划价、信号触发、限价/止损单的不同成交假设；统一到事前可执行规则。",
+      "aliases": [
+        "limit",
+        "stop order",
+        "入场条件",
+        "入场退出计划"
+      ],
+      "related": [
+        "L3-03.02",
+        "L3-04.01"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-03.01.md"
+    },
+    {
+      "id": "L3-03.02",
+      "level": "L3",
+      "module": "L3-03",
+      "title": "假设失效",
+      "summary": "在入场前写清价格/时间或环境变化触发撤销逻辑的条件，并与硬止损区分。",
+      "aliases": [
+        "取消条件",
+        "计划失效",
+        "入场退出计划"
+      ],
+      "related": [
+        "L3-03.01",
+        "L3-03.03",
+        "L3-04.01"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-03.02.md"
+    },
+    {
+      "id": "L3-03.03",
+      "level": "L3",
+      "module": "L3-03",
+      "title": "保护性止损",
+      "summary": "根据真实风险预算设立并执行保护性止损，理解跳空、滑点和订单类型的限制。",
+      "aliases": [
+        "止损",
+        "硬止损",
+        "protective stop",
+        "入场退出计划"
+      ],
+      "related": [
+        "L3-03.02",
+        "L3-03.04",
+        "L3-04.01"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-03.03.md"
+    },
+    {
+      "id": "L3-03.04",
+      "level": "L3",
+      "module": "L3-03",
+      "title": "止盈与价格空间",
+      "summary": "从事前可观察的目标区域和止损距离衡量潜在收益，不以事后最高点作为目标。",
+      "aliases": [
+        "止盈",
+        "目标价",
+        "交易空间",
+        "入场退出计划"
+      ],
+      "related": [
+        "L3-03.03",
+        "L3-04.01"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-03.04.md"
+    },
+    {
+      "id": "L3-04.01",
+      "level": "L3",
+      "module": "L3-04",
+      "title": "单笔风险R",
+      "summary": "定义R的金额/价格单位：计划止损距离×仓位，并视规则纳入预估成本；区分计划风险与实际损益。",
+      "aliases": [
+        "R",
+        "单笔风险",
+        "净R",
+        "风险仓位成本"
+      ],
+      "related": [
+        "L3-04.02",
+        "L3-06.02"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-04.01.md"
+    },
+    {
+      "id": "L3-04.02",
+      "level": "L3",
+      "module": "L3-04",
+      "title": "仓位预算",
+      "summary": "由账户允许承担的固定风险预算和止损距离反推仓位，考虑最小交易单位和极端滑点。",
+      "aliases": [
+        "仓位",
+        "风险预算",
+        "风险仓位成本"
+      ],
+      "related": [
+        "L3-04.01",
+        "L3-04.03",
+        "L3-06.02"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-04.02.md"
+    },
+    {
+      "id": "L3-04.03",
+      "level": "L3",
+      "module": "L3-04",
+      "title": "盈亏比",
+      "summary": "准确区分预定盈利空间/预定风险与实际胜率、期望值之间的不同概念。",
+      "aliases": [
+        "reward risk",
+        "风险仓位成本"
+      ],
+      "related": [
+        "L3-04.02",
+        "L3-04.04",
+        "L3-06.02"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-04.03.md"
+    },
+    {
+      "id": "L3-04.04",
+      "level": "L3",
+      "module": "L3-04",
+      "title": "手续费滑点资金费",
+      "summary": "说明开平仓手续费、模拟滑点和永续合约资金费的不同产生方式及适用市场。",
+      "aliases": [
+        "滑点",
+        "手续费",
+        "资金费",
+        "风险仓位成本"
+      ],
+      "related": [
+        "L3-04.03",
+        "L3-04.05",
+        "L3-06.02"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-04.04.md"
+    },
+    {
+      "id": "L3-04.05",
+      "level": "L3",
+      "module": "L3-04",
+      "title": "杠杆保证金风险",
+      "summary": "理解名义头寸、保证金、强平和止损的不同机制；强调触发止损不等于强平风险消失。",
+      "aliases": [
+        "杠杆",
+        "保证金",
+        "强平",
+        "风险仓位成本"
+      ],
+      "related": [
+        "L3-04.04",
+        "L3-06.02"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-04.05.md"
+    },
+    {
+      "id": "L3-05.01",
+      "level": "L3",
+      "module": "L3-05",
+      "title": "持仓环境变化",
+      "summary": "用新K线对原有市场背景与计划假设进行可复核更新，区分已发生的事实与持仓愿望。",
+      "aliases": [
+        "持仓变化",
+        "持有条件",
+        "持仓管理"
+      ],
+      "related": [
+        "L3-05.02",
+        "L3-03.03"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-05.01.md"
+    },
+    {
+      "id": "L3-05.02",
+      "level": "L3",
+      "module": "L3-05",
+      "title": "移动止损",
+      "summary": "事前规定何时及如何移动保护止损，考虑触发逻辑、波动和交易环境。",
+      "aliases": [
+        "trailing stop",
+        "持仓管理"
+      ],
+      "related": [
+        "L3-05.01",
+        "L3-05.03",
+        "L3-03.03"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-05.02.md"
+    },
+    {
+      "id": "L3-05.03",
+      "level": "L3",
+      "module": "L3-05",
+      "title": "固定止盈与分批",
+      "summary": "清楚记录目标、分批数量、剩余头寸风险和费用的净影响。",
+      "aliases": [
+        "分批止盈",
+        "减仓",
+        "持仓管理"
+      ],
+      "related": [
+        "L3-05.02",
+        "L3-05.04",
+        "L3-03.03"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-05.03.md"
+    },
+    {
+      "id": "L3-05.04",
+      "level": "L3",
+      "module": "L3-05",
+      "title": "提前退出与纪律",
+      "summary": "区分事前允许的例外退出和临时情绪化规则更改，所有偏离都应留下说明。",
+      "aliases": [
+        "提前退出",
+        "纪律",
+        "持仓管理"
+      ],
+      "related": [
+        "L3-05.03",
+        "L3-03.03"
+      ],
+      "source_ids": [
+        "B2",
+        "C1"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-05.04.md"
+    },
+    {
+      "id": "L3-06.01",
+      "level": "L3",
+      "module": "L3-06",
+      "title": "交易记录",
+      "summary": "至少保留事前市场/周期/截止时点、触发、订单与风险、费用、退出、未成交和修改版本。",
+      "aliases": [
+        "交易日志",
+        "复盘记录",
+        "记录和检验"
+      ],
+      "related": [
+        "L3-06.02",
+        "L3-04.04"
+      ],
+      "source_ids": [
+        "Q1",
+        "B2"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-06.01.md"
+    },
+    {
+      "id": "L3-06.02",
+      "level": "L3",
+      "module": "L3-06",
+      "title": "期望值统计",
+      "summary": "把收益/亏损用净R表示，区分平均样本结果、潜在期望和样本不确定性；样本量不足要说明。",
+      "aliases": [
+        "expectancy",
+        "期望值",
+        "平均净R",
+        "记录和检验"
+      ],
+      "related": [
+        "L3-06.01",
+        "L3-06.03",
+        "L3-04.04"
+      ],
+      "source_ids": [
+        "Q1",
+        "B2"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-06.02.md"
+    },
+    {
+      "id": "L3-06.03",
+      "level": "L3",
+      "module": "L3-06",
+      "title": "样本内外与前视偏差",
+      "summary": "将规则开发集与冻结的样本外评估集分开，排查未来信息提前进入信号的场景。",
+      "aliases": [
+        "样本外",
+        "样本内",
+        "未来函数",
+        "前视偏差",
+        "记录和检验"
+      ],
+      "related": [
+        "L3-06.02",
+        "L3-06.04",
+        "L3-04.04"
+      ],
+      "source_ids": [
+        "Q1",
+        "B2"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-06.03.md"
+    },
+    {
+      "id": "L3-06.04",
+      "level": "L3",
+      "module": "L3-06",
+      "title": "过拟合",
+      "summary": "识别频繁改参数、寻找最佳历史片段和多重试验带来的夸大表现。",
+      "aliases": [
+        "overfitting",
+        "记录和检验"
+      ],
+      "related": [
+        "L3-06.03",
+        "L3-06.05",
+        "L3-04.04"
+      ],
+      "source_ids": [
+        "Q1",
+        "B2"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-06.04.md"
+    },
+    {
+      "id": "L3-06.05",
+      "level": "L3",
+      "module": "L3-06",
+      "title": "有效性评价",
+      "summary": "组合净收益、风险回撤、样本量、成本敏感性、样本外稳定性和执行假设给出有限结论。",
+      "aliases": [
+        "稳健性",
+        "有效性",
+        "交易优势",
+        "记录和检验"
+      ],
+      "related": [
+        "L3-06.04",
+        "L3-04.04"
+      ],
+      "source_ids": [
+        "Q1",
+        "B2"
+      ],
+      "status": "reference_draft",
+      "path": "knowledge/concepts/L3-06.05.md"
+    }
+  ]
+}
