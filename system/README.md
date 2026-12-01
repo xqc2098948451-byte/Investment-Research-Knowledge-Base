@@ -8,6 +8,7 @@
 | 怎样定义研究对象、时间和统计口径？ | [从现象走到可检验解释](./economic-research-methods.md#一从现象走到可检验解释) |
 | 怎样区分共同变化、机制线索与因果效应？ | [因果识别与历史比较](./economic-research-methods.md#六因果识别与历史比较) |
 | 什么条件下，同一价格变化会产生不同经济含义？ | [供需、资本、汇率与债务机制](./economic-mechanisms.md) |
+| 为什么经济周期不固定、历史均值可能迁移？ | [经济反身性、周期与均值迁移](./economic-mechanisms.md#9-经济反身性周期与均值迁移) |
 | 为什么资金周转减弱时，政府可能税基承压却仍然容易融资？ | [货币流通速度、税基与财政可持续性](./economic-mechanisms.md#货币流通速度税基与财政可持续性) |
 | 如何分开核算损失、付款缺口和网络传染？ | [金融风险的三张表](./financial-risk-methods.md#2-压力测试要区分三张表) |
 | 怎样区分价值、买入价格、持有条件和不可逆损失？ | [投资哲学与风险纪律](./01-investment-philosophy-and-risk-principles.md) |
