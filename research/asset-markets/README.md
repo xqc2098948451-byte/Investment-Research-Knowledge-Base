@@ -1,5 +1,7 @@
 # 金融资产与定价
 
+结合[价格行为与技术分析](../../system/market-price-behavior.md)观察实际价格结构，通过[金融与经济基础](../../system/financial-knowledge-and-tools.md)补充必要定价知识，并按[市场应用学习](../../system/applied-market-learning.md)处理真实问题。技术面不单独证明资产价值或行情原因。
+
 | 我想查什么 | 直达研究 |
 | --- | --- |
 | 政策利率如何传到长债？久期怎样影响持有收益？ | [固定收益的收益率、久期与资金期限](./asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |

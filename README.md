@@ -1,12 +1,13 @@
 # 投资研究知识库
 
-理解经济运行、金融市场与历史规律，积累能够反复查阅的理论和独立思考。实际投资由个人结合市场观察、理论与实践经验逐步完善。
+理解经济运行、金融市场、技术分析与历史规律，积累能够反复查阅的理论和独立思考。以市场应用巩固小步学习；独立理论研究也可从问题本身展开。实际投资由个人结合市场观察、理论与实践经验逐步完善。
 
 ## 阅读入口
 
 - [通用理论与经济机制](./system/README.md) · [投资哲学](./system/01-investment-philosophy-and-risk-principles.md)
 - [历史案例与专题研究](./research/README.md) · [书籍陪读](./reading/README.md)
-- [金融资产定价](./research/asset-markets/README.md)
+- [金融资产定价](./research/asset-markets/README.md) · [金融与经济基础](./system/financial-knowledge-and-tools.md) · [价格行为与技术分析](./system/market-price-behavior.md)
+- **[边学边用：市场应用学习](./system/applied-market-learning.md)**
 
 **值得回看的问题**
 
@@ -46,6 +47,8 @@
 
 ## 从投资问题出发
 
+从一个真实市场问题出发，结合价格结构、金融定价、经济解释和风险边界，每次学习一个核心机制，按需查阅[金融与经济基础](./system/financial-knowledge-and-tools.md)与[价格行为](./system/market-price-behavior.md)，具体示例见[市场应用学习](./system/applied-market-learning.md)。不要求完成整套课程后才开展市场研究。
+
 **学习进度（2026-11-29）**：国债第一轮理论讨论已完成，详见[国债定价、周期、极端风险及相对估值](./research/asset-markets/README.md)。[个人学习参考路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)用于后续按需补知识，不限制独立经济理论研究。
 
 | 个人关注资产 | 知识查询入口 | 可继续学习的知识 |
@@ -71,6 +74,6 @@
 
 [陪读模板](./reading/_TEMPLATE.md) · [独立研究模板](./research/_TEMPLATE.md)
 
-[金融基础课程](https://github.com/xqc2098948451-byte/personal-finance-knowledge) · [市场数据](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment) · [个人资产管理](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md)
+[金融基础课程（原私有学习仓库）](https://github.com/xqc2098948451-byte/personal-finance-knowledge) · [价格行为课程（原私有学习仓库）](https://github.com/xqc2098948451-byte/price-action-learning-progress) · [市场数据](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment) · [个人资产管理](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md)
 
 </details>

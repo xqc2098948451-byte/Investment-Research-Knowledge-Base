@@ -115,7 +115,9 @@
 
 **使用方式**：顺序仅代表当前学习偏好，不是理论研究的必修前置或交易许可。围绕知识疑问逐步学习，必要时回访基础概念。个人实际投资独立于课程进度，用户自行决定是否及如何行动，实践经验经适当检验后可用于修正理论认识。
 
-**结构与仓库分工**：保留现有 `system/`、`research/`、`reading/`，保留独立经济理论与金融机制的主题导航，并提供七类核心标的的选学入口；资产定价知识首先就地更新[金融资产研究](../research/asset-markets/asset-markets-and-pricing-research.md)，待内容自然增长再按资产对象拆分，不预建空白专题。基础课程及正式学习进度仍由[personal-finance-knowledge](https://github.com/xqc2098948451-byte/personal-finance-knowledge)维护（其L2-14—18、25—42覆盖统计、定价、组合、执行与验证等所需方法），正式进阶规则不变；市场采集与行情档案由[financial-monitoring-and-status-assessment](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment)维护；实际账户、产品规则与资产管理由[Personal-Asset-Management](https://github.com/xqc2098948451-byte/Personal-Asset-Management)独立治理；[price-action-learning-progress](https://github.com/xqc2098948451-byte/price-action-learning-progress)提供按需执行辅助，不复制其课程、不自动改变进度。研究库不另建行情数据库、不合并其他仓库、不自动调整实际配置。
+**2026-12-01学习方式补充**：以小步学习与市场应用并行，用真实行情检验所学概念，结合技术分析、资产定价、经济机制和风险边界。技术面独立描述事实，不作为基本面叙事的附属确认工具；不把课业完成或短期盈利等同于掌握与有效性。参见[市场应用学习](./applied-market-learning.md)。
+
+**结构与仓库分工**：保留现有 `system/`、`research/`、`reading/`，保留独立经济理论与金融机制的主题导航，并提供七类核心标的的选学入口；资产定价知识首先就地更新[金融资产研究](../research/asset-markets/asset-markets-and-pricing-research.md)，待内容自然增长再按资产对象拆分，不预建空白专题。通用金融知识和技术分析已设立[金融与经济基础](./financial-knowledge-and-tools.md)及[价格行为与技术分析](./market-price-behavior.md)两个正文入口；原私有课程、个人进度和正式考核仍由各自学习仓库维护，正式进阶规则不变；市场采集与行情档案由[financial-monitoring-and-status-assessment](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment)维护；实际账户、产品规则与资产管理由[Personal-Asset-Management](https://github.com/xqc2098948451-byte/Personal-Asset-Management)独立治理；[price-action-learning-progress](https://github.com/xqc2098948451-byte/price-action-learning-progress)和[personal-finance-knowledge](https://github.com/xqc2098948451-byte/personal-finance-knowledge)保留原始学习材料和私有记录；公开研究库只整合通用知识，不直接搬迁私有原文和记录，不自动改变课程进度。研究库不另建行情数据库、不自动调整实际配置。
 
 ---
 

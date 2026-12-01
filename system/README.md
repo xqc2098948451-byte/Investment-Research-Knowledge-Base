@@ -4,6 +4,9 @@
 
 | 我想解决的问题 | 方法入口 |
 | --- | --- |
+| 如何边学边分析真实市场？ | [市场应用学习](./applied-market-learning.md) |
+| 金融工具、估值、收益、统计和个人持有条件如何理解？ | [金融与经济基础](./financial-knowledge-and-tools.md) |
+| 怎样观察K线、趋势、区间、突破和反转？ | [价格行为与技术分析](./market-price-behavior.md) |
 | 这个问题处于经济、产业、融资还是资产定价的哪一层？ | [六层研究地图](./integrated-economic-and-investment-framework.md#一核心问题把经济运行与证券投资分开再连接) |
 | 怎样定义研究对象、时间和统计口径？ | [从现象走到可检验解释](./economic-research-methods.md#一从现象走到可检验解释) |
 | 怎样区分共同变化、机制线索与因果效应？ | [因果识别与历史比较](./economic-research-methods.md#六因果识别与历史比较) |
@@ -16,7 +19,7 @@
 | 个人投资问题如何从市场观察调用理论？ | [市场反应优先原则](./01-investment-philosophy-and-risk-principles.md#市场反应优先原则) |
 | 个人常规投资关注哪些资产？（不限制理论研究对象） | [有限投资标的池](./01-investment-philosophy-and-risk-principles.md#8-有限投资标的池) |
 
-[投资能力补充路线](./01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)：个人学习的参考顺序，当前优先国债定价；不规定全库理论研究的顺序，不预建投资操作体系，也不替代独立金融课程的正式进阶要求。
+[投资能力补充路线](./01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)：个人学习的参考方向，接续国债进入股票指数定价；通过市场应用结合金融知识和价格行为，不规定全库理论研究顺序，不预建投资操作体系，也不替代独立课程的正式进阶要求。
 
 ## 用方法读一个案例
 
