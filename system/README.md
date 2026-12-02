@@ -14,6 +14,7 @@
 | 区间如何转为趋势？何时研究均值回归或趋势延续？ | [价格行为深入研究四](./market-price-behavior.md#深入研究四交易区间趋势转换与均值回归的成立条件) |
 | 不同周期方向冲突时如何区分背景、判断与执行？ | [价格行为深入研究五](./market-price-behavior.md#深入研究五多时间尺度分析与交易判断) |
 | 怎样从价格结构筛选可检验的交易机会？ | [价格行为深入研究六](./trading-strategy-methods.md#深入研究六交易机会的识别与筛选) |
+| 如何研究入场、退出、分批、仓位与杠杆风险？ | [价格行为深入研究七](./trading-strategy-methods.md#深入研究七交易执行与仓位管理) |
 | 如何组织宏观、微观与交易策略知识？ | [投资研究三层架构](./integrated-economic-and-investment-framework.md#投资研究三层架构) |
 | 如何检查经济、产业、融资与资产定价的传导？ | [六项经济与金融传导检查](./integrated-economic-and-investment-framework.md#一核心问题把经济运行与证券投资分开再连接) |
 | 怎样定义研究对象、时间和统计口径？ | [从现象走到可检验解释](./economic-research-methods.md#一从现象走到可检验解释) |
