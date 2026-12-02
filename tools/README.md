@@ -21,10 +21,12 @@ python -m tools.calculators --help
 | 反向DCF | reverse_dcf | EV、折现率大于永续增长率；输入中间现金流现值；终值不等于确定预测 |
 | 资金缺口 | funding_gap | 现金流、支出与融资不得重复；付息后OCF不再扣息；已扣维护支出的CFADS不再扣同项 |
 | 仓位与分批风险 | position_size / position_risk | 线性合约、合约乘数、损失侧止损、费用与分批累计；止损情景不是最大可能亏损；不计算未核对产品的精确强平 |
-| 统计、净R、回撤 | summary_stats / trade_expectancy / max_drawdown | 描述统计，不证明均值回归、肥尾或策略有效 |
+| 统计、净R、回撤 | summary_stats / trade_expectancy / max_drawdown / pair_correlation / empirical_quantile / ar1_diagnostic | 描述统计、相关性、经验分位和AR(1)描述性半衰期；不等于平稳性/显著性检验或策略有效 |
+| 保证金情景 | linear_margin_scenario | 单独线性仓位，输入明确的恒定维持保证金比例和抵押现金；不能替代交易所强平模型、全仓或分档计算 |
+| 简化回测 | long_flat_backtest | 事先定义的收盘信号，下一收盘执行，持仓只参与其后收益；多头/空仓、比例换手成本、最后平仓；不含股息、利息、税或真实成交 |
 | 组合与再平衡 | portfolio_periods / rebalance | 同币种对齐周期、无杠杆多头、固定权重周期再平衡、不含成本；回撤输入现金流已调整的财富序列 |
 
-后续按实际问题补充模型（如严格样本外回测、合约条款、税务），不把占位函数或未经验证模型冒充完成。源码见[计算模块](./calculators/__init__.py)。
+后续按实际问题补充模型（如正式平稳性和肥尾检验、完整样本外及成交仿真、合约条款、税务），不把占位函数或未经验证模型冒充完成。源码见[计算模块](./calculators/__init__.py)。
 
 ## 校验
 

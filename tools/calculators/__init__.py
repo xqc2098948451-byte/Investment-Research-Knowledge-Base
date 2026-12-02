@@ -189,6 +189,65 @@ def rebalance(values, target_weights):
     total = math.fsum(values)
     return [total * w - v for w, v in zip(target_weights, values)]
 
+def linear_margin_scenario(entries, mark_price, collateral, maintenance_rate, multiplier=1, side="long", cost=0):
+    """Single isolated linear position, constant supplied maintenance rate; NOT exchange liquidation."""
+    _finite(collateral, maintenance_rate)
+    if collateral < 0 or not 0 <= maintenance_rate < 1:
+        raise ValueError("invalid collateral or maintenance rate")
+    risk = position_risk(entries, mark_price, multiplier, side, cost)
+    equity = collateral + risk["net_pnl"]
+    maintenance = mark_price * risk["units"] * multiplier * maintenance_rate
+    return {"equity": equity, "maintenance_requirement": maintenance,
+            "headroom": equity-maintenance, "below_or_at_requirement": equity <= maintenance}
+
+def pair_correlation(x, y):
+    """Same-period aligned values; Pearson correlation, not a causal or stable relation."""
+    _finite(*x, *y)
+    if len(x) != len(y) or len(x) < 2 or statistics.stdev(x) == 0 or statistics.stdev(y) == 0:
+        raise ValueError("require equal nonconstant series with at least two observations")
+    return statistics.correlation(x, y)
+
+def empirical_quantile(values, q):
+    """Linear interpolation of sorted values, inclusive endpoints, not a tail-probability forecast."""
+    _finite(*values, q)
+    if not values or not 0 <= q <= 1:
+        raise ValueError("invalid quantile input")
+    s = sorted(values)
+    i = q * (len(s)-1)
+    low = math.floor(i)
+    return s[low] + (i-low)*(s[min(low+1,len(s)-1)]-s[low])
+
+def ar1_diagnostic(values):
+    """Descriptive AR(1) regression with intercept; no stationarity test or inference."""
+    _finite(*values)
+    if len(values) < 4 or statistics.variance(values[:-1]) == 0:
+        raise ValueError("require at least four observations with nonconstant lag")
+    x, y = values[:-1], values[1:]
+    mx, my = statistics.mean(x), statistics.mean(y)
+    phi = math.fsum((a-mx)*(b-my) for a,b in zip(x,y))/math.fsum((a-mx)**2 for a in x)
+    intercept = my-phi*mx
+    return {"intercept":intercept, "lag_coefficient":phi,
+            "conditional_half_life_periods":math.log(.5)/math.log(phi) if 0 < phi < 1 else None}
+
+def long_flat_backtest(closes, signals, turnover_cost=0):
+    """Toy next-close execution. Signal at t close executes t+1 close, returns start t+1->t+2.
+    Long/flat, all-in position, fractional units, no yield when flat, no distributions or taxes.
+    Turnover cost as fraction of wealth per change, including final liquidation. Not execution evidence."""
+    _finite(*closes, turnover_cost)
+    if len(closes) < 3 or len(closes) != len(signals) or min(closes) <= 0 or not 0 <= turnover_cost < 1:
+        raise ValueError("invalid data or cost")
+    if any(type(x) is not int or x not in (0,1) for x in signals):
+        raise ValueError("signals must be integers 0 or 1")
+    wealth=[1.0]
+    position=0
+    for i in range(1,len(closes)):
+        value=wealth[-1]*(1+position*(closes[i]/closes[i-1]-1))
+        target=signals[i-1] if i<len(closes)-1 else 0
+        value *= 1-turnover_cost*abs(target-position)
+        wealth.append(value)
+        position=target
+    return {"wealth":wealth, "total_return":wealth[-1]-1, "max_drawdown":max_drawdown(wealth)}
+
 OPERATIONS = {f.__name__: f for f in (real_return, debt_ratio_next, population_share, bond_metrics, bond_yield,
     bond_hpr, reverse_dcf, funding_gap, position_risk, position_size, summary_stats, trade_expectancy,
-    max_drawdown, portfolio_periods, rebalance)}
+    max_drawdown, portfolio_periods, rebalance, linear_margin_scenario, pair_correlation, empirical_quantile, ar1_diagnostic, long_flat_backtest)}

@@ -50,6 +50,21 @@ class CalculatorTests(unittest.TestCase):
     def test_real_and_debt(self):
         self.assertAlmostEqual(real_return(.05,.04),1.05/1.04-1)
         self.assertAlmostEqual(debt_ratio_next(1,.03,.05,.01),1.03/1.05-.01)
+    def test_margin_scenario(self):
+        r=linear_margin_scenario([[100,2],[80,3]],70,100,.05,cost=1)
+        self.assertAlmostEqual(r["equity"],9)
+        self.assertAlmostEqual(r["maintenance_requirement"],17.5)
+        self.assertTrue(r["below_or_at_requirement"])
+    def test_stat_diagnostics(self):
+        self.assertAlmostEqual(pair_correlation([1,2,3],[3,2,1]),-1)
+        self.assertAlmostEqual(empirical_quantile([0,10,20],.25),5)
+        r=ar1_diagnostic([16,8,4,2,1])
+        self.assertAlmostEqual(r["lag_coefficient"],.5)
+        self.assertAlmostEqual(r["conditional_half_life_periods"],1)
+    def test_backtest_no_same_close_leak(self):
+        self.assertAlmostEqual(long_flat_backtest([100,200,100],[1,0,0])["total_return"],-.5)
+        self.assertAlmostEqual(long_flat_backtest([100,200,100],[0,1,0])["total_return"],0)
+        self.assertAlmostEqual(long_flat_backtest([100,200,100],[1,0,0],.01)["total_return"],.5*.99**2-1)
     def test_reject_invalid(self):
         for f in [lambda: population_share(10,12), lambda: reverse_dcf(100,.02,.03,5),
                   lambda: bond_metrics(100,.03,10,-1),lambda: position_size(100,100,110),

@@ -8,7 +8,7 @@
 - [knowledge/README.md](knowledge/README.md)：双模式入口；[knowledge/PROBLEM_INDEX.md](knowledge/PROBLEM_INDEX.md)：按现实症状检索；[knowledge/GLOSSARY.md](knowledge/GLOSSARY.md)：中英文别名；[knowledge/INDEX.md](knowledge/INDEX.md)：74张独立知识卡。
 - [knowledge/HOW_TO_USE.md](knowledge/HOW_TO_USE.md)：GPT查询流程；[knowledge/MAINTENANCE.md](knowledge/MAINTENANCE.md)：新知识、实际案例和纠错规范。
 - **回答时优先引用1–3个相关知识点的实际路径、简述可观察事实及不确定性**，不要要求用户先把整门课重学。检索出比当前学习级别更高级的知识时可以解释，但**查询不解锁该级，也不算mastered**。
-- 74张知识卡属`reference_draft`：只有原有课程纲要和操作性说明，不得吹嘘已对原著逐点核验。真实案例尚未建立；不可把教学构造示例冒充历史数据。
+- 74张知识卡属`reference_draft`：只有原有课程纲要和操作性说明，不得吹嘘已对原著逐点核验。已有公开事后复盘与跨资产公开研究案例，正式盲测数据和独立考核材料仍未建立；不可把教学构造示例冒充历史数据。
 
 ## 唯一权威
 - 当前等级/点/学习证据：[LEARNING_STATE.json](LEARNING_STATE.json)；尚无证据不宣称 `mastered`。
