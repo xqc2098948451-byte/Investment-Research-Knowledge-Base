@@ -11,6 +11,7 @@
 | 如何识别摆动点、趋势强弱及结构转换？ | [价格行为深入研究一](./market-price-behavior.md#深入研究一摆动点趋势强弱与结构转换) |
 | 怎样区分回调、趋势衰竭与反转？ | [价格行为深入研究二](./market-price-behavior.md#深入研究二回调趋势衰竭与反转) |
 | 支撑阻力为什么可能有效？如何识别突破反馈？ | [价格行为深入研究三](./market-price-behavior.md#深入研究三支撑阻力突破与反馈机制) |
+| 区间如何转为趋势？何时研究均值回归或趋势延续？ | [价格行为深入研究四](./market-price-behavior.md#深入研究四交易区间趋势转换与均值回归的成立条件) |
 | 如何组织宏观、微观与交易策略知识？ | [投资研究三层架构](./integrated-economic-and-investment-framework.md#投资研究三层架构) |
 | 如何检查经济、产业、融资与资产定价的传导？ | [六项经济与金融传导检查](./integrated-economic-and-investment-framework.md#一核心问题把经济运行与证券投资分开再连接) |
 | 怎样定义研究对象、时间和统计口径？ | [从现象走到可检验解释](./economic-research-methods.md#一从现象走到可检验解释) |
