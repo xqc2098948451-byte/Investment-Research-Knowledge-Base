@@ -8,6 +8,7 @@
 | 如何边学边分析真实市场？ | [市场应用学习](./applied-market-learning.md) |
 | 金融工具、估值、收益、统计和个人持有条件如何理解？ | [金融与经济基础](./financial-knowledge-and-tools.md) |
 | 价格行为是什么、怎样观察结构并应用？ | [价格行为与技术分析](./market-price-behavior.md#价格行为究竟是什么) · [五问应用与研究证据](./market-price-behavior.md#六价格行为的应用框架与证据) |
+| 如何识别摆动点、趋势强弱及结构转换？ | [价格行为深入研究一](./market-price-behavior.md#深入研究一摆动点趋势强弱与结构转换) |
 | 如何组织宏观、微观与交易策略知识？ | [投资研究三层架构](./integrated-economic-and-investment-framework.md#投资研究三层架构) |
 | 如何检查经济、产业、融资与资产定价的传导？ | [六项经济与金融传导检查](./integrated-economic-and-investment-framework.md#一核心问题把经济运行与证券投资分开再连接) |
 | 怎样定义研究对象、时间和统计口径？ | [从现象走到可检验解释](./economic-research-methods.md#一从现象走到可检验解释) |
