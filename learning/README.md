@@ -8,7 +8,8 @@
 
 | 当前需要 | 直接入口 |
 | --- | --- |
-| 结合实际市场学习一个问题 | [市场应用学习](../system/applied-market-learning.md) |
+| 结合实际市场学习一个问题 | [市场应用学习](../system/applied-market-learning.md) · [核心资产公开案例](../research/asset-markets/2022-06-cross-market-price-behavior.md) |
+| 查交易规则、累计仓位、杠杆或策略评价 | [交易方法与策略检验](../system/trading-strategy-methods.md) · [计算工具](../tools/README.md) |
 | 查金融工具、经济学、估值、统计或风险 | [金融知识检索](./finance/08-知识检索/README.md) · [金融与经济基础速查](../system/financial-knowledge-and-tools.md) |
 | 查K线、趋势、突破、回踩等技术分析问题 | [价格行为问题索引](./price-action/knowledge/PROBLEM_INDEX.md) · [技术分析速查](../system/market-price-behavior.md) |
 | 深入理解金融理论或系统继续金融课程 | [金融课程](./finance/README.md) · [教学入口](./finance/GPT_START_HERE.md) |

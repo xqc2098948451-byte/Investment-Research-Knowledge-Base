@@ -4,6 +4,9 @@
 
 | 我想查什么 | 直达研究 |
 | --- | --- |
+| 标普500、纳斯达克100及中国红利有什么不同？ | [股票指数与红利](./equity-indexes-and-dividends.md) |
+| 黄金没有固定现金流，如何研究价格？ | [黄金定价](./gold-pricing.md) |
+| 怎样结合真实股票指数与国债收益率观察趋势和反转？ | [2022年6月跨资产公开复盘](./2022-06-cross-market-price-behavior.md) |
 | 政策利率如何传到长债？久期怎样影响持有收益？ | [固定收益的收益率、久期与资金期限](./asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) |
 | 国债研究先看哪些市场指标，再如何解释？ | [市场反应优先的国债研究](./asset-markets-and-pricing-research.md#11-市场反应优先的国债研究) |
 | 国债收益率的历史中枢会变化吗，如何理解均值回归？ | [国债收益率的历史周期与均值回归](./asset-markets-and-pricing-research.md#12-国债收益率的历史周期与均值回归) |

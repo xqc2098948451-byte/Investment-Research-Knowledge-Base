@@ -7,8 +7,8 @@
 | 层面 | 核心知识入口 |
 | --- | --- |
 | 宏观 | [经济运行机制](./system/economic-mechanisms.md) · [国别宏观](./research/macro/README.md) · [国际经济](./research/global/README.md) · [产业](./research/industry/README.md) · [金融系统](./research/financial-system/README.md) |
-| 微观 | [资产定价](./research/asset-markets/README.md) · [市场价格行为](./system/market-price-behavior.md) · [金融基础](./system/financial-knowledge-and-tools.md) |
-| 交易策略 | [价格行为课程](./learning/price-action/README.md) · [风险方法](./system/financial-risk-methods.md) · [市场应用学习](./system/applied-market-learning.md) |
+| 微观 | [资产定价](./research/asset-markets/README.md) · [股票指数与红利](./research/asset-markets/equity-indexes-and-dividends.md) · [黄金](./research/asset-markets/gold-pricing.md) · [市场价格行为](./system/market-price-behavior.md) · [金融基础](./system/financial-knowledge-and-tools.md) |
+| 交易策略 | [交易方法与策略检验](./system/trading-strategy-methods.md) · [价格行为课程](./learning/price-action/README.md) · [风险方法](./system/financial-risk-methods.md) · [市场应用学习](./system/applied-market-learning.md) |
 
 [投资哲学](./system/01-investment-philosophy-and-risk-principles.md)贯穿三层；[计算与校验工具](./tools/README.md)独立于理论和交易判断。按需使用计算，不要求用户手工推导或计算。
 
