@@ -4,6 +4,7 @@
 
 | 我想解决的问题 | 方法入口 |
 | --- | --- |
+| 怎样把价格和价值研究转化为可检验的操作假设？ | [交易方法与策略检验](./trading-strategy-methods.md) |
 | 如何边学边分析真实市场？ | [市场应用学习](./applied-market-learning.md) |
 | 金融工具、估值、收益、统计和个人持有条件如何理解？ | [金融与经济基础](./financial-knowledge-and-tools.md) |
 | 怎样观察K线、趋势、区间、突破和反转？ | [价格行为与技术分析](./market-price-behavior.md) |

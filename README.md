@@ -2,18 +2,26 @@
 
 理解经济运行、金融市场、技术分析与历史规律，积累能够反复查阅的理论和独立思考。以市场应用巩固小步学习；独立理论研究也可从问题本身展开。实际投资由个人结合市场观察、理论与实践经验逐步完善。
 
+## 按投资研究层面查阅
+
+| 层面 | 核心知识入口 |
+| --- | --- |
+| 宏观 | [经济运行机制](./system/economic-mechanisms.md) · [国别宏观](./research/macro/README.md) · [国际经济](./research/global/README.md) · [产业](./research/industry/README.md) · [金融系统](./research/financial-system/README.md) |
+| 微观 | [资产定价](./research/asset-markets/README.md) · [股票指数与红利](./research/asset-markets/equity-indexes-and-dividends.md) · [黄金](./research/asset-markets/gold-pricing.md) · [市场价格行为](./system/market-price-behavior.md) · [金融基础](./system/financial-knowledge-and-tools.md) |
+| 交易策略 | [交易方法与策略检验](./system/trading-strategy-methods.md) · [价格行为课程](./learning/price-action/README.md) · [风险方法](./system/financial-risk-methods.md) · [市场应用学习](./system/applied-market-learning.md) |
+
+[投资哲学](./system/01-investment-philosophy-and-risk-principles.md)贯穿三层；[计算与校验工具](./tools/README.md)独立于理论和交易判断。按需使用计算，不要求用户手工推导或计算。
+
 ## 阅读入口
 
 **[投资研究三层架构：宏观、微观、交易策略](./system/integrated-economic-and-investment-framework.md#投资研究三层架构)**：理解经济环境、研究资产机会、学习交易方法；投资哲学与市场反馈贯穿三层。
 
 **[统一学习入口：金融课程、价格行为课程与知识检索](./learning/README.md)** · [边学边用](./system/applied-market-learning.md)
 
-- [通用理论与经济机制](./system/README.md) · [投资哲学](./system/01-investment-philosophy-and-risk-principles.md)
-- [历史案例与专题研究](./research/README.md) · [书籍陪读](./reading/README.md)
-- [金融资产定价](./research/asset-markets/README.md) · [金融与经济基础](./system/financial-knowledge-and-tools.md) · [价格行为与技术分析](./system/market-price-behavior.md)
-- [完整金融课程](./learning/finance/README.md) · [完整价格行为课程](./learning/price-action/README.md)
+[通用方法](./system/README.md) · [专题研究及历史案例](./research/README.md) · [书籍陪读](./reading/README.md)
 
-**值得回看的问题**
+<details>
+<summary>值得回看的问题</summary>
 
 | 问题 | 相关认识 |
 | --- | --- |
@@ -22,7 +30,12 @@
 | 技术有真实价值，为什么投资者仍可能亏损？ | [AI产业与资本周期](./research/industry/04-ai-technology-commercialization-and-capital-cycles.md#1-技术需求利润与投资回报不同命题) |
 | 国债收益率的历史均值为什么可能失效？ | [国债收益率周期与均值回归](./research/asset-markets/asset-markets-and-pricing-research.md#12-国债收益率的历史周期与均值回归) |
 
+</details>
+
 ## 按讨论主题定位正文
+
+<details>
+<summary>展开按研究对象查阅</summary>
 
 | 想理解的经济问题 | 知识正文 |
 | --- | --- |
@@ -38,7 +51,12 @@
 | **五道口论坛来源**。宏观政策分歧与经济机制 | [五道口论坛宏观政策资料](./research/macro/china/07-wudaokou-forum-macro-policy-2026.md) |
 | **金融街论坛来源**。政策利率、债券及红利资产 | [金融街论坛利率与债市资料](./research/macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md) |
 
+</details>
+
 ### 通用方法与原书记录
+
+<details>
+<summary>展开方法与阅读正文定位</summary>
 
 | 想理解的通用问题 | 知识正文 |
 | --- | --- |
@@ -49,6 +67,8 @@
 | 不同研究层之间的接口或整体分析顺序改变 | [统一研究框架](./system/integrated-economic-and-investment-framework.md) |
 | 实际已读进度、原书论证或陪读讨论 | 从[原书记录](./reading/README.md)进入对应书籍的唯一正文 |
 
+</details>
+
 ## 从投资问题出发
 
 从一个真实市场问题出发，结合价格结构、金融定价、经济解释和风险边界，每次学习一个核心机制，按需查阅[金融与经济基础](./system/financial-knowledge-and-tools.md)与[价格行为](./system/market-price-behavior.md)，具体示例见[市场应用学习](./system/applied-market-learning.md)。不要求完成整套课程后才开展市场研究。
@@ -58,9 +78,9 @@
 | 个人关注资产 | 知识查询入口 | 可继续学习的知识 |
 | --- | --- | --- |
 | 中国国债、美国国债 | [国债收益率、久期和期限结构](./research/asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) · [市场反应优先的国债研究](./research/asset-markets/asset-markets-and-pricing-research.md#11-市场反应优先的国债研究) | 首先区分合同现金流、收益率、价格变化、持有期限及基金风险，再研究利率驱动与估值情景 |
-| 标普500、纳斯达克100 | [股票指数与ETF回报](./research/asset-markets/asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) | 指数盈利、估值、成分重叠、实际利率与风险溢价 |
-| 中国红利 | [股票与红利定价](./research/asset-markets/asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) · [专项监测](./research/tracking/05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) | 指数规则、分红覆盖、盈利周期及行业集中 |
-| 黄金 | [黄金价格反馈与估值边界](./research/asset-markets/asset-markets-and-pricing-research.md#22-2026-11-18黄金价格反馈与ai估值重估时间) | 实际利率、货币信用、央行需求及购买力 |
+| 标普500、纳斯达克100 | [标普500](./research/asset-markets/equity-indexes-and-dividends.md#标普500) · [纳斯达克100](./research/asset-markets/equity-indexes-and-dividends.md#纳斯达克100) | 指数盈利、估值、成分重叠、实际利率与风险溢价 |
+| 中国红利 | [中国红利定价](./research/asset-markets/equity-indexes-and-dividends.md#中国红利) · [专项监测](./research/tracking/05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) | 指数规则、分红覆盖、盈利周期及行业集中 |
+| 黄金 | [黄金定价研究](./research/asset-markets/gold-pricing.md) | 实际利率、货币信用、央行需求及购买力 |
 | 现金及现金等价物 | [标的池与流动性约束](./system/01-investment-philosophy-and-risk-principles.md#8-有限投资标的池) | 资金期限、币种、短端收益、购买力及机会成本 |
 
 这些是个人关注资产的理论入口，不是交易规则。市场指标和风险证据可[按需查阅](./research/tracking/05-risk-monitoring-and-stress-testing.md#市场指标与风险证据参考)。

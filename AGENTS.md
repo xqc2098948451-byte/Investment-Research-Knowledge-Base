@@ -34,6 +34,8 @@
 
 ## 2. 四类正文的唯一职责
 
+> 2026-12-02：三层投资研究架构（宏观、微观、交易策略）是知识调用上位结构；四类目录仍按资料职责维护，不另复制正文。计算、可复算情景和结构校验独立放在 [tools](./tools/README.md)，优先由AI选择模型并执行工具；用户理解输入、经济机制、结果及局限，不要求手工运算。新增计算应有清楚单位、假设与测试；不得自动改动账户、正式课程进度或执行交易。宏观与微观研究仍可独立开展。
+
 | 目录 | 主类型 | 应存储的内容 | 不应该做的事 |
 | --- | --- | --- | --- |
 | [reading/](./reading/README.md) | 书籍陪读 | 书籍/版本、实际已读范围、**原书记忆线索/案例**、当时疑惑、作者论证、讨论修正及跨章联系 | 强制复述或自测、虚构个人阅读记忆、把未读当已读 |
@@ -58,7 +60,7 @@
 4. **事实与结论可追溯**：注明事实的观察期、公布日、来源、统计口径；**将不同国家的财政/收入/就业数据分开陈述**；区分事实、逻辑推论、未经验证假设及替代解释。引用来源时指向真正的原文件/官方资料，不杜撰。
 5. **人类阅读优先**：遵循[阅读分层](#12-人类阅读优先知识正文与辅助资料分层)，标题写自然语言，开头突出知识问题与认识；研究范围、证据日期与限制简洁保留，图表及辅助内容按需使用。
 6. **按变更范围更新导航**。主题归属或主文路径变化时更新首页主题表。新增可独立查找的小节、改变标题锚点或阅读进度时，只更新受影响的目录索引与入站链接。正文证据的日常补充留在对应小节。
-7. **提交前验证**：检查相对路径、标题锚点、Mermaid、代码围栏，确认未删除已读讨论与历史观点；重要重构使用PR，提交成功后给出Git链接。
+7. **提交前验证**：运行[全仓库内部链接与计算测试](./tools/README.md)，检查相对路径、标题锚点、Mermaid、代码围栏，确认未删除已读讨论与历史观点；重要重构使用PR，提交成功后给出Git链接。
 
 **人工编辑优先**：当读者直接修改正文或明确纠正内容时，AI须先读取最新版本并尊重修改，不能为了统一模板覆盖更正。研究的原创观点仍必须按来源归因。
 
@@ -132,7 +134,7 @@ reading的主要用途是**读者以后重看笔记时，通过熟悉的概念�
 
 **一个仓库内的分工**：
 - [learning/finance](./learning/finance/README.md) 与 [learning/price-action](./learning/price-action/README.md) 是完整金融及价格行为课程、知识卡、正式考核与进度的活跃维护位置。原两个仓库仅保留历史备份，不再作为默认读取或同步目标。本库保持私有，未经明确授权不得发布个人记录、测评或私有课程资料。
-- [金融与经济基础](./system/financial-knowledge-and-tools.md)、[价格行为与技术分析](./system/market-price-behavior.md)、[市场应用学习](./system/applied-market-learning.md)维护跨领域的精简提炼、快速解释及应用接口；详细定义和正式课程查 learning 的对应主文，不重复扩写。
+- [交易方法与策略检验](./system/trading-strategy-methods.md)维护交易假设、执行约束及验证方法；[计算工具](./tools/README.md)维护数值实现与测试，不复制策略正文。投资者经验只有经原始资料或明确证据定位后才归入具体机制；其余保持待核验的学习方向，不独立建立人物百科。
 - 默认按问题学习与实际市场结合；正式课程与独立考核仅在用户明确选择时按模块规则执行。普通知识查询、市场分析或读书讨论不受课程通关门槛限制，不自动修改 [金融进度](./learning/finance/PROGRESS.md) 或 [价格行为状态](./learning/price-action/LEARNING_STATE.json)。各模块 AGENTS 的课程规则只管其模块，根目录的访问权限、写入授权与跨领域分工适用于全库。
 - 本仓库把已学知识应用于**国家宏观、跨国产业、金融系统和金融资产市场**的研究仓库。包括真实市场的债券收益率、行业指数、ETF结构、风险溢价与资产回报研究，以及价格结构和基本面的结合分析。
 - 金融资产研究以行业/指数与资产类别为主要研究单位，不专门研究单个公司的经营演化。为分析产业或指数可以使用龙头公司的财报，但不自动变成个股估值专题。
@@ -154,7 +156,7 @@ reading的主要用途是**读者以后重看笔记时，通过熟悉的概念�
 ## 5. 去重与版本归属
 
 - 02书籍导出的经济分析框架来源仍在02的已读跨篇区域；03金融危机与债务机制属于独立研究，不能写成周金涛原文。
-- [04产业](./research/industry/04-ai-technology-commercialization-and-capital-cycles.md)研究AI商业化和资本周期；[金融资产](./research/asset-markets/asset-markets-and-pricing-research.md)研究债券、行业指数及ETF的价格与回报；[tracking/05](./research/tracking/05-risk-monitoring-and-stress-testing.md)维护**现行**专项监测及压力测试；[system](./system/README.md)保存跨情境方法。国别宏观分开，国际联系由[global](./research/global/README.md)承担。
+- [04产业](./research/industry/04-ai-technology-commercialization-and-capital-cycles.md)研究AI商业化和资本周期；[金融资产](./research/asset-markets/asset-markets-and-pricing-research.md)研究债券、行业指数及ETF的通用定价；[股票指数与红利](./research/asset-markets/equity-indexes-and-dividends.md)和[黄金](./research/asset-markets/gold-pricing.md)维护对应标的细节；[tracking/05](./research/tracking/05-risk-monitoring-and-stress-testing.md)维护**现行**专项监测及压力测试；[system](./system/README.md)保存跨情境方法。国别宏观分开，国际联系由[global](./research/global/README.md)承担。
 - 股权损失、债权减值和银行/非银信用收缩分开核验；损失吸收、现金偿债、机构网络不能机械相加。缺全行业股债融资口径时写“不可测”，不可用单笔案例估总体。
 - [tracking/05](./research/tracking/05-risk-monitoring-and-stress-testing.md)只保存**当前有效**的指标定义、可得数据、压力情景与缺口。数据写入标明观察期、披露日、来源、统计口径、频率与不可得信息，不推算未经校准的危机概率。
 - **历史版本只保留于Git**：已经替代的判断、重复的指标底稿、迁移文件与日志不再单独维护；现行专题记录有效假设、来源日期与可证伪条件，人工明确纠正时优先修订正文。删除文件后必须更新所有入站引用。

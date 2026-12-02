@@ -11,7 +11,7 @@
 | D1 | [Binance Public Data](https://github.com/binance/binance-public-data)：BTCUSDT真实历史数据字段、区间和校验 | 提供数据获取规范；不表示本仓库已下载或校验样本 |
 | W1 | [StockCharts ChartSchool: The Wyckoff Method](https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/the-wyckoff-method-a-tutorial) | 威科夫教育性**辅助来源**，非 Brooks、非威科夫原始手稿 |
 | W2 | [Wyckoff Analytics: Wyckoff Method](https://www.wyckoffanalytics.com/wyckoff-method/) | 选修量价对照；不能从纯OHLC断言机构活动 |
-| Q1 | 统计与回测研究文献（具体教材待遴选） | 未完成原文审校前不得写“学术证明某策略有效” |
+| Q1 | Bailey、Borwein、López de Prado、Zhu, [The Probability of Backtest Overfitting](https://scholarworks.wmich.edu/math_pubs/42/)（2017）：多重策略选择与回测过拟合 | 2026-12-02核对摘要与论文入口；全文方法和统计教材仍待核验；不能据此宣称某策略有效 |
 
 **来源分级：** A=直接核对原著正文/官方数据原始字段；B=官方公开术语或有出处的专业二级资料；C=项目自定教学约定；U=待验证观点。标 A 时要给出版本/章节或官方文件路径及核验日期。出版社目录只能证明“章节定位”，不能标 A。
 
@@ -49,7 +49,7 @@
 | L3-03 | B2 入场退出主题、C1 | 成交不确定性 |
 | L3-04 | B2 交易数学主题、C1 | 成本、杠杆与模型假设 |
 | L3-05 | B2 持仓及退出主题、C1 | 硬止损独立于收盘判断 |
-| L3-06 | 独立统计教材 Q1（待补齐） | 样本外/费用/泄漏；B2不能替代统计教程 |
+| L3-06 | Q1论文摘要入口；独立统计教材与方法全文待核 | 样本外/费用/泄漏；B2不能替代统计教程 |
 
 ### 来源未核实时的处理
 有术语但无可读原文：写“根据公开术语表可支持的定义”，或“教材待核验”；不能补写凭空页码与胜率。系统对比其它流派需另列 W1/W2 或相应原著，不许以 Brooks 标签伪装。不能提供足够来源时先教可验证价格事实并透明说明缺口。
