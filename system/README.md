@@ -7,7 +7,8 @@
 | 如何边学边分析真实市场？ | [市场应用学习](./applied-market-learning.md) |
 | 金融工具、估值、收益、统计和个人持有条件如何理解？ | [金融与经济基础](./financial-knowledge-and-tools.md) |
 | 怎样观察K线、趋势、区间、突破和反转？ | [价格行为与技术分析](./market-price-behavior.md) |
-| 这个问题处于经济、产业、融资还是资产定价的哪一层？ | [六层研究地图](./integrated-economic-and-investment-framework.md#一核心问题把经济运行与证券投资分开再连接) |
+| 如何组织宏观、微观与交易策略知识？ | [投资研究三层架构](./integrated-economic-and-investment-framework.md#投资研究三层架构) |
+| 如何检查经济、产业、融资与资产定价的传导？ | [六项经济与金融传导检查](./integrated-economic-and-investment-framework.md#一核心问题把经济运行与证券投资分开再连接) |
 | 怎样定义研究对象、时间和统计口径？ | [从现象走到可检验解释](./economic-research-methods.md#一从现象走到可检验解释) |
 | 怎样区分共同变化、机制线索与因果效应？ | [因果识别与历史比较](./economic-research-methods.md#六因果识别与历史比较) |
 | 什么条件下，同一价格变化会产生不同经济含义？ | [供需、资本、汇率与债务机制](./economic-mechanisms.md) |

@@ -4,6 +4,8 @@
 
 ## 阅读入口
 
+**[投资研究三层架构：宏观、微观、交易策略](./system/integrated-economic-and-investment-framework.md#投资研究三层架构)**：理解经济环境、研究资产机会、学习交易方法；投资哲学与市场反馈贯穿三层。
+
 **[统一学习入口：金融课程、价格行为课程与知识检索](./learning/README.md)** · [边学边用](./system/applied-market-learning.md)
 
 - [通用理论与经济机制](./system/README.md) · [投资哲学](./system/01-investment-philosophy-and-risk-principles.md)
