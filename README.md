@@ -2,6 +2,16 @@
 
 理解经济运行、金融市场、技术分析与历史规律，积累能够反复查阅的理论和独立思考。以市场应用巩固小步学习；独立理论研究也可从问题本身展开。实际投资由个人结合市场观察、理论与实践经验逐步完善。
 
+## 按投资研究层面查阅
+
+| 层面 | 核心知识入口 |
+| --- | --- |
+| 宏观 | [经济运行机制](./system/economic-mechanisms.md) · [国别宏观](./research/macro/README.md) · [国际经济](./research/global/README.md) · [产业](./research/industry/README.md) · [金融系统](./research/financial-system/README.md) |
+| 微观 | [资产定价](./research/asset-markets/README.md) · [市场价格行为](./system/market-price-behavior.md) · [金融基础](./system/financial-knowledge-and-tools.md) |
+| 交易策略 | [价格行为课程](./learning/price-action/README.md) · [风险方法](./system/financial-risk-methods.md) · [市场应用学习](./system/applied-market-learning.md) |
+
+[投资哲学](./system/01-investment-philosophy-and-risk-principles.md)贯穿三层；[计算与校验工具](./tools/README.md)独立于理论和交易判断。按需使用计算，不要求用户手工推导或计算。
+
 ## 阅读入口
 
 **[投资研究三层架构：宏观、微观、交易策略](./system/integrated-economic-and-investment-framework.md#投资研究三层架构)**：理解经济环境、研究资产机会、学习交易方法；投资哲学与市场反馈贯穿三层。

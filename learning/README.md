@@ -4,6 +4,8 @@
 
 ## 先选择当前问题
 
+按[宏观、微观、交易策略三层架构](../system/integrated-economic-and-investment-framework.md#投资研究三层架构)调用知识。研究问题需要计算时，优先使用[计算工具库](../tools/README.md)；理解方法、输入、结果和假设即可，不要求用户手算，也不因工具输出自动通过课程。
+
 | 当前需要 | 直接入口 |
 | --- | --- |
 | 结合实际市场学习一个问题 | [市场应用学习](../system/applied-market-learning.md) |
