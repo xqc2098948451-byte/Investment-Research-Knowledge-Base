@@ -1,10 +1,10 @@
 # 学习与市场应用
 
-这里是完整的金融课程、价格行为课程与知识检索入口。与 [通用理论](../system/README.md)、[独立研究](../research/README.md)、[书籍陪读](../reading/README.md) 共用同一个仓库。默认边学边分析市场，不为了课程完成率重复学习，不把任何学习状态自动视为实盘授权。
+这里是完整的金融课程、价格行为课程与知识检索入口。与 [通用理论](../system/README.md)、[独立研究](../research/README.md)、[书籍陪读](../reading/README.md) 共用同一个仓库。默认[专题研究式学习](../system/applied-market-learning.md#学习原则)：以有金融基础的投资研究者为对象，必要基础知识在专题内即时补充，跨层级检索无需通关。正式课程仅在明确选择时使用，不为了课程完成率重复学习。
 
 ## 先选择当前问题
 
-按[宏观、微观、交易策略三层架构](../system/integrated-economic-and-investment-framework.md#投资研究三层架构)调用知识。研究问题需要计算时，优先使用[计算工具库](../tools/README.md)；理解方法、输入、结果和假设即可，不要求用户手算，也不因工具输出自动通过课程。
+承接当前专题，不按课程编号机械拆课。按[宏观、微观、交易策略三层架构](../system/integrated-economic-and-investment-framework.md#投资研究三层架构)调用知识。研究问题需要计算时，优先使用[计算工具库](../tools/README.md)；理解方法、输入、结果和假设即可，不要求用户手算，也不因工具输出自动通过课程。
 
 | 当前需要 | 直接入口 |
 | --- | --- |
@@ -12,8 +12,8 @@
 | 查交易规则、累计仓位、杠杆或策略评价 | [交易方法与策略检验](../system/trading-strategy-methods.md) · [计算工具](../tools/README.md) |
 | 查金融工具、经济学、估值、统计或风险 | [金融知识检索](./finance/08-知识检索/README.md) · [金融与经济基础速查](../system/financial-knowledge-and-tools.md) |
 | 查K线、趋势、突破、回踩等技术分析问题 | [价格行为问题索引](./price-action/knowledge/PROBLEM_INDEX.md) · [技术分析速查](../system/market-price-behavior.md) |
-| 深入理解金融理论或系统继续金融课程 | [金融课程](./finance/README.md) · [教学入口](./finance/GPT_START_HERE.md) |
-| 系统继续价格行为学习或独立考核 | [价格行为课程](./price-action/README.md) · [三级课程大纲](./price-action/CURRICULUM.md) |
+| 明确选择正式金融课程 | [金融课程](./finance/README.md) · [教学入口](./finance/GPT_START_HERE.md) |
+| 明确选择正式价格行为课程或独立考核 | [价格行为课程](./price-action/README.md) · [三级课程大纲](./price-action/CURRICULUM.md) |
 | 研究真实资产的定价、历史或当前市场 | [金融资产研究](../research/asset-markets/README.md) |
 | 书籍原文与陪读 | [阅读目录](../reading/README.md) |
 
@@ -36,7 +36,7 @@
 
 ## 边学边用
 
-从核心资产的一个市场现象入手，例如标普500盈利与估值变化，按需调用金融课程原理、价格行为结构知识、宏观经济研究及风险边界；结合当时可取得的事实讨论，保留竞争解释和反证。无需为所有问题机械完成一套流程。
+从专题或市场问题入手，例如研究标普500盈利与估值变化时，一起讲指数机制、盈利、现金流、折现率、估值及风险溢价，按需调用价格行为和宏观证据。相关知识直接讲清，不另排基础课；保留竞争解释与反证，无需机械完成一套流程。
 
 同一知识只维护一个主文：基础课程与知识卡的原定义、详细教学和练习归学习目录；通用跨领域提炼和应用接口归 system；真实市场、经济与历史案例研究归 research；原书论证及实际读书进度归 reading。速查正文不重复扩写整套课程。
 
