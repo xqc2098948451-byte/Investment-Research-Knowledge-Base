@@ -2,7 +2,7 @@
 
 > 2026-12-01：本目录是 Investment-Research-Knowledge-Base 的价格行为学习模块，是课程、知识卡和学习状态的活跃位置。运行下文校验和检索命令前进入 `learning/price-action`。旧项目的归档分支与历史仍由原仓库备份，不是统一仓库的默认学习入口。
 
-> **双用途：** 按三级课程建立价格行为能力；在真实复盘中按问题快速查询知识库。其他流派只作为说明过边界的对照或选修，不能与课程主线混用。
+> **双用途：** 默认按[专题研究式学习原则](https://github.com/xqc2098948451-byte/Investment-Research-Knowledge-Base/blob/main/system/applied-market-learning.md#学习原则)进行市场研究、查知识和复盘；明确选择正式训练时按三级课程建立价格行为能力。其他流派只作为说明过边界的对照或选修，不能与课程主线混用。
 
 ## 先选择你要做的事
 
@@ -16,7 +16,7 @@
 **查知识 ≠ 课程考试。** 查询不会自动修改 [LEARNING_STATE.json](LEARNING_STATE.json)；知识卡现为`reference_draft`，原著逐点核验、真实市场案例尚未完成。
 
 ## 当前事实
-- V3.1 沿用V3.0的**教学体系**并升级考核制度，不是学习成绩重置。当前有效进度始终以 [LEARNING_STATE.json](LEARNING_STATE.json) 为准；截至本次重构，L1 尚未开始。
+- V3.1 沿用V3.0的**教学体系**并升级考核制度，不是学习成绩重置。当前有效进度始终以 [LEARNING_STATE.json](LEARNING_STATE.json) 为准。开放理论研究不等于正式课程掌握；当前开放研究覆盖见[第一轮研究总结](https://github.com/xqc2098948451-byte/Investment-Research-Knowledge-Base/blob/main/system/market-price-behavior.md#价格行为第一轮研究总结)。
 - 保留 **L1/L2/L3、18 模块、74 个知识点及既有知识点 ID**，避免旧链接和后续教学断点失效。
 - 每级流程：全点无提示+延迟迁移掌握认证 → 六模块整合检查 → 整级能力诊断 → 按情境覆盖的逐K巩固 → 两段不同背景独立验收 → 晋级。旧80/85分制、84/168/252根硬指标已废止。
 - 旧课程历史保留于 `archive/pre-v2-teaching-2026-10-28` 分支及 Git 历史；已见过的历史行情不可冒充全新盲测素材。

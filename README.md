@@ -1,6 +1,6 @@
 # 投资研究知识库
 
-理解经济运行、金融市场、技术分析与历史规律，积累能够反复查阅的理论和独立思考。以市场应用巩固小步学习；独立理论研究也可从问题本身展开。实际投资由个人结合市场观察、理论与实践经验逐步完善。
+理解经济运行、金融市场、技术分析与历史规律，积累能够反复查阅的理论和独立思考。默认专题研究式学习，把必要金融基础与专题机制合并讲解；以市场应用巩固认识，独立理论研究也可从问题本身展开。实际投资由个人结合市场观察、理论与实践经验逐步完善。
 
 ## 按投资研究层面查阅
 
@@ -16,7 +16,7 @@
 
 **[投资研究三层架构：宏观、微观、交易策略](./system/integrated-economic-and-investment-framework.md#投资研究三层架构)**：理解经济环境、研究资产机会、学习交易方法；投资哲学与市场反馈贯穿三层。
 
-**[统一学习入口：金融课程、价格行为课程与知识检索](./learning/README.md)** · [边学边用](./system/applied-market-learning.md)
+**[专题研究式学习原则](./system/applied-market-learning.md#学习原则)** · [统一知识检索与可选正式课程](./learning/README.md)
 
 [通用方法](./system/README.md) · [专题研究及历史案例](./research/README.md) · [书籍陪读](./reading/README.md)
 
@@ -71,13 +71,13 @@
 
 ## 从投资问题出发
 
-从一个真实市场问题出发，结合价格结构、金融定价、经济解释和风险边界，每次学习一个核心机制，按需查阅[金融与经济基础](./system/financial-knowledge-and-tools.md)与[价格行为](./system/market-price-behavior.md)，具体示例见[市场应用学习](./system/applied-market-learning.md)。不要求完成整套课程后才开展市场研究。
+从一个真实市场问题出发，结合价格结构、金融定价、经济解释和风险边界，围绕专题直接补充相关金融基础和关键机制，按需查阅[金融与经济基础](./system/financial-knowledge-and-tools.md)与[价格行为](./system/market-price-behavior.md)，具体示例见[市场应用学习](./system/applied-market-learning.md)。不要求完成整套课程后才开展市场研究。
 
-**学习进度（2026-11-29）**：国债第一轮理论讨论已完成，详见[国债定价、周期、极端风险及相对估值](./research/asset-markets/README.md)。[个人学习参考路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)用于后续按需补知识，不限制独立经济理论研究。
+**当前研究方向**：国债和价格行为已有第一轮开放理论讨论；当前优先[股票指数定价](./research/asset-markets/equity-indexes-and-dividends.md)，其他方向见[个人学习参考路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)。价格行为的八主题总结见[研究主文](./system/market-price-behavior.md#价格行为第一轮研究总结)，不等于正式课程通过或已验证策略。
 
 | 个人关注资产 | 知识查询入口 | 可继续学习的知识 |
 | --- | --- | --- |
-| 中国国债、美国国债 | [国债收益率、久期和期限结构](./research/asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) · [市场反应优先的国债研究](./research/asset-markets/asset-markets-and-pricing-research.md#11-市场反应优先的国债研究) | 首先区分合同现金流、收益率、价格变化、持有期限及基金风险，再研究利率驱动与估值情景 |
+| 中国国债、美国国债 | [国债收益率、久期和期限结构](./research/asset-markets/asset-markets-and-pricing-research.md#1-固定收益收益率久期与资金期限) · [市场反应优先的国债研究](./research/asset-markets/asset-markets-and-pricing-research.md#11-市场反应优先的国债研究) | 继续按实际问题研究利率驱动、估值情景、持有期限及基金风险 |
 | 标普500、纳斯达克100 | [标普500](./research/asset-markets/equity-indexes-and-dividends.md#标普500) · [纳斯达克100](./research/asset-markets/equity-indexes-and-dividends.md#纳斯达克100) | 指数盈利、估值、成分重叠、实际利率与风险溢价 |
 | 中国红利 | [中国红利定价](./research/asset-markets/equity-indexes-and-dividends.md#中国红利) · [专项监测](./research/tracking/05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) | 指数规则、分红覆盖、盈利周期及行业集中 |
 | 黄金 | [黄金定价研究](./research/asset-markets/gold-pricing.md) | 实际利率、货币信用、央行需求及购买力 |

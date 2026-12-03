@@ -5,7 +5,7 @@
 | 我想解决的问题 | 方法入口 |
 | --- | --- |
 | 怎样把价格和价值研究转化为可检验的操作假设？ | [交易方法与策略检验](./trading-strategy-methods.md) |
-| 如何边学边分析真实市场？ | [市场应用学习](./applied-market-learning.md) |
+| 如何按专题学习、同步补充金融基础并分析市场？ | [学习原则与市场应用](./applied-market-learning.md#学习原则) |
 | 金融工具、估值、收益、统计和个人持有条件如何理解？ | [金融与经济基础](./financial-knowledge-and-tools.md) |
 | 价格行为是什么、怎样观察结构并应用？ | [价格行为与技术分析](./market-price-behavior.md#价格行为究竟是什么) · [五问应用与研究证据](./market-price-behavior.md#六价格行为的应用框架与证据) |
 | 如何识别摆动点、趋势强弱及结构转换？ | [价格行为深入研究一](./market-price-behavior.md#深入研究一摆动点趋势强弱与结构转换) |
@@ -31,7 +31,7 @@
 | 个人投资问题如何从市场观察调用理论？ | [市场反应优先原则](./01-investment-philosophy-and-risk-principles.md#市场反应优先原则) |
 | 个人常规投资关注哪些资产？（不限制理论研究对象） | [有限投资标的池](./01-investment-philosophy-and-risk-principles.md#8-有限投资标的池) |
 
-[投资能力补充路线](./01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)：个人学习的参考方向，接续国债进入股票指数定价；通过市场应用结合金融知识和价格行为，不规定全库理论研究顺序，不预建投资操作体系，也不替代[本仓库两套正式课程](../learning/README.md)的进阶要求。
+[投资能力补充路线](./01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)：当前优先股票指数定价；后续按问题整合金融基础、定价、统计与实际市场，不设必修顺序。[正式课程](../learning/README.md)仅在明确选择时使用原进阶要求。
 
 完整课程、知识卡、案例与实际进度从[统一学习目录](../learning/README.md)按需查阅；不重复维护课程正文。
 

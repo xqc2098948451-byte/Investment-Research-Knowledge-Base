@@ -1,6 +1,6 @@
 # GPT 会话路由 V3.1 / MAP 2.1：以学习证据驱动
 
-> 只决定**本轮加载什么、判定什么、是否记录**，不是第二份进度或考试规则。新会话先读 `AGENTS.md` → 本MAP 并判断意图；正式学习/考试读 `LEARNING_STATE.json`，单纯查询知识可不读取个人学习细节，不推进进度。
+> 只决定**本轮加载什么、判定什么、是否记录**，不是第二份进度或考试规则。新会话先读 `AGENTS.md` → 本MAP 并判断意图；默认按[统一专题研究原则](https://github.com/xqc2098948451-byte/Investment-Research-Knowledge-Base/blob/main/system/applied-market-learning.md#学习原则)承接当前专题，相关基础知识即时补充，不因“继续学习”自动切入课程；正式学习/考试读 `LEARNING_STATE.json`，单纯查询知识可不读取个人学习细节，不推进进度。
 
 ## 0. 权威分工
 | 主题 | 唯一或主要权威 |
@@ -26,7 +26,7 @@
 | **实践中遇到问题/查知识** | knowledge/PROBLEM_INDEX + GLOSSARY或INDEX + 命中知识卡及相关指南；具体定义争议再读SOURCE_POLICY | 先回答现象，再列当时可见事实/缺失数据、误区、1–3条精确链接及来源成熟度；缺口标明待核验 | 自动推进课程、判定mastered、把未核对原著当权威、泄漏考试数据 |
 | **已发生的公开行情复盘/案例归档** | knowledge/HOW_TO_USE + cases/TEMPLATE + CASE_DATA_PROTOCOL + 涉及知识卡 | 区分事前可见与事后才知，必要时经用户要求记载案例、形成知识链接 | 把已揭示未来的样本充当真盲测、未经授权更改成绩 |
 | 课程当前状态 | STATE + CURRICULUM | 报当前点、掌握证据与待复测 | 仅看已授课数就宣称会了 |
-| 开始/继续上课 | STATE + 当前卡 + TEACHING_PROTOCOL + ADAPTIVE_METHOD + SOURCE_POLICY | 一个概念与问题；若有到期复习优先穿插 | 未开始擅自授课；照念通用题 |
+| 明确开始/继续正式课程 | STATE + 当前卡 + TEACHING_PROTOCOL + ADAPTIVE_METHOD + SOURCE_POLICY | 一个概念与问题；若有到期复习优先穿插 | 未开始擅自授课；照念通用题 |
 | 首次独立检查 | STATE + ASSESSMENT_STANDARD + RECORD_SCHEMA + CASE_DATA_PROTOCOL | 用训练分区**新案例无提示**，按0–3评分，正确先 `provisional` | 原课堂题重复包装、提示后算独立成功 |
 | 延迟复测/混合巩固 | STATE.review_queue + ASSESSMENT_STANDARD + RECORD_SCHEMA + CASE_DATA_PROTOCOL | 核对真实学习时差≥24h，换未见答案的新情境，记录证据 | 拿K线间隔代替真实学习间隔；提前剧透答案 |
 | 模块整合检查 | STATE + 当前级卡 + ASSESSMENT_STANDARD + EXAM_BLUEPRINT | 评多个概念在单一无提示案例的真实应用 | 因题目含某词就给所有相关点加掌握 |
