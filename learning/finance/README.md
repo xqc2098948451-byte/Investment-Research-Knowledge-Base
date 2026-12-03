@@ -2,7 +2,7 @@
 
 > 2026-12-01：本目录为 Investment-Research-Knowledge-Base 内的金融与经济学习模块，是原课程、知识检索、进度的活跃位置。文中“仓库根目录”在运行课程工具时指本模块目录 `learning/finance`；总仓库首页提供跨领域学习入口。
 
-**统一GPT入口：[GPT_START_HERE.md](GPT_START_HERE.md)**。日常默认[专题研究式学习](../../system/applied-market-learning.md#学习原则)，基础知识与专题合并讲解；下列课程安排只适用于明确选择正式学习或考核。使用ChatGPT项目指令时需由用户手动配置[PROJECT_INSTRUCTIONS.md](PROJECT_INSTRUCTIONS.md)中的规则；仓库文件不会自动改变项目设置。
+**统一GPT入口：[GPT_START_HERE.md](GPT_START_HERE.md)**。日常默认[专题研究式学习](https://github.com/xqc2098948451-byte/Investment-Research-Knowledge-Base/blob/main/system/applied-market-learning.md#学习原则)，基础知识与专题合并讲解；下列课程安排只适用于明确选择正式学习或考核。使用ChatGPT项目指令时需由用户手动配置[PROJECT_INSTRUCTIONS.md](PROJECT_INSTRUCTIONS.md)中的规则；仓库文件不会自动改变项目设置。
 
 这是供 GPT 按需教学使用的个人理财与长期投资知识索引库。以简体中文 Markdown 维护八模块、三级课程、核心概念、依赖、来源入口、学习目标和能力标准；解释、案例、推导和练习由 GPT 根据实际学习情况动态生成，除非用户要求，不永久写入仓库。
 

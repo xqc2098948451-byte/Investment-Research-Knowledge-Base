@@ -1,6 +1,6 @@
 # GPT 会话路由 V3.1 / MAP 2.1：以学习证据驱动
 
-> 只决定**本轮加载什么、判定什么、是否记录**，不是第二份进度或考试规则。新会话先读 `AGENTS.md` → 本MAP 并判断意图；默认按[统一专题研究原则](../../system/applied-market-learning.md#学习原则)承接当前专题，相关基础知识即时补充，不因“继续学习”自动切入课程；正式学习/考试读 `LEARNING_STATE.json`，单纯查询知识可不读取个人学习细节，不推进进度。
+> 只决定**本轮加载什么、判定什么、是否记录**，不是第二份进度或考试规则。新会话先读 `AGENTS.md` → 本MAP 并判断意图；默认按[统一专题研究原则](https://github.com/xqc2098948451-byte/Investment-Research-Knowledge-Base/blob/main/system/applied-market-learning.md#学习原则)承接当前专题，相关基础知识即时补充，不因“继续学习”自动切入课程；正式学习/考试读 `LEARNING_STATE.json`，单纯查询知识可不读取个人学习细节，不推进进度。
 
 ## 0. 权威分工
 | 主题 | 唯一或主要权威 |

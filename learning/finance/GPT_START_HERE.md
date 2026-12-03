@@ -2,7 +2,7 @@
 
 **仓库**：`xqc2098948451-byte/Investment-Research-Knowledge-Base` 内的 `learning/finance/` 模块。下文路径均相对本模块。这是GPT的知识**框架与来源索引**，不是完整教材。八模块×三级结构只用于明确选择的正式课程。
 
-> **默认路由（2026-12-03）**：遵循[统一专题研究式学习原则](../../system/applied-market-learning.md#学习原则)，直接在当前专题中整合必要金融知识，不假设零基础，也不以未通关限制讲解深度。只有用户明确选择正式课程，才执行下列层级、先修、进度和评价规则。
+> **默认路由（2026-12-03）**：遵循[统一专题研究式学习原则](https://github.com/xqc2098948451-byte/Investment-Research-Knowledge-Base/blob/main/system/applied-market-learning.md#学习原则)，直接在当前专题中整合必要金融知识，不假设零基础，也不以未通关限制讲解深度。只有用户明确选择正式课程，才执行下列层级、先修、进度和评价规则。
 
 ## L2正式学习入口：经济学与金融投资分析融合
 

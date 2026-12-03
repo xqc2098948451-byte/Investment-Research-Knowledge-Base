@@ -1,6 +1,6 @@
 # Codex 项目维护入口
 
-> 适用范围：统一仓库的 `learning/finance/` 子目录。总仓库根 AGENTS 负责跨领域问题学习、写入授权及安全边界；本文件中的整层递进规则只适用于用户明确选择的正式课程，普通专题学习、市场应用与知识查询不受其限制。日常按[统一专题学习原则](../../system/applied-market-learning.md#学习原则)整合相关基础知识，不以课程层级限制当前研究深度。运行脚本前进入本模块目录。
+> 适用范围：统一仓库的 `learning/finance/` 子目录。总仓库根 AGENTS 负责跨领域问题学习、写入授权及安全边界；本文件中的整层递进规则只适用于用户明确选择的正式课程，普通专题学习、市场应用与知识查询不受其限制。日常按[统一专题学习原则](https://github.com/xqc2098948451-byte/Investment-Research-Knowledge-Base/blob/main/system/applied-market-learning.md#学习原则)整合相关基础知识，不以课程层级限制当前研究深度。运行脚本前进入本模块目录。
 
 维护此私人金融知识框架前读取[GPT_START_HERE](GPT_START_HERE.md)和[CONTRIBUTING](CONTRIBUTING.md)。保护8模块×3级及36节L1编号，不将全部教材扩写作为默认任务。
 
