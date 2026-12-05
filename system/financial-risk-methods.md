@@ -1,6 +1,6 @@
 # 通用金融风险分析：损失、现金流与金融网络
 
-> **类型**：跨市场风险研究方法；具体风险发生概率、国债收益率、AI公司数据不从案例外推。形成：2026-11-11。  
+> 2026-11-11。跨市场风险研究方法，重点分析损失承担、偿债现金流和机构网络。\
 > **来源**：[03金融周期及股债传播](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[04资本开支与融资](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)、[05专题风险监测](../research/tracking/05-risk-monitoring-and-stress-testing.md)、[09债券与非银流动性](../research/macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md)、[01投资风险纪律](./01-investment-philosophy-and-risk-principles.md)。
 
 ## 1. 五层风险不能混为一谈
@@ -58,7 +58,7 @@ flowchart TB
 
 ### 均值回归与尾部风险：检验问题
 
-> **方法补充：2026-11-16。** 来自[1998年俄罗斯金融危机与LTCM研究](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md#1998年俄罗斯金融危机与ltcm本币债务违约收敛交易与尾部损失)，属于可跨策略重复使用的**条件性检验方法**，不是全部资产价格必然均值回归或尾部事件频率的事实判断。
+> 2026-11-16。从[1998年俄罗斯金融危机与LTCM研究](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md#1998年俄罗斯金融危机与ltcm本币债务违约收敛交易与尾部损失)提炼条件性检验方法。迁移时应独立核对标的的收敛依据、融资期限及尾部风险。
 
 1. **先识别回归依据**：价差收敛来自现金流/交割/制度约束，还是历史统计共变？有效市场假说并非均值回归的必要条件；明确基准关系重估、制度变化和结构性断裂的情景。
 2. **先列残余风险**：对冲利率、Delta或行业方向后，还暴露哪些基差、流动性、信用、波动率、融资、交易对手风险？不要用多头/空头市值相等来证明总体中性，尤其要注意共同的“卖流动性/卖波动率”风险。

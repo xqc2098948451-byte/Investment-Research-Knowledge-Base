@@ -1,6 +1,6 @@
 # 投资研究知识库
 
-理解经济运行、金融市场、技术分析与历史规律，积累能够反复查阅的理论和独立思考。默认专题研究式学习，把必要金融基础与专题机制合并讲解；以市场应用巩固认识，独立理论研究也可从问题本身展开。实际投资由个人结合市场观察、理论与实践经验逐步完善。
+理解经济运行、金融市场、技术分析与历史规律。按专题把金融基础、分析机制和市场案例结合起来，理论研究也可从问题本身展开。
 
 ## 按投资研究层面查阅
 
@@ -10,7 +10,7 @@
 | 微观 | [资产定价](./research/asset-markets/README.md) · [股票指数与红利](./research/asset-markets/equity-indexes-and-dividends.md) · [黄金](./research/asset-markets/gold-pricing.md) · [市场价格行为](./system/market-price-behavior.md) · [金融基础](./system/financial-knowledge-and-tools.md) |
 | 交易策略 | [交易方法与策略检验](./system/trading-strategy-methods.md) · [价格行为课程](./learning/price-action/README.md) · [风险方法](./system/financial-risk-methods.md) · [市场应用学习](./system/applied-market-learning.md) |
 
-[投资哲学](./system/01-investment-philosophy-and-risk-principles.md)贯穿三层；[计算与校验工具](./tools/README.md)独立于理论和交易判断。按需使用计算，不要求用户手工推导或计算。
+[投资哲学](./system/01-investment-philosophy-and-risk-principles.md)贯穿三层；[计算与校验工具](./tools/README.md)用于复算研究中的模型与情景。
 
 ## 阅读入口
 
@@ -47,7 +47,7 @@
 | **AI产业经营**。终端付费、资本开支、设备寿命、项目回款或经营融资结构 | [AI产业与资本周期](./research/industry/04-ai-technology-commercialization-and-capital-cycles.md) |
 | **金融系统与危机案例**。银行和非银融资、杠杆、损失承担、强制出售或信用传染 | [金融周期与资产负债表风险](./research/financial-system/03-financial-cycles-and-balance-sheet-risks.md) |
 | **证券定价与回报**。债券久期与收益率、股票估值、指数、ETF、黄金或风险溢价 | [金融资产与定价研究](./research/asset-markets/asset-markets-and-pricing-research.md) |
-| **风险机制、指标与压力测试**。理解风险传导、资金缺口、偿债、流动性与压力情景；指标作为知识参考，不设例行跟踪任务 | [风险监测与压力测试](./research/tracking/05-risk-monitoring-and-stress-testing.md) |
+| **风险机制、指标与压力测试**。理解风险传导、资金缺口、偿债、流动性与压力情景 | [风险监测与压力测试](./research/tracking/05-risk-monitoring-and-stress-testing.md) |
 | **五道口论坛来源**。宏观政策分歧与经济机制 | [五道口论坛宏观政策资料](./research/macro/china/07-wudaokou-forum-macro-policy-2026.md) |
 | **金融街论坛来源**。政策利率、债券及红利资产 | [金融街论坛利率与债市资料](./research/macro/china/09-financial-street-forum-rates-bonds-dividends-2026.md) |
 
@@ -71,9 +71,9 @@
 
 ## 从投资问题出发
 
-从一个真实市场问题出发，结合价格结构、金融定价、经济解释和风险边界，围绕专题直接补充相关金融基础和关键机制，按需查阅[金融与经济基础](./system/financial-knowledge-and-tools.md)与[价格行为](./system/market-price-behavior.md)，具体示例见[市场应用学习](./system/applied-market-learning.md)。不要求完成整套课程后才开展市场研究。
+从一个真实市场问题出发，结合价格结构、金融定价、经济解释和风险边界，围绕专题直接补充相关金融基础和关键机制，按需查阅[金融与经济基础](./system/financial-knowledge-and-tools.md)与[价格行为](./system/market-price-behavior.md)，具体示例见[市场应用学习](./system/applied-market-learning.md)。
 
-**当前研究方向**：国债和价格行为已有第一轮开放理论讨论；当前优先[股票指数定价](./research/asset-markets/equity-indexes-and-dividends.md)，其他方向见[个人学习参考路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)。价格行为的八主题总结见[研究主文](./system/market-price-behavior.md#价格行为第一轮研究总结)，不等于正式课程通过或已验证策略。
+**当前研究方向**：国债和价格行为已有第一轮开放理论讨论；当前优先[股票指数定价](./research/asset-markets/equity-indexes-and-dividends.md)，其他方向见[个人学习参考路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)。价格行为的八主题总结见[研究主文](./system/market-price-behavior.md#价格行为第一轮研究总结)。
 
 | 个人关注资产 | 知识查询入口 | 可继续学习的知识 |
 | --- | --- | --- |
@@ -83,11 +83,11 @@
 | 黄金 | [黄金定价研究](./research/asset-markets/gold-pricing.md) | 实际利率、货币信用、央行需求及购买力 |
 | 现金及现金等价物 | [标的池与流动性约束](./system/01-investment-philosophy-and-risk-principles.md#8-有限投资标的池) | 资金期限、币种、短端收益、购买力及机会成本 |
 
-这些是个人关注资产的理论入口，不是交易规则。市场指标和风险证据可[按需查阅](./research/tracking/05-risk-monitoring-and-stress-testing.md#市场指标与风险证据参考)。
+市场指标和风险证据可[按需查阅](./research/tracking/05-risk-monitoring-and-stress-testing.md#市场指标与风险证据参考)。
 
 ## 讨论后更新
 
-明确提出更新仓库时，按[维护规则](./AGENTS.md)记录有价值的认识、证据与边界。
+记录讨论中的认识、证据与适用条件，参见[维护规则](./AGENTS.md)。
 
 ## 目录与维护
 

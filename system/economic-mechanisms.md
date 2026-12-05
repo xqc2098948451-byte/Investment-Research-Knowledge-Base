@@ -1,6 +1,6 @@
 # 可跨情境检验的经济运行机制
 
-> **类型**：有明确前提的经济机制，不是无条件“普遍规律”或市场预测。形成：2026-11-11。  
+> 2026-11-11。梳理需求、供给、融资等经济机制及其跨情境适用条件。\
 > **提炼来源**：[02八篇经济机制与跨篇综合](../reading/02-cycle-reading-and-economic-research-framework.md#跨篇综合形成怎样的分析链)、[08空间配置与主体利益](../reading/08-great-cities-spatial-economics-and-debt.md#1-核心命题生产集聚不等于福利不均)、[03金融周期与信用传播](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md)、[中国物价/汇率](../research/macro/china/china-macro-conditions-2026.md)、[美国财政债务](../research/macro/united-states/us-fiscal-debt-and-ai-2026.md)、[07宏观政策讨论](../research/macro/china/07-wudaokou-forum-macro-policy-2026.md)、[04技术资本投资](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)。08中的货币主权与债务另属书外讨论，见[本币债务辨析](../reading/08-great-cities-spatial-economics-and-debt.md#5-本币主权债务名义支付能力真实偿付能力)。
 
 ## 1. 需求与供给冲击：同一价格方向可有相反经济含义
@@ -261,11 +261,11 @@ Funke、Schularick和Trebesch（2016）分析**20个发达经济体1870—2014�
 
 **条件与反证**：需要识别预期是否真正影响支出或融资、价格是否改变抵押或现金流条件、随后行为是否又反过来影响原变量；仅有价格与经济数据同步变化不足以证明反身性。共同外部冲击、供给变化、制度约束或政策干预都是竞争解释。判断历史低位时，应区分短期偏离与长期现金流/生产率中枢变化；历史均值和市场价格本身均不能证明价值必然恢复。
 
-相关阅读：[周金涛八篇陪读及理论综合](../reading/02-cycle-reading-and-economic-research-framework.md)、[跨层周期框架](./integrated-economic-and-investment-framework.md#二四个不同速度的时钟不靠固定年份预测)。本节为机制讨论，不设定交易信号或固定周期预测。
+相关阅读：[周金涛八篇陪读及理论综合](../reading/02-cycle-reading-and-economic-research-framework.md)、[跨层周期框架](./integrated-economic-and-investment-framework.md#二四个不同速度的时钟不靠固定年份预测)。
 
 ### 佩雷斯周期：技术革命、金融资本与制度变迁
 
-> **2026-12-02｜外部理论补充**。Carlota Perez 在《Technological Revolutions and Financial Capital: The Dynamics of Bubbles and Golden Ages》（Edward Elgar，2002）中提出技术革命推动的“大发展浪潮”（Great Surges of Development）。这是对历史的解释性框架，不是经过统计检验的固定周期定律；本节不代表已阅读原书。
+> **2026-12-02｜外部理论补充**。Carlota Perez 在《Technological Revolutions and Financial Capital: The Dynamics of Bubbles and Golden Ages》（Edward Elgar，2002）中提出技术革命推动的“大发展浪潮”（Great Surges of Development）。该框架用于解释技术扩散的历史过程，阶段长度和顺序需要按案例检验。
 
 **核心问题**：新技术为什么可能先引发资本狂热，再经由社会制度与生产组织调整，才广泛转化为生产力？佩雷斯区分追逐资产增值及融资机会的金融资本（financial capital）与依托实际生产经营创造收益的生产资本（production capital）。两者是资本的功能与行为逻辑之别，不是对金融企业和实体企业的永久划分。
 
