@@ -6,6 +6,7 @@
 | --- | --- |
 | 怎样把价格和价值研究转化为可检验的操作假设？ | [交易方法与策略检验](./trading-strategy-methods.md) |
 | 怎样在概率难以精确测量时比较工具、检验正期望并约束凯利风险比例？ | [金融工具选择与稳健凯利](./trading-strategy-methods.md#金融工具选择与稳健凯利) |
+| 如何将底仓定投、低杠杆合约和期权组合起来，并用新增资金实现再平衡？ | [组合分层](./trading-strategy-methods.md#核心底仓与衍生品的分层组合) · [定投再平衡](./trading-strategy-methods.md#不择时定投与增量资金再平衡) · [组合风险](./trading-strategy-methods.md#战略配置与战术风险分账组合合并检验) |
 | 如何按专题学习、同步补充金融基础并分析市场？ | [学习原则与市场应用](./applied-market-learning.md#学习原则) |
 | 金融工具、估值、收益、统计和个人持有条件如何理解？ | [金融与经济基础](./financial-knowledge-and-tools.md) |
 | 价格行为是什么、怎样观察结构并应用？ | [价格行为与技术分析](./market-price-behavior.md#价格行为究竟是什么) · [五问应用与研究证据](./market-price-behavior.md#六价格行为的应用框架与证据) |
