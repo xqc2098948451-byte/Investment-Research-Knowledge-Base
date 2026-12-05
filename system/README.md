@@ -39,6 +39,6 @@
 
 ## 用方法读一个案例
 
-[界定对象、竞争解释与反事实](./economic-research-methods.md#六因果识别与历史比较) → [核对2008年信贷与就业的实证设计](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md#2001年与2008年信贷收缩如何影响就业) → [回到七步研究流程](./integrated-economic-and-investment-framework.md#七可以复用的最小研究流程)。
+[界定对象、竞争解释与反事实](./economic-research-methods.md#六因果识别与历史比较) → [核对2008年信贷与就业的实证设计](../research/financial-system/03-historical-banking-and-debt-crises.md#2001年与2008年信贷收缩如何影响就业) → [回到七步研究流程](./integrated-economic-and-investment-framework.md#七可以复用的最小研究流程)。
 
 [仓库首页](../README.md) · [阅读来源](../reading/README.md) · [专题证据](../research/README.md)

@@ -26,7 +26,7 @@
 | 问题 | 相关认识 |
 | --- | --- |
 | 日本长期低迷为什么可能不是单纯的银行信贷紧缩？ | [《大衰退》：主银行制度与实际利率的质疑](./reading/richard-koo-great-recession-reading.md#第一章第一小节结构问题与银行问题无法解释日本经济的长期衰退) |
-| 为什么养老金对冲了利率风险仍会被迫卖出国债？ | [英国LDI危机：对冲不等于现金流中性](./research/financial-system/03-financial-cycles-and-balance-sheet-risks.md#21-2022年英国养老金ldi危机对冲不等于现金流中性) |
+| 为什么养老金对冲了利率风险仍会被迫卖出国债？ | [英国LDI危机：对冲不等于现金流中性](./research/financial-system/03-market-leverage-and-liquidity-cases.md#21-2022年英国养老金ldi危机对冲不等于现金流中性) |
 | 技术有真实价值，为什么投资者仍可能亏损？ | [AI产业与资本周期](./research/industry/04-ai-technology-commercialization-and-capital-cycles.md#1-技术需求利润与投资回报不同命题) |
 | 国债收益率的历史均值为什么可能失效？ | [国债收益率周期与均值回归](./research/asset-markets/asset-markets-and-pricing-research.md#12-国债收益率的历史周期与均值回归) |
 

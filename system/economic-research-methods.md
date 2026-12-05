@@ -57,7 +57,7 @@ flowchart LR
 
 ## 五、年份预测：历史类比、时间表与概率模型
 
-> **提炼日期：2026-11-18。** 来源分别为[1873年铁路危机与AI产业](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md#26-1873年铁路与技术革命的过度投资争论2026-11-18)、[AI债务再融资验证窗口](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md#614-2026-11-18商业化兑现债务到期与20272030年验证窗口)和[姚洋“2037年矫正期”原始观点](../research/macro/china/china-macro-conditions-2026.md#姚洋矫正时期与2037年历史叙事及经济变量的检验2026-11-18)。方法可迁移，具体年份不能当成通用历史定律。
+> **提炼日期：2026-11-18。** 来源分别为[1873年铁路危机与AI产业](../research/industry/04-technology-cycles-and-industry-comparisons.md#26-1873年铁路与技术革命的过度投资争论2026-11-18)、[AI债务再融资验证窗口](../research/industry/04-ai-valuation-financing-and-credit-risk.md#614-2026-11-18商业化兑现债务到期与20272030年验证窗口)和[姚洋“2037年矫正期”原始观点](../research/macro/china/china-macro-conditions-2026.md#姚洋矫正时期与2037年历史叙事及经济变量的检验2026-11-18)。方法可迁移，具体年份不能当成通用历史定律。
 
 **先定义预测对象**：是经济增长率、技术商用规模、项目现金流首次满足债务契约、企业违约、经济衰退、还是**证券价格重估**？后两者往往可以早于财报显示的经营拐点，因为金融价格会提前反映预期变化。没有对象定义时，“2030年前后会重估”无法直接检验对错。
 
@@ -94,7 +94,7 @@ flowchart LR
 
 **历史研究和事前检验使用不同的信息集。** 事后公布的合同、调查或微观数据可以补证传导机制。若评价当时能否预报或某项指标是否领先，必须按公开可得日期重建信息集，并记录数据修订。
 
-**现有应用**：[信贷供给与就业的美国企业案例](../research/financial-system/03-financial-cycles-and-balance-sheet-risks.md#2001年与2008年信贷收缩如何影响就业)展示同一历史事件如何兼作机制参照与安慰剂时期。[地方清欠的待验证问题](../research/macro/china/07-wudaokou-forum-macro-policy-2026.md#6-下一阶段统一数据验证计划当前尚未实施)提供另一种应用，所需实际回款及可信对照仍待核验。
+**现有应用**：[信贷供给与就业的美国企业案例](../research/financial-system/03-historical-banking-and-debt-crises.md#2001年与2008年信贷收缩如何影响就业)展示同一历史事件如何兼作机制参照与安慰剂时期。[地方清欠的待验证问题](../research/macro/china/07-wudaokou-forum-macro-policy-2026.md#6-下一阶段统一数据验证计划当前尚未实施)提供另一种应用，所需实际回款及可信对照仍待核验。
 
 ## 七、合成谬误与行业总体假设的一致性检验
 
@@ -103,4 +103,3 @@ flowchart LR
 最小检验顺序：（1）统一市场、单位和时间，检查份额之和、客户数量与独立终端需求是否可加总；（2）把所有企业同时扩产代入价格、利用率和成本假设，检验单家公司预测是否仍成立；（3）穿透产业内投资、授信、设备采购、云服务与应用收费，避免把不同层确认的合法收入等同于相互独立的最终付款；（4）将项目长期经济可行性与逐期融资现金约束分离，比较经济寿命、合同期限、融资成本及现金到账；（5）提供反向情景：技术降价诱发新需求、企业间份额重分配、长合同和大额现金缓冲可以令部分项目免于亏损。
 
 将**事实、可检验机制、模型情景和事后因果解释**分层。历史案例可以有多种同时成立的机制，不能先指定单一起点或固定路径；压力情景无频率和数据校准时不附概率。AI专项参数与估值仅保留于[产业04](../research/industry/04-ai-technology-commercialization-and-capital-cycles.md)和[监测05](../research/tracking/05-risk-monitoring-and-stress-testing.md)，本处不复制市场数值。
-
