@@ -9,6 +9,7 @@
 | 如何将底仓定投、低杠杆合约和期权组合起来，并用新增资金实现再平衡？ | [组合分层](./trading-strategy-methods.md#核心底仓与衍生品的分层组合) · [定投再平衡](./trading-strategy-methods.md#不择时定投与增量资金再平衡) · [组合风险](./trading-strategy-methods.md#战略配置与战术风险分账组合合并检验) |
 | 如何按专题学习、同步补充金融基础并分析市场？ | [学习原则与市场应用](./applied-market-learning.md#学习原则) |
 | 金融工具、估值、收益、统计和个人持有条件如何理解？ | [金融与经济基础](./financial-knowledge-and-tools.md) |
+| 期权权利、价值构成、无套利定价与风险中性概率如何理解？ | [期权专题](./options-pricing-and-risk.md) |
 | 价格行为是什么、怎样观察结构并应用？ | [价格行为与技术分析](./market-price-behavior.md#价格行为究竟是什么) · [五问应用与研究证据](./market-price-behavior.md#六价格行为的应用框架与证据) |
 | 如何识别摆动点、趋势强弱及结构转换？ | [价格行为深入研究一](./market-price-behavior.md#深入研究一摆动点趋势强弱与结构转换) |
 | 怎样区分回调、趋势衰竭与反转？ | [价格行为深入研究二](./market-price-behavior.md#深入研究二回调趋势衰竭与反转) |
