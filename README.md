@@ -73,7 +73,7 @@
 
 从一个真实市场问题出发，结合价格结构、金融定价、经济解释和风险边界，围绕专题直接补充相关金融基础和关键机制，按需查阅[金融与经济基础](./system/financial-knowledge-and-tools.md)与[价格行为](./system/market-price-behavior.md)，具体示例见[市场应用学习](./system/applied-market-learning.md)。
 
-**当前研究方向**：国债和价格行为已有第一轮开放理论讨论；2026-12-06当前专题为[期权](./system/options-pricing-and-risk.md)，已讨论基础、价值构成与定价理论，下一主题为波动率；[股票指数定价](./research/asset-markets/equity-indexes-and-dividends.md)等方向见[个人学习参考路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)。价格行为的八主题总结见[研究主文](./system/market-price-behavior.md#价格行为第一轮研究总结)。
+**当前研究方向**：国债和价格行为已有第一轮开放理论讨论；2026-12-06当前专题为[期权](./system/options-pricing-and-risk.md)，已讨论基础、价值构成，正细学定价理论（无套利、状态价格、风险中性概率与折现已讨论），下一主题为多期二叉树；[股票指数定价](./research/asset-markets/equity-indexes-and-dividends.md)等方向见[个人学习参考路线](./system/01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)。价格行为的八主题总结见[研究主文](./system/market-price-behavior.md#价格行为第一轮研究总结)。
 
 | 个人关注资产 | 知识查询入口 | 可继续学习的知识 |
 | --- | --- | --- |
