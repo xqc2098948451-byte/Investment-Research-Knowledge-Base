@@ -11,6 +11,8 @@
 | B端2027—2030年支出需要增长多少才能支撑算力运营商估值和偿债？ | [B端需求、反向估值与再融资情景](./05-risk-monitoring-and-stress-testing.md#33-b端实际付费与反向估值压力测试) |
 | 核对政策利率、流动性与红利指标 | [中国债市与红利研究](./05-risk-monitoring-and-stress-testing.md#四中国债市与红利资产的专项监测) |
 | 个人观察时可查阅哪些市场指标？ | [资产观察指标参考](./05-risk-monitoring-and-stress-testing.md#资产观察指标参考) |
+| 怎样理解宏观状态、货币与信用条件？ | [宏观环境与资金条件](./05-risk-monitoring-and-stress-testing.md#宏观环境与资金条件) |
+| 如何检验资金条件与资产收益的关系？ | [历史验证方案](./05-risk-monitoring-and-stress-testing.md#资金条件与资产收益的历史验证) |
 | 不同重大风险可能对应哪些证据？ | [重大风险证据参考](./05-risk-monitoring-and-stress-testing.md#重大风险证据参考) |
 
 每个压力结果都随输入假设变化。已披露的付款日、可取用资金、回款假设和风险传播条件，按[更新流程](./05-risk-monitoring-and-stress-testing.md#五更新流程与必要证据)分别记录。

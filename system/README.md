@@ -22,7 +22,7 @@
 | 价格行为第一轮研究包括哪些主题？ | [八个主题总结与应用方向](./market-price-behavior.md#价格行为第一轮研究总结) |
 | 如何理解经济的复杂演化、局部规律、信息及认识边界？ | [统一经济世界观](./integrated-economic-and-investment-framework.md#统一经济世界观) · [认识边界与模糊正确](./economic-research-methods.md#认识边界与模糊正确) |
 | 如何组织宏观、微观与交易策略知识？ | [投资研究三层架构](./integrated-economic-and-investment-framework.md#投资研究三层架构) |
-| 如何检查经济、产业、融资与资产定价的传导？ | [六项经济与金融传导检查](./integrated-economic-and-investment-framework.md#一核心问题把经济运行与证券投资分开再连接) |
+| 如何检查经济、产业、融资与资产定价的传导？ | [经济与金融传导问题](./integrated-economic-and-investment-framework.md#一核心问题把经济运行与证券投资分开再连接) |
 | 怎样定义研究对象、时间和统计口径？ | [从现象走到可检验解释](./economic-research-methods.md#一从现象走到可检验解释) |
 | 怎样区分共同变化、机制线索与因果效应？ | [因果识别与历史比较](./economic-research-methods.md#六因果识别与历史比较) |
 | 什么条件下，同一价格变化会产生不同经济含义？ | [供需、资本、汇率与债务机制](./economic-mechanisms.md) |
@@ -35,12 +35,12 @@
 | 个人投资问题如何从市场观察调用理论？ | [市场反应优先原则](./01-investment-philosophy-and-risk-principles.md#市场反应优先原则) |
 | 个人常规投资关注哪些资产？（不限制理论研究对象） | [有限投资标的池](./01-investment-philosophy-and-risk-principles.md#8-有限投资标的池) |
 
-[投资能力补充路线](./01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)：当前优先股票指数定价；后续按问题整合金融基础、定价、统计与实际市场，不设必修顺序。[正式课程](../learning/README.md)仅在明确选择时使用原进阶要求。
+[投资能力补充路线](./01-investment-philosophy-and-risk-principles.md#9-投资能力补充路线)按问题查阅；各专题实际讨论进度见所属正文。[正式课程](../learning/README.md)仅在明确选择时使用原进阶要求。
 
 完整课程、知识卡、案例与实际进度从[统一学习目录](../learning/README.md)按需查阅。
 
 ## 用方法读一个案例
 
-[界定对象、竞争解释与反事实](./economic-research-methods.md#六因果识别与历史比较) → [核对2008年信贷与就业的实证设计](../research/financial-system/03-historical-banking-and-debt-crises.md#2001年与2008年信贷收缩如何影响就业) → [回到七步研究流程](./integrated-economic-and-investment-framework.md#七可以复用的最小研究流程)。
+[界定对象、竞争解释与反事实](./economic-research-methods.md#六因果识别与历史比较) → [核对2008年信贷与就业的实证设计](../research/financial-system/03-historical-banking-and-debt-crises.md#2001年与2008年信贷收缩如何影响就业) → [回到参考研究问题](./integrated-economic-and-investment-framework.md#七可以复用的最小研究流程)。
 
 [仓库首页](../README.md) · [阅读来源](../reading/README.md) · [专题证据](../research/README.md)

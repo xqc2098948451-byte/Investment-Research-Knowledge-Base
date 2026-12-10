@@ -19,6 +19,8 @@
 | 怎样检验当前AI估值要求的长期收入和FCFF是否能在产业中同时实现？ | [反向估值与合成谬误](./asset-markets-and-pricing-research.md#23-产业合成谬误的反向估值检验) |
 | 如何比较股债商品对同一冲击的反应？ | [跨资产情景](./asset-markets-and-pricing-research.md#3-跨资产关系同一宏观冲击为什么产生不同收益) · [普林格与美林投资时钟](./asset-markets-and-pricing-research.md#31-2026-11-13普林格六阶段和美林投资时钟两种周期判断方法) |
 
+市场信息与资产定价：[货币松紧、市场预期与资产的条件性收益](./asset-markets-and-pricing-research.md#32-2026-12-10货币松紧市场预期与资产的条件性收益) · [市场、信息成本与适应性](./asset-markets-and-pricing-research.md#33-2026-12-10市场既发现信息也创造新的经济现实)。
+
 [证据状态与下一轮问题](./asset-markets-and-pricing-research.md#4-目前的证据状态与下一轮问题)汇总尚需补齐的期限溢价、指数成分与现金分配数据。
 
 [研究目录](../README.md) · [市场监测](../tracking/README.md) · [投资原则](../../system/01-investment-philosophy-and-risk-principles.md)
