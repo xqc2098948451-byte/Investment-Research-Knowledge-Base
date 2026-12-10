@@ -255,6 +255,18 @@
 - Merrill Lynch（Trevor Greetham、Michael Hartnett），[《The Investment Clock: Making Money from Macro》](https://ks3-cn-beijing.ksyun.com/attachment/114caaf9991619a15e81a0a4b590837f)，2004-11-10，尤其第1—2页的四阶段定义与非实时策略说明。
 - Pring Turner Capital Group，[《Pring Turner Approach to Business Cycle Investing》](https://www.pringturner.com/pring-turner-approach-to-business-cycle-investing/)，2016-01-01，六阶段、市场趋势信号及跳过阶段的限制。
 
+### 3.2 2026-12-10｜货币松紧、市场预期与资产的条件性收益
+
+**资金价格、数量、融资可得性与借贷意愿必须分开。** 现代自然利率模型承接维克塞尔思想，可用同期限事前实际短端政策利率减估计的自然实际短端利率作为政策立场的一个代理：\(g=(i-\pi^e)-r^*\)。正值可能偏限制性，负值可能偏扩张性，但预期通胀和自然利率都不可精确观测，且存在修订、模型误差及期限匹配问题。实际短端利率并非10年TIPS收益率。纽约联储[LW/HLW估计与实时版本](https://www.newyorkfed.org/research/policy/rstar)适合低频研究，不能充当精确交易阈值。
+
+德鲁肯米勒在2015年 Lost Tree Club 演讲中回顾了重视未来预期和流动性的投资经验（[第三方演讲转录](https://www.danielscrivner.com/stanley-druckenmiller-rare-lost-tree-club-lecture/)，原始录音未核验）。本轮将其作为研究假设：政策方向与实际金融条件可能背离。即便降息，如果长期收益率、信用利差和美元融资成本上行，企业融资可能仍然收紧。芝加哥联储[NFCI及ANFCI](https://www.chicagofed.org/research/data/nfci/about)可作周度外部参照；NFCI相对历史平均状态，ANFCI进一步调整经济活动和通胀因素，包含市场价格等输入，不能用与股指的同期相关性证明预测力。观察标普等权/市值加权、NDX/SPX、RUT/SPX相对表现，可检验指数上涨是否伴随更广泛的参与，但相对价格不等于净资金流，亦受行业和风格影响。
+
+**价格反应取决于预期差。** Bernanke与Kuttner（[NBER WP10402](https://www.nber.org/papers/w10402)，2004；2005年正式发表）报告其历史美国样本中，25BP意外降息平均伴随广义股指约1%的上涨，并指出预期超额收益变化是重要渠道。这是特定样本的平均事件反应，不是每次降息的收益预测。已定价的降息、央行传递的经济恶化信息、风险溢价及盈利下修可能改变甚至逆转价格方向。假设每年永续固定现金流100元，折现率从5%降至4%，价值从2000升至2500元；现实中现金流、增长率和风险溢价同时变化。
+
+**初始定价与回报因子。** 席勒的长期估值研究与法马的市场信息定价思想共同提示，长期估值与短期价格预测是不同问题；本轮未系统复核其原著。伊尔曼宁（[Understanding Expected Returns](https://www.aqr.com/Insights/Research/Journal-Article/Understanding-Expected-Returns)，2012）强调价值、carry、趋势/动量、波动与流动性等收益来源及共同风险；阿斯内斯、Moskowitz、Pedersen（[Value and Momentum Everywhere](https://www.aqr.com/Insights/Research/Journal-Article/Value-and-Momentum-Everywhere)，2013）研究了不同市场的价值与动量溢价及共同因子。它们提供检验估值和趋势互补性的研究线索，不证明在个人有限标的池中任意均线或估值策略都有效。股票比较盈利、股息及估值，债券比较起始收益率、久期和期限溢价，黄金关注实际利率、货币信用与持有机会成本，现金比较短端收益、通胀和币种。历史分位是描述统计，不是获利概率。
+
+**检验顺序。** 先以变化率/收益或同频利率变动检验同期关系；再按实际公开时间将观测与未来1/3/6个月总回报对齐，分增长、通胀与信用状态比较，报告样本数、均值、中位数、分布尾部和滚动稳定性。未来收益窗口重叠时采取非重叠样本或相应稳健推断。若研究择时，应预先指定信号、样本外窗口、成本、基准、最大不利波动及风险预算；不可用相关系数或历史分位代入凯利胜率。国债收益率变化并不等同于债券持有收益。具体候选序列与数据限制由[监测仓库](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment/blob/main/docs/research/macro-environment-observation.md)维护，本轮尚未取得实际生产历史序列进行检验。
+
 ## 4. 目前的证据状态与下一轮问题
 
 历史回归、期限溢价及股债风险收益比较仍需要相应统计证据。

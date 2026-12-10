@@ -88,6 +88,19 @@
 
 ---
 
+### 1.1 2026-12-10｜金融周期、债务通缩与信用传导的理论互补
+
+本轮讨论把已有的稳定—杠杆—脆弱性机制拆成四个可检验问题，而不预设危机必然依次经历这些阶段。
+
+| 作者及原始研究 | 机制 | 证据与竞争解释 |
+| --- | --- | --- |
+| 明斯基（1992，[The Financial Instability Hypothesis](https://www.levyinstitute.org/publications/the-financial-instability-hypothesis/)） | 对冲性融资的现金收入可覆盖本金与利息；投机性融资需要滚续部分本金；庞氏融资连当期利息也依赖新增融资或资产出售。长期繁荣可能使后两类融资占比增加。 | 看主体现金流、债务到期、DSR、利息覆盖、再融资条款与可用现金；债务率升高并不证明进入某一融资阶段，稳定也可能来自资本缓冲和监管改善。 |
+| Drehmann、博里奥、Tsatsaronis（2012，[BIS WP380](https://www.bis.org/publications/working-paper-380-characterising-financial-cycle-dont-lose-sight-medium-term)） | 用信用与房地产价格的中期共同波动识别金融周期；论文样本中金融周期通常长于经济周期，股价并不很好地拟合该定义。 | 信用/GDP缺口、房价、杠杆和偿债率联合观察；趋势滤波有端点偏差及修订，结构变化会移动中枢；不以固定周期长度预测顶部。 |
+| 费雪（1933，[The Debt-Deflation Theory of Great Depressions](https://fraser.stlouisfed.org/title/debt-deflation-theory-great-depressions-3596/fulltext)） | 高负债下，集体偿债与抛售可能压低价格及名义收入，反而推高实际债务负担。 | 核对价格、名义收入、债务本金及币种、实际融资成本、违约与资产出售；生产率推动的良性价格下降、低杠杆与债务减记可能阻断反馈。 |
+| 伯南克、格特勒（1995，[Inside the Black Box](https://www.nber.org/papers/w5146)） | 信息摩擦、抵押品和银行贷款渠道可能抬高外部融资溢价，放大货币冲击；仅靠信用总量预测并不能检验该机制。 | 比较贷款标准、需求、信用利差、抵押品、现金流和融资替代渠道；贷款量下降可来自需求减少而非供给紧缩。 |
+
+与辜朝明的资产负债表衰退互补：明斯基和博里奥重点研究事前脆弱性，费雪和信用渠道解释冲击放大，辜朝明强调部分私人主体受损后主动偿债及支出不足。信用扩张也可能对应生产性投资，融资收缩也可能源于自愿降低资本开支。识别风险需要实际合同、信用供需和现金证据，而不是用宽松或紧缩一个词代替所有金融状态。专项现金约束与压力测试见[风险监测与压力测试](../tracking/05-risk-monitoring-and-stress-testing.md)。
+
 ### 2. 危机触发器与长期脆弱性
 
 金融危机分析经常错误地问：
