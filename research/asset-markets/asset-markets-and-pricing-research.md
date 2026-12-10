@@ -265,7 +265,7 @@
 
 **初始定价与回报因子。** 席勒的长期估值研究与法马的市场信息定价思想共同提示，长期估值与短期价格预测是不同问题；本轮未系统复核其原著。伊尔曼宁（[Understanding Expected Returns](https://www.aqr.com/Insights/Research/Journal-Article/Understanding-Expected-Returns)，2012）强调价值、carry、趋势/动量、波动与流动性等收益来源及共同风险；阿斯内斯、Moskowitz、Pedersen（[Value and Momentum Everywhere](https://www.aqr.com/Insights/Research/Journal-Article/Value-and-Momentum-Everywhere)，2013）研究了不同市场的价值与动量溢价及共同因子。它们提供检验估值和趋势互补性的研究线索，不证明在个人有限标的池中任意均线或估值策略都有效。股票比较盈利、股息及估值，债券比较起始收益率、久期和期限溢价，黄金关注实际利率、货币信用与持有机会成本，现金比较短端收益、通胀和币种。历史分位是描述统计，不是获利概率。
 
-**检验顺序。** 先以变化率/收益或同频利率变动检验同期关系；再按实际公开时间将观测与未来1/3/6个月总回报对齐，分增长、通胀与信用状态比较，报告样本数、均值、中位数、分布尾部和滚动稳定性。未来收益窗口重叠时采取非重叠样本或相应稳健推断。若研究择时，应预先指定信号、样本外窗口、成本、基准、最大不利波动及风险预算；不可用相关系数或历史分位代入凯利胜率。国债收益率变化并不等同于债券持有收益。具体候选序列与数据限制由[监测仓库](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment/blob/main/docs/research/macro-environment-observation.md)维护，本轮尚未取得实际生产历史序列进行检验。
+**检验顺序。** 先以变化率/收益或同频利率变动检验同期关系；再按实际公开时间将观测与未来1/3/6个月总回报对齐，分增长、通胀与信用状态比较，报告样本数、均值、中位数、分布尾部和滚动稳定性。未来收益窗口重叠时采取非重叠样本或相应稳健推断。若研究择时，应预先指定信号、样本外窗口、成本、基准、最大不利波动及风险预算；不可用相关系数或历史分位代入凯利胜率。国债收益率变化并不等同于债券持有收益。具体候选序列与数据限制见本库[宏观环境与资金条件](../tracking/05-risk-monitoring-and-stress-testing.md#宏观环境与资金条件)和[资金条件与资产收益的历史验证](../tracking/05-risk-monitoring-and-stress-testing.md#资金条件与资产收益的历史验证)，本轮尚未取得实际生产历史序列进行检验。
 
 ## 4. 目前的证据状态与下一轮问题
 
