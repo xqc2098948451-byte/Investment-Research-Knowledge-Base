@@ -12,6 +12,10 @@
 
 [投资哲学](./system/01-investment-philosophy-and-risk-principles.md)贯穿三层；[计算与校验工具](./tools/README.md)用于复算研究中的模型与情景。
 
+## 经济世界观与研究思想
+
+[统一经济世界观](./system/integrated-economic-and-investment-framework.md#统一经济世界观)连接真实资源、主体激励、复杂演化、周期与金融市场；[认识边界与模糊正确](./system/economic-research-methods.md#认识边界与模糊正确)讨论分散知识、有限理性、根本不确定性与自我修正；[投资哲学](./system/01-investment-philosophy-and-risk-principles.md)维护个人核心理念。
+
 ## 阅读入口
 
 **[投资研究三层架构：宏观、微观、交易策略](./system/integrated-economic-and-investment-framework.md#投资研究三层架构)**：理解经济环境、研究资产机会、学习交易方法；投资哲学与市场反馈贯穿三层。

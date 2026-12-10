@@ -20,6 +20,7 @@
 | 如何研究入场、退出、分批、仓位与杠杆风险？ | [价格行为深入研究七](./trading-strategy-methods.md#深入研究七交易执行与仓位管理) |
 | 怎样区分历史盈利、样本外证据和真实优势？ | [价格行为深入研究八](./trading-strategy-methods.md#深入研究八交易策略的验证与复盘) |
 | 价格行为第一轮研究包括哪些主题？ | [八个主题总结与应用方向](./market-price-behavior.md#价格行为第一轮研究总结) |
+| 如何理解经济的复杂演化、局部规律、信息及认识边界？ | [统一经济世界观](./integrated-economic-and-investment-framework.md#统一经济世界观) · [认识边界与模糊正确](./economic-research-methods.md#认识边界与模糊正确) |
 | 如何组织宏观、微观与交易策略知识？ | [投资研究三层架构](./integrated-economic-and-investment-framework.md#投资研究三层架构) |
 | 如何检查经济、产业、融资与资产定价的传导？ | [六项经济与金融传导检查](./integrated-economic-and-investment-framework.md#一核心问题把经济运行与证券投资分开再连接) |
 | 怎样定义研究对象、时间和统计口径？ | [从现象走到可检验解释](./economic-research-methods.md#一从现象走到可检验解释) |
