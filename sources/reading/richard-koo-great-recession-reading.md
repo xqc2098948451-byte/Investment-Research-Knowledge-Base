@@ -396,7 +396,7 @@
 
 ## 第二章第四小节｜要求执行宽松货币政策的呼声显示了对经济衰退本质的无知
 
-作者论证依据电子版约85、86/306页的截图和陪读复盘。书外分析和待验证问题见下文。
+原书材料覆盖数量宽松、信用利差、局部房地产风险及《广场协议》的讨论。
 
 **记忆线索（非原书引文）**：商业银行手里有闲置资金；日本银行购买国债；2006年退出零利率与信用利差扩大；整体物价低迷而局部房地价上涨；1985年《广场协议》后的日元急升。
 
@@ -445,7 +445,7 @@
 
 ## 第三章第一节｜经济学家们为何忽视资产负债表衰退
 
-原书截图约91/303、92/303、93/299页，涉及企业负债最小化、借贷方流动性陷阱和战后财政货币政策史。电子版页数因版本而异。
+原书材料覆盖企业负债最小化、借贷方流动性陷阱和战后财政货币政策史。
 
 **记忆线索（非原文引语）**：企业由利润最大化转为负债最小化；凯恩斯流动性陷阱、费雪债务通缩、伯南克对放贷方约束的分析；日本企业在较高利率时已提前去杠杆；金本位与大萧条；“银行存款是负债”的会计语言。
 
@@ -496,7 +496,7 @@
 
 ## 第三章第二小节｜作为资产负债表衰退的美国大萧条
 
-本节依据读者提供的原书截图（电子阅读位置99/299）和陪读讨论。
+原书材料覆盖美国大萧条期间的存款和货币收缩。作者的历史数字及日本反事实估算尚待复算。
 
 **记忆线索（非原文引语）**：银行危机本身无法解释储蓄减少；177亿美元银行存款减少与15%直接解释；偿还银行贷款会消除存款货币；1937—1938年美国二次衰退与1997年日本桥本改革。
 
@@ -601,13 +601,13 @@
 **复盘结论**：本章值得保留的分析顺序是先识别私人部门的财务约束、借款意愿及需求变化，再评价政策有效性。区分衰退机制的目的不是给经济贴标签，更不是把所有长期低迷归入资产负债表衰退；同一次危机也可能出现主导机制转换。
 
 **原文核对来源（2026-11-25）**：
-- [Wiley：第三章 The Great Depression was a Balance Sheet Recession](https://onlinelibrary.wiley.com/doi/10.1002/9781119199618.ch3)。出版社摘要明确支持两类衰退及不同政策响应；该网页未提供可直接阅读的完整章节。
+- [Wiley：第三章 The Great Depression was a Balance Sheet Recession](https://onlinelibrary.wiley.com/doi/10.1002/9781119199618.ch3)。出版社摘要明确支持两类衰退及不同政策响应。2026-11-25 核对时，将作者的两类衰退与此前陪读的五类分析分开归因。
 - [中文网络转载《大衰退》](https://www.scribd.com/document/826817124)。搜索索引中的对应小节正文可供核对价格黏性、工资刚性与需求收缩的讨论；转载版本与读者所持版本的文字差异及页码未逐一校勘。
 
 
 ## 第四章第一小节｜非传统金融宽松政策的问题
 
-本节根据读者提供的两张原书截图（123/293、128/293）与Wiley英文修订版第四章官方摘要。政策工具清单另参照目录和部分正文，完整论证待核对。
+读者提供的原书材料覆盖通胀目标与央行购买资产，章节主旨参照 Wiley 英文修订版第四章摘要。政策工具清单另参照目录和部分正文，完整论证待核对。
 
 **记忆线索（非原文引语）**：1993年正通胀下的资产负债表不安；央行资产购买与现金流折现估值；香港金融保卫战的跨市场干预。
 
@@ -824,15 +824,11 @@ IMF于1998、1999年的日本第四条款磋商将1997—1998年衰退与财政�
 
 **共同落点**：先识别衰退机制、政策目标与传导渠道，再评价政策的有效性及成本。不能将正常时期的政策原则无条件外推至资产负债表衰退，也不能将作者理论当作排除其他机制的唯一解释。
 
-<details>
-<summary>原书依据、历史研究与核验范围</summary>
+**原书与历史研究**
 
-- 2026-12-05读者上传《银行问题并非导致日本衰退的原因》截图（无核定纸书页码）；本次重新查看。
-- [中文版详细目录](https://opac.ouc.edu.cn/mspace/searchDetailLocal/m03188989b94b44ea9301cc96066eaf1d)及[Wiley第四章官方摘要](https://onlinelibrary.wiley.com/doi/10.1002/9781119199618.ch4)：沿用此前复盘核对线索；本次未重新取得完整章节。
+- 2026-12-05 的原书材料覆盖《银行问题并非导致日本衰退的原因》一段，其余主题的结构参考[中文版详细目录](https://opac.ouc.edu.cn/mspace/searchDetailLocal/m03188989b94b44ea9301cc96066eaf1d)及[Wiley第四章官方摘要](https://onlinelibrary.wiley.com/doi/10.1002/9781119199618.ch4)。
 - [Bayoumi（1999）](https://www.imf.org/en/publications/wp/issues/2016/12/30/the-morning-after-explaining-the-slowdown-in-japanese-growth-in-the-1990-s-2885)、[Woo（1999）](https://www.imf.org/external/pubs/ft/wp/1999/wp9903.pdf)、[Caballero等（2008）](https://doi.org/10.1257/aer.98.5.1943)：2026-12-05核对研究摘要，未独立复现计量结果。
 - IMF日本第四条款磋商公开评估：[1998年8月](https://www.imf.org/en/news/articles/2015/09/28/04/53/pn9860)、[1999年8月](https://www.imf.org/en/news/articles/2015/09/28/04/53/pn9975)、[2001年8月](https://www.imf.org/en/news/articles/2015/09/28/04/53/pn0185)、[2002年8月](https://www.imf.org/en/news/articles/2015/09/28/04/53/pn0285)。2026-12-05核对历史评估；不构成各机制的精确因果分解。
-
-</details>
 
 ## 第五章第一节｜泡沫、资产负债表衰退以及经济周期
 
@@ -890,16 +886,13 @@ IMF于1998、1999年的日本第四条款磋商将1997—1998年衰退与财政�
 
 **复盘落点**：阴阳周期解释财务约束及经济行为为何改变政策传导。识别一国所处阶段，须按部门观察净融资、实际偿债负担、贷款需求与供给、投资回报及资产价格。各阶段的具体指标和跨国适用性仍待检验。
 
-<details>
-<summary>图5-2与书外研究来源</summary>
+**图5-2与书外研究**
 
-- 读者于2026-12-05提供原书图5-2截图并询问理论一致性。阶段编号（0）至（9）据截图记录，纸书页码及版本待核对。此前陪读另检索到英文版第157页片段，完整小节正文仍待核对。
+- 2026-12-05 读者以原书图5-2追问理论一致性。表中阶段（0）至（9）据原图整理。
 - [辜朝明公开演讲资料：Yin Yang Cycle of Bubbles and Balance Sheet Recessions](https://www.nomura.com/europe/resources/upload/Grand_Ballroom_2_Day_3_1400_Richard_Koo_The_World_Balance_Sheet.pdf#page=36)，图35注明来自2008年英文原书第160页，图示文本与读者截图的主干一致。
 - [Drehmann、Borio、Tsatsaronis（2012），Characterising the financial cycle，BIS Working Papers No. 380](https://www.bis.org/publications/working-paper-380-characterising-financial-cycle-dont-lose-sight-medium-term)，2012-06-13发表。
 - [Jordà、Schularick、Taylor（2015），Leveraged Bubbles](https://doi.org/10.1016/j.jmoneco.2015.08.005)，2015年12月发表于 Journal of Monetary Economics；[旧金山联储工作论文摘要](https://www.frbsf.org/research-and-insights/publications/working-papers/2015/08/leveraged-bubbles/)。
 - [Eggertsson、Krugman（2012），Debt, Deleveraging, and the Liquidity Trap: A Fisher-Minsky-Koo Approach](https://doi.org/10.1093/qje/qjs023)，2012-07-24在线发表，载于 Quarterly Journal of Economics 127(3)。以上书外研究于2026-12-05核对公开摘要，未复现计量或完整形式模型。
-
-</details>
 
 ## 第五章第二节｜在“阴”态阶段实行“阳”态政策的错误
 
@@ -909,7 +902,7 @@ IMF于1998、1999年的日本第四条款磋商将1997—1998年衰退与财政�
 
 ### 1. 作者的论证：识别阴阳状态，再评价预算平衡
 
-此前陪读依据中文版目录和英文版第165、166、168、170页的检索片段，将本节归纳为识别阴阳状态、预算平衡的功过及超越盲目信仰三个主题；本次可直接核对的是读者提供的布吕宁及央行独立性两处中文截图。
+中文版目录与英文片段涉及识别阴阳状态、预算平衡的功过及超越盲目信仰；中文原文的直接证据覆盖作者对布吕宁与央行独立性的讨论。
 
 作者强调合成谬误：单个企业偿还债务可以改善其财务状况，但大量企业同时削减支出和还债，会压低其他企业收入及全社会需求。若其他部门没有增加支出，个体的财务修复行为可能使整体经济进一步收缩。
 
@@ -969,17 +962,14 @@ IMF于1998、1999年的日本第四条款磋商将1997—1998年衰退与财政�
 
 阴阳模型提供了识别政策传导变化的起点。在具体历史或现实经济中，需同时判断私人资产负债表、风险调整后投资回报、政府融资能力、货币信用和实际资源约束。政策干预的收益与成本应在可比反事实下评价：既考虑过早紧缩造成的失业和产出损失，也考虑长期扩张带来的财政、金融和通胀压力。
 
-<details>
-<summary>原书位置与书外证据</summary>
+**原书与书外研究**
 
-- 本轮读者提供的布吕宁评价及央行独立性截图，纸书页码待核对；央行截图止于“但是一旦”。此前陪读检索过英文第165、166、168、170页片段；本次重新核对[Wiley第五章摘要](https://doi.org/10.1002/9781119199618.ch5)（2012-01-02在线发布）和[中文版目录](https://search.megbook.com.hk/mall/detail.jsp?proID=3811731)，完整小节及三个下级标题的原文仍待核对。
+- 2026-12-08 核对[Wiley第五章摘要](https://doi.org/10.1002/9781119199618.ch5)（2012-01-02 在线发布）及[中文版目录](https://search.megbook.com.hk/mall/detail.jsp?proID=3811731)。央行独立性段落的后续论证仍待完整原文核对。
 - Ho、Lin、Yeh，[The Borchardt Hypothesis: A Cliometric Reassessment of Germany’s Debt and Crisis during 1930–1932](https://doi.org/10.1017/S0022050722000262)，2022-07-05在线发表，《Journal of Economic History》82(3)。2026-12-08核对研究摘要与正文结论，所述汇率替代政策的结果属于模型反事实。
 - [《中华人民共和国中国人民银行法》2003年修正文本](https://www.mofcom.gov.cn/zcfb/zgdwjjmywg/art/2004/art_cac18b9f7084439496123bbaed27762b.html)，2026-12-08核对第5、7、29条；上述为该版本法定制度的讨论。
 - [BIS 2023年经济年报：Monetary and fiscal policy: safeguarding stability and trust](https://www.bis.org/publications/aer-2023/monetary-fiscal-policy-safeguarding-stability-trust)，货币与财政政策、制度信任的书外研究。
 - 大都会艺术博物馆[古亚述白银借款泥板](https://www.metmuseum.org/art/collection/search/325858)，约公元前20—19世纪；英格兰银行[Money creation in the modern economy](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy)，2014-03-14；[Maddison Project Database 2023](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023?lang=en)，2024年发布。
 - 世界银行[World Development Report 2024: The Middle-Income Trap](https://www.worldbank.org/en/publication/wdr2024)，第1、2章；2026-12-08复核3i框架。
-
-</details>
 
 ## 第五章第三节｜凯恩斯和货币主义者们遗漏的东西
 
@@ -1026,16 +1016,13 @@ IMF于1998、1999年的日本第四条款磋商将1997—1998年衰退与财政�
 
 阴阳周期说明财务状态变化可能改变政策效果；本节将这一判断落实到经济主体的行为假设。分析私人投资为何低迷时，应分别观察预期投资回报、资产负债表压力、借款需求与信用供给，而非仅从利率和货币供应量反推经济行为。参见[第三章第一节对传统经济学解释的讨论](#第三章第一节经济学家们为何忽视资产负债表衰退)和[第五章第一节的理论对照](#第五章第一节泡沫资产负债表衰退以及经济周期)。
 
-<details>
-<summary>原书位置与理论对照来源</summary>
+**原书与理论对照**
 
 - [Wiley第五章摘要](https://doi.org/10.1002/9781119199618.ch5)（2012-01-02在线发布）及[中文版详细目录](https://book.douban.com/subject/3276034/)：2026-12-08核对章节主线与本节下级标题。
 - [英文版第171页对应检索片段（PDF第187页）](https://imp.dayawisesa.com/wp-content/uploads/2023/06/The-Holy-Grail-of-Macroeconomics-Lessons-from-Japans-Great-Recession-Richard-C.-Koo.pdf#page=187)：2026-12-08复核小节开头；完整PDF无法打开，未逐段核对全节。
 - [Richard C. Koo（2013），Balance sheet recession as the ‘other half’ of macroeconomics](https://doi.org/10.4337/ejeep.2013.02.01)，European Journal of Economics and Economic Policies: Intervention，10(2)，136–157页。核对公开摘要；第9、10节相关检索摘录用于理解作者后来的理论阐述。
 - [John Maynard Keynes（1936），The General Theory of Employment, Interest and Money，第22章 Notes on the Trade Cycle](https://www.hetwebsite.net/het/texts/keynes/gt/chap22.htm)：2026-12-08核对正文有关资本边际效率崩溃、预期收益及降息局限的段落。
 - [Eggertsson、Krugman（2012），Debt, Deleveraging, and the Liquidity Trap: A Fisher-Minsky-Koo Approach](https://academic.oup.com/qje/article-abstract/127/3/1469/1924252)，Quarterly Journal of Economics，127(3)，1469–1513页。2026-12-08核对出版社摘要；未独立复现模型。
-
-</details>
 
 ## 第五章第四节｜迈向经济学理论的大一统
 
@@ -1116,39 +1103,13 @@ IS-LM是希克斯（1937）提出的短期宏观均衡框架，研究商品市�
 
 **陪读结论**：将阴阳周期作为解释金融与债务周期、私人行为及政策状态依赖性的子模型。其实际解释力取决于能否识别受损部门的经济权重、投资回报、借款需求与信用供给、风险传导、财政空间及实际资源约束。各部门可能异步，政策也可以同时通过多个渠道发挥作用；所谓理论“大一统”仍需对这些变量建立可观测的识别条件及跨周期反证。
 
-<details>
-<summary>原书位置与理论对照来源</summary>
+**原书与理论对照**
 
-- 2026-12-08读者提供费雪与资产负债表衰退对照段落截图，纸书页码待核对。[英文版第175页的可检索片段（PDF第191页）](https://imp.dayawisesa.com/wp-content/uploads/2023/06/The-Holy-Grail-of-Macroeconomics-Lessons-from-Japans-Great-Recession-Richard-C.-Koo.pdf#page=191)确认全国性泡沫、IS-LM批评及两种行为状态的对应关系。此前复盘使用第174—176页片段；本次未取得完整PDF，表5-3仅保留已讨论的主要项目。
+- 2026-12-08 核对的[英文版第175页](https://imp.dayawisesa.com/wp-content/uploads/2023/06/The-Holy-Grail-of-Macroeconomics-Lessons-from-Japans-Great-Recession-Richard-C.-Koo.pdf#page=191)支持全国性泡沫、IS-LM 批评及两种行为状态的对应关系。
 - 表5-3另参照作者后来文章转载的对照表（注明2009年英文修订版第176页）：[Richard Koo，The world in balance sheet recession: causes, cure, and politics](https://www.researchgate.net/publication/264549159_%27Ethos_and_reform_of_finance_systems_a_tentative_argument%27)中的检索表格摘录；原版表格其余项目待核对。
 - Irving Fisher（1933），[The Debt-Deflation Theory of Great Depressions](https://fraser.stlouisfed.org/title/debt-deflation-theory-great-depressions-3596/fulltext)，Econometrica 1(4)，337–357页；2026-12-08核对第19、24、32—35段，区分一般物价下降与资产价格下降。
 - Richard C. Koo（2013），[Balance sheet recession as the ‘other half’ of macroeconomics](https://ideas.repec.org/a/elg/ejeepi/v10y2013i2p136-157.html)，10(2)，136–157页；2026-12-08核对摘要中的私人部门整体去杠杆条件。相关新凯恩斯主义模型与金融周期研究见[第五章第一节](#第五章第一节泡沫资产负债表衰退以及经济周期)及[第五章第三节](#第五章第三节凯恩斯和货币主义者们遗漏的东西)。
 
-</details>
-
 ## 未读部分与后续阅读边界
 
 第五章第一至第四节已确认读完；第六章及后续章节的阅读进度待确认。
-
-## 来源与记录
-
-来源：读者提供的截图和实际陪读记录。原文覆盖及统计核验范围见下列记录。
-
-<details>
-<summary>展开原书截图位置、核验边界与讨论日期</summary>
-
-- 原书：辜朝明《大衰退：宏观经济学的圣杯》，读者分享的第一章第一小节文字及图1-1，以及第二小节关于经营盈利、净资产受损和隐匿债务问题的截图（电子阅读位置约51、57、59/725和71、73/722，截图总页数有差异，纸书页码待核对）。
-- 读者于2026-11-19确认第一章第一、第二、第三小节已读完，于2026-11-20确认第四小节、第二章第一小节已读完，于2026-11-23确认第二章第二、第三、第四小节已读完，于2026-11-24确认第三章第一节已读，于2026-11-25确认第三章第二、第三小节已读，于2026-11-26确认第四章第一小节已读，于2026-11-27确认第四章第二小节已读，于2026-12-05确认第四章第三小节及第五章第一节已读，截至2026-12-08确认第五章第二至第四节已读。主银行制度、实际利率、日元升值、续贷风险、财政刺激与QE、税种区分、会计与税收、互联网泡沫与次贷危机、广场协议汇率冲击，以及第三章讨论中的金本位、资本回报、财政货币政策边界和银行会计用语等，均为读者实际提出的问题。第二章第一小节的详细论证由陪读复盘整理。
-- 第一章第三、第四小节以及第二章第一小节只有读者确认的标题与对话讨论，没有对应的完整原文或截图；第二章第二小节有税收与桥本改革的原书截图（电子页码约69/317、148/725），但并非全节原文。第二章第三小节有利率及消费税/社保建议的截图（约76/300、78/300）；第二章第四小节有宽松货币政策、信用利差、局部房地产价格和《广场协议》历史讨论的截图（约85/306、86/306），实际章节位置依持有版本目录为准。日方财政/QE政策时间线及书后历史属于陪读中的书外背景，具体数据与因果作用未在本篇独立核验。
-- 第三章第一节的原文截图覆盖《企业负债最小化：被长期遗忘的可能性》《作为借贷方现象的流动性陷阱》及宏观理论史讨论（电子位置约91/303、92/303、93/299）。其中截图明确提到**伯南克（1983）**；此前陪读复盘误称“明斯基”的地方已按所见原文修正。文中关于政策效果与经济史因果归因的进一步评价属于对话分析，尚未完成独立数据检验。
-- 第三章第二小节原书截图（99/299）记录作者对美国大萧条期间银行存款及货币供应收缩的解释；数字已按截图核对，但未独立重算原始历史统计或作者的日本反事实估算。书外机制及美国、日本政策比较的核验来源列于相应小节（2026-11-25核对）。
-- 第三章第三小节于2026-11-25按中文网络转载正文摘录与Wiley官方章节摘要交叉核对；纠正初次复盘将助手的五类分析框架混入作者分类的偏差，未核定读者所持版本的具体页码与逐字原文。
-- 第四章第一小节据2026-11-26读者截图（123/293、128/293）、Wiley第四章官方摘要及香港金管局历史记录整理，记录读者对资产负债表不安综合症与香港金融保卫战的两项疑问。原书全文、版本及其他工具的具体论证待核对。
-- 第四章第二小节于2026-11-28归档。已重新核对中文版详细目录及Wiley官方摘要。英文正文摘录与图4-1沿用前一次陪读概括，原文待重新核对。
-- 第四章第三小节据2026-12-05读者截图及陪读记录整理，完整章节未重新取得；竞争性银行解释及历史冲击的书外证据列于本节折叠来源。
-- 第五章第一节据2026-12-05读者提供的图5-2及陪读讨论整理；已核对相关金融周期、信贷泡沫和去杠杆研究的公开摘要，完整小节正文未取得。
-- 第五章第二节据本轮两处原书截图、实际陪读讨论及2026-12-08重新核对的章节摘要和书外资料整理；完整小节原文待核对。
-- 第五章第三节据2026-12-08读者阅读确认、英文小节开头检索片段及相关理论原文整理；完整小节待核对。凯恩斯原文与后来的债务模型单列为书外理论对照。
-- 第五章第四节据2026-12-08读者阅读确认、费雪对照段落截图及英文第175页检索正文整理；IS-LM为陪读解释，金融体系传染与总需求收缩为讨论修正。全节及表5-3完整原文待核对。
-
-</details>

@@ -14,6 +14,6 @@
 | 外币债务和共同货币约束有什么区别？ | [1997年亚洲危机](./03-historical-banking-and-debt-crises.md#1997年亚洲金融危机外币债务与银行挤兑) · [欧元区主权债务危机](./03-historical-banking-and-debt-crises.md#欧元区主权债务危机制度缺口政策和反事实) |
 | 为什么价格对冲后仍可能缺现金？ | [英国养老金LDI](./03-market-leverage-and-liquidity-cases.md#21-2022年英国养老金ldi危机对冲不等于现金流中性) · [俄罗斯危机与LTCM](./03-market-leverage-and-liquidity-cases.md#1998年俄罗斯金融危机与ltcm本币债务违约收敛交易与尾部损失) |
 
-其余案例与历史联系见[金融系统研究入口](../../framework/03-credit-and-systemic-risk.md#研究入口与日期快照截至2026-11-17)和[跨危机比较](./03-historical-banking-and-debt-crises.md#跨危机联系与周期嵌套)。候选案例与已讨论案例的进度以正文标记为准。
+历次危机的联系见[跨危机比较](./03-historical-banking-and-debt-crises.md#跨危机联系与周期嵌套)。候选案例与已讨论案例的进度以正文标记为准。
 
 [来源目录](../README.md) · [通用风险方法](../../framework/03-credit-and-systemic-risk.md#通用金融风险分析损失现金流与金融网络) · [现实压力情景](../../topics/risk-scenarios.md)

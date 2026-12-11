@@ -88,7 +88,7 @@
 
 从一个真实市场问题出发，结合价格结构、金融定价、经济解释和风险边界，围绕专题直接补充相关金融基础和关键机制，按需查阅[金融与经济基础](./framework/04-asset-pricing-and-rates.md#金融与经济基础从知识到市场问题)与[价格行为](./framework/06-price-action.md#价格行为与技术分析市场事实背景和验证)，具体示例见[市场应用学习](./framework/01-worldview-and-methods.md#边学边用经济理论资产定价与技术分析)。
 
-开放研究按问题继续：[期权学习衔接](./framework/07-options.md#七后续学习衔接) · [价格行为八主题总结](./framework/06-price-action.md#价格行为第一轮研究总结) · [个人学习参考路线](./framework/05-investment-philosophy-and-portfolio.md#9-投资能力补充路线)。
+[期权无套利定价](./framework/07-options.md#三无套利复制组合与二叉树) · [价格行为八主题总结](./framework/06-price-action.md#价格行为第一轮研究总结) · [投资研究三层架构](./framework/01-worldview-and-methods.md#投资研究三层架构)
 
 | 个人关注资产 | 知识查询入口 | 可继续学习的知识 |
 | --- | --- | --- |
@@ -107,12 +107,10 @@
 ## 目录与维护
 
 <details>
-<summary>维护规则、模板与相关独立仓库</summary>
+<summary>维护规则与相关独立仓库</summary>
 
 [专题研究索引](./topics/README.md) · [通用方法索引](./framework/README.md) · [维护规则](./AGENTS.md)
 
-[陪读模板](./sources/reading/_TEMPLATE.md) · [独立研究模板](./topics/_TEMPLATE.md)
-
-[市场数据](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment) · [个人资产管理](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md)
+[市场数据](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment) · [个人资产管理](https://github.com/xqc2098948451-byte/Personal-Asset-Management) · [产品治理](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md)
 
 </details>

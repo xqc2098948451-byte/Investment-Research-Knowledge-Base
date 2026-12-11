@@ -47,7 +47,7 @@
 | 个人投资问题如何从市场观察调用理论？ | [市场反应优先原则](./05-investment-philosophy-and-portfolio.md#市场反应优先原则) |
 | 个人常规投资关注哪些资产？（不限制理论研究对象） | [有限投资标的池](./05-investment-philosophy-and-portfolio.md#8-有限投资标的池) |
 
-[投资能力补充路线](./05-investment-philosophy-and-portfolio.md#9-投资能力补充路线)按问题查阅。事实、案例和研究进展见[各专题](../topics/README.md)。
+事实与案例见[专题研究](../topics/README.md)。
 
 ## 用方法读一个案例
 

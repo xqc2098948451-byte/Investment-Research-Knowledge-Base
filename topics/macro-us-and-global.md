@@ -182,7 +182,7 @@ flowchart LR
 
 > 截至2026-11-11。研究美国财政、债务和AI生产率的潜在传导，依据[金融周期研究](../framework/03-credit-and-systemic-risk.md)和[AI资本周期研究](industry-ai-cycle.md)中的相关讨论。
 
-### 研究快照（非实时评级）
+### 美国宏观快照
 
 | 议题 | 已讨论 | 尚需检验 |
 | --- | --- | --- |

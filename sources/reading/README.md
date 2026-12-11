@@ -15,4 +15,4 @@
 - **人口与空间**。从[七章共同命题](./08-great-cities-spatial-economics-and-debt.md#第二部分七章共同命题原第127节)进入[中国人口空间研究](../../topics/china-urbanization-metropolitan-concentration-2026.md#研究问题与当前结论)。
 - **历史经验的边界**。从[证实偏差的读后讨论](./10-black-swan-reading-plan-and-uncertainty.md#第五章不能只靠过去的经验来判断证实偏差)进入书外的[因果识别与历史比较](../../framework/01-worldview-and-methods.md#六因果识别与历史比较)。继续跟读可查[《黑天鹅》阅读计划](./10-black-swan-reading-plan-and-uncertainty.md#第二部分阅读优先级和未读章节计划不代表完成)。
 
-[仓库首页](../../README.md) · [陪读模板](./_TEMPLATE.md) · [跨专题框架](../../framework/01-worldview-and-methods.md#经济运行金融周期与投资判断统一研究框架)
+[仓库首页](../../README.md) · [陪读写作规则](../../AGENTS.md#3-陪读写作结构记忆线索优先) · [跨专题框架](../../framework/01-worldview-and-methods.md#经济运行金融周期与投资判断统一研究框架)
