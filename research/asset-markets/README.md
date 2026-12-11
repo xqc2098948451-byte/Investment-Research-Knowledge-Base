@@ -12,6 +12,7 @@
 | 国债研究先看哪些市场指标，再如何解释？ | [市场反应优先的国债研究](./asset-markets-and-pricing-research.md#11-市场反应优先的国债研究) |
 | 国债收益率的历史中枢会变化吗，如何理解均值回归？ | [国债收益率的历史周期与均值回归](./asset-markets-and-pricing-research.md#12-国债收益率的历史周期与均值回归) |
 | 为什么国债会出现极端亏损？如何理解肥尾与流动性风险？ | [国债极端行情与肥尾风险](./asset-markets-and-pricing-research.md#13-国债极端行情与肥尾风险) |
+| 怎样从经济数据合成长期利率，并与市场定价对比？ | [长期利率拆解与双轨定价分析](./asset-markets-and-pricing-research.md#15-长期利率拆解与双轨定价分析) |
 | 如何比较国债的实际收益、骑乘收益、期限风险和其他资产机会成本？ | [国债相对估值与风险收益关系](./asset-markets-and-pricing-research.md#14-国债相对估值与风险收益关系) |
 | 产业增长怎样传到股票、红利资产和行业ETF？ | [股票、行业指数和ETF回报](./asset-markets-and-pricing-research.md#2-股票市场与行业etf产业增长如何进入投资者回报) |
 | ETF成交、一级申赎与强制卖盘有何差异？ | [持仓集中、ETF赎回与非自愿卖盘](./asset-markets-and-pricing-research.md#21-2026-11-11持仓集中etf赎回与非自愿卖盘) |

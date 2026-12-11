@@ -236,6 +236,8 @@ flowchart TB
 
 </details>
 
+**利率专题的跨层实例（2026-12-11）**：从市场异常出发拆解未来利率预期与风险补偿；另由宏观基本面和金融供需估算利率区间，比较市场价格与模型差异，保留未识别残差。完整定义、数据、竞争解释和历史演示统一维护于[长期利率拆解与双轨定价分析](../research/asset-markets/asset-markets-and-pricing-research.md#15-长期利率拆解与双轨定价分析)，不将尚未验证的合成模型作为交易规则。
+
 通用工具的**唯一详细定义位置**：[经济研究方法](./economic-research-methods.md)、[经济机制](./economic-mechanisms.md)、[金融风险方法](./financial-risk-methods.md)；专题指标及压力情景仍由[05风险监测](../research/tracking/05-risk-monitoring-and-stress-testing.md)维护。本篇只给出使用顺序及跨层联动，不复制它们的完整推导。
 
 ## 八、学习成果与研究缺口｜2026-11-16核对
