@@ -9,10 +9,10 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "learning" / "finance" / "scripts"))
 from validate_repo import markdown_links, heading_anchors, SKIP_DIRS, without_code
 
-STYLE_LINE_LIMIT = 600
 STYLE_OPENING_LINES = 15
 STYLE_MARKER_THRESHOLD = 3
 DEFENSIVE_MARKERS = re.compile(r"不是|并非|不等于|不意味着|不代表|不构成|不能|不应|不要|而非")
+GITHUB_REPOSITORY_PATH = "/xqc2098948451-byte/Investment-Research-Knowledge-Base/"
 
 
 def repository_paths(root):
@@ -41,14 +41,24 @@ def validate(root):
             except ValueError:
                 errors.append(f"{location}: invalid link {dest}")
                 continue
-            if parts.scheme in {"http", "https", "mailto", "tel", "data"} or dest.startswith("//"):
+            same_repository = False
+            if parts.hostname == "github.com" and parts.path.lower().startswith(GITHUB_REPOSITORY_PATH.lower()):
+                view, _, ref_and_path = parts.path[len(GITHUB_REPOSITORY_PATH):].partition("/")
+                ref, _, github_path = ref_and_path.partition("/")
+                same_repository = view in {"blob", "tree"} and ref == "main"
+            if not same_repository and (
+                parts.scheme in {"http", "https", "mailto", "tel", "data"} or dest.startswith("//")
+            ):
                 continue
-            decoded = unquote(parts.path)
+            decoded = unquote(github_path if same_repository else parts.path)
             links += 1
-            if parts.scheme or decoded.startswith(("/", "\\")):
+            if (parts.scheme and not same_repository) or decoded.startswith(("/", "\\")):
                 errors.append(f"{location}: nonrelative link {dest}")
                 continue
-            target = Path(os.path.abspath(p.parent / decoded)) if decoded else p
+            if same_repository:
+                target = Path(os.path.abspath(root / decoded))
+            else:
+                target = Path(os.path.abspath(p.parent / decoded)) if decoded else p
             resolved = target.resolve()
             if not target.is_relative_to(root) or not resolved.is_relative_to(root):
                 errors.append(f"{location}: link outside repository {dest}")
@@ -62,7 +72,7 @@ def validate(root):
 
 
 def style_warnings(root):
-    """Flag long research/reading files and dense opening negation for review."""
+    """Flag dense opening negation for review."""
     root = Path(root).resolve()
     warnings = []
     for path in sorted(repository_paths(root)):
@@ -70,8 +80,6 @@ def style_warnings(root):
             continue
         relative = path.relative_to(root)
         lines = path.read_text(encoding="utf-8-sig").splitlines()
-        if relative.parts[0] in {"research", "reading"} and len(lines) > STYLE_LINE_LIMIT:
-            warnings.append(f"{relative.as_posix()}: {len(lines)} lines (over {STYLE_LINE_LIMIT})")
         opening = without_code("\n".join(lines[:STYLE_OPENING_LINES]))
         marker_count = len(DEFENSIVE_MARKERS.findall(opening))
         if marker_count >= STYLE_MARKER_THRESHOLD:

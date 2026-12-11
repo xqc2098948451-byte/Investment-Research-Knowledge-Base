@@ -24,24 +24,44 @@ class RepositoryTests(unittest.TestCase):
             n,links,errors=validate(root)
             self.assertEqual((n,links,len(errors)),(1,1,1))
 
-    def test_style_warnings_line_limit_and_scope(self):
+    def test_same_repository_github_links(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            for relative_path, length in (
-                ("research/nested/long.md", 601),
-                ("reading/limit.md", 600),
-                ("system/long.md", 601),
-                ("research/__pycache__/ignored.md", 601),
+            framework = root / "framework"
+            framework.mkdir()
+            (framework / "methods.md").write_text("# 研究方法\n", encoding="utf-8")
+            github = "https://github.com" + repository.GITHUB_REPOSITORY_PATH
+            (root / "README.md").write_text(
+                f"[valid]({github}blob/main/framework/methods.md#研究方法)\n"
+                f"[bad anchor]({github}blob/main/framework/methods.md#missing)\n"
+                f"[bad path]({github}tree/main/missing)\n"
+                f"[historical]({github}blob/other/framework/old.md#historical)\n"
+                "[external](https://github.com/someone/another-repo/blob/main/old.md)\n",
+                encoding="utf-8",
+            )
+
+            count, links, errors = validate(root)
+
+            self.assertEqual((count, links), (2, 3))
+            self.assertEqual(len(errors), 2)
+            self.assertIn("missing Markdown anchor", errors[0])
+            self.assertIn("missing or case-mismatched path", errors[1])
+
+    def test_long_documents_do_not_trigger_style_warnings(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for relative_path in (
+                "framework/long.md",
+                "topics/nested/long.md",
+                "sources/reading/long.md",
             ):
                 path = root / relative_path
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text("正文\n" * length, encoding="utf-8")
+                path.write_text("正文\n" * 1200, encoding="utf-8")
 
             warnings = repository.style_warnings(root)
 
-            self.assertEqual(len(warnings), 1)
-            self.assertIn("research/nested/long.md", warnings[0])
-            self.assertIn("601", warnings[0])
+            self.assertEqual(warnings, [])
 
     def test_style_warnings_opening_marker_threshold(self):
         with tempfile.TemporaryDirectory() as directory:

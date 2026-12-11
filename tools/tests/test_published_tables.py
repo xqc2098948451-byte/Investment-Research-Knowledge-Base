@@ -6,7 +6,7 @@ import unittest
 from tools.calculators import population_share
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE = ROOT / "research/macro/china/china-urbanization-metropolitan-concentration-2026.md"
+SOURCE = ROOT / "topics/china-urbanization-metropolitan-concentration-2026.md"
 
 
 class PublishedTableTests(unittest.TestCase):

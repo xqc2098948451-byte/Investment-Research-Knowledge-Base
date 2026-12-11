@@ -14,6 +14,8 @@ python -m tools.calculators --help
 
 工具输出原始参数与结果，AI解释单位、数据观察日、来源和适用边界；研究中的公式保留供理解/审计，重复算术交给工具。没有工具执行条件时，不将未计算结果写成已验证。
 
+[框架](../framework/README.md)维护可复用的模型与适用条件，[专题](../topics/README.md)保留观测口径、输入值及情景表，[来源](../sources/README.md)保留原始出处。复算[人口情景表](../topics/china-urbanization-metropolitan-concentration-2026.md)的回归测试会核对已发布数值。
+
 | 功能 | 操作名 | 输入边界 |
 | --- | --- | --- |
 | 实际回报、债务率、人口情景 | real_return / debt_ratio_next / population_share | 债务率采用期末GDP口径基本盈余、无存量流量调整；人口为条件情景 |
@@ -37,6 +39,6 @@ python -m unittest discover -s tools/tests -v
 (cd learning/price-action && python scripts/validate_repository.py && python -m unittest discover -s scripts -p 'test_*.py' -v)
 ~~~
 
-[全仓库CI](../.github/workflows/validate-learning.yml)执行上述结构与测试；根校验覆盖全部 Markdown 本地路径和可解析标题锚点，未联网核验外部来源、完整渲染或所有理论陈述。回归测试覆盖本轮人口、债券、反向估值及资金缺口等计算；公式变更须同步更新对应正文与测试。
+[全仓库CI](../.github/workflows/validate-learning.yml)执行上述结构校验与测试。根校验离线检查 Markdown 相对路径、同仓库 GitHub `main` 文档链接和可解析锚点。文风仅提示正文开头集中出现的防御性否定措辞，篇幅由论证需要决定。回归测试覆盖人口、债券、反向估值及资金缺口等计算，公式变更须同步更新对应正文与测试。
 
 [返回首页](../README.md)
