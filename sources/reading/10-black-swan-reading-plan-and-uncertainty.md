@@ -482,7 +482,7 @@
 
 - 书籍的认识论、概率分布和作者论证留在本文件；已经形成并确认的稳定投资纪律见 [01 投资哲学与风险纪律](../../framework/05-investment-philosophy-and-portfolio.md)，不直接根据读书计划改写纪律。
 - 金融危机传播、杠杆及偿付能力机制见 [03 金融周期与资产负债表风险](../../framework/03-credit-and-systemic-risk.md)；AI基础设施与商业化错配见 [04 技术革命与AI资本周期](../../topics/industry-ai-cycle.md)。
-- 可事前观察的流动性、信用和压力测试指标见[当前风险监测](../../topics/risk-scenarios.md#二核心指标口径与反证)；研究假设与待解问题见[AI产业问题池](../../topics/industry-ai-cycle/04-ai-research-questions-and-evidence.md#92-研究问题池2026-11-11基线)。
+- 可事前观察的流动性、信用和压力测试指标见[当前风险监测](../../topics/risk-scenarios.md#二核心指标口径与反证)，研究假设与待解问题见[AI 产业待验证问题](../../topics/industry-ai-cycle.md#待验证问题)。
 
 </details>
 

@@ -35,10 +35,8 @@ python -m tools.calculators --help
 ~~~bash
 python -m tools.validation.repository
 python -m unittest discover -s tools/tests -v
-(cd learning/finance && python scripts/validate_repo.py && python -m unittest discover -s tests -v)
-(cd learning/price-action && python scripts/validate_repository.py && python -m unittest discover -s scripts -p 'test_*.py' -v)
 ~~~
 
-[全仓库CI](../.github/workflows/validate-learning.yml)执行上述结构校验与测试。根校验离线检查 Markdown 相对路径、同仓库 GitHub `main` 文档链接和可解析锚点。文风仅提示正文开头集中出现的防御性否定措辞，篇幅由论证需要决定。回归测试覆盖人口、债券、反向估值及资金缺口等计算，公式变更须同步更新对应正文与测试。
+[全仓库 CI](../.github/workflows/validate-learning.yml)执行上述两项检查。仓库校验仅用 Python 标准库离线检查 Markdown 相对路径、同仓库 GitHub `main` 文档链接和可解析锚点，并汇总错误与文风提示。回归测试覆盖人口、债券、反向估值及资金缺口等计算，公式变更须同步更新对应正文与测试。
 
 [返回首页](../README.md)

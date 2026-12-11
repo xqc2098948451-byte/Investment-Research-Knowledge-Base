@@ -135,7 +135,7 @@
 
 股票指数专题直接接续[股票指数与红利研究](../topics/market-cases/equity-indexes-and-dividends.md)，不先拆成独立金融基础课。其他方向按需要交叉展开；真实市场观察、风险情景与复盘贯穿学习。原国债和技术分析知识继续按需调用。
 
-**资料入口**。框架内可进一步查[金融与经济基础](./04-asset-pricing-and-rates.md#金融与经济基础从知识到市场问题)、[资产定价与利率](./04-asset-pricing-and-rates.md)及[价格行为与技术分析](./06-price-action.md#价格行为与技术分析市场事实背景和验证)。实际市场研究见[专题](../topics/README.md)，原始资料见[来源](../sources/README.md)，课程、知识卡及进度见[学习目录](../learning/README.md)。市场采集与行情档案由[financial-monitoring-and-status-assessment](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment)维护，实际账户、产品规则与资产管理由[Personal-Asset-Management](https://github.com/xqc2098948451-byte/Personal-Asset-Management)独立治理。
+**资料入口**。框架内可进一步查[金融与经济基础](./04-asset-pricing-and-rates.md#金融与经济基础从知识到市场问题)、[资产定价与利率](./04-asset-pricing-and-rates.md)及[价格行为与技术分析](./06-price-action.md#价格行为与技术分析市场事实背景和验证)。实际市场研究见[专题](../topics/README.md)，原始资料见[来源](../sources/README.md)。市场采集与行情档案由[financial-monitoring-and-status-assessment](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment)维护，实际账户、产品规则与资产管理由[Personal-Asset-Management](https://github.com/xqc2098948451-byte/Personal-Asset-Management)独立治理。
 
 ---
 

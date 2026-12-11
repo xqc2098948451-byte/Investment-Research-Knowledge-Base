@@ -18,7 +18,7 @@
 | --- | --- |
 | 宏观 | [经济运行机制](./framework/02-macro-and-mechanisms.md) · [国别宏观](./topics/README.md#国别宏观) · [国际经济](./topics/macro-us-and-global.md#国际经济与跨境传导) · [产业](./topics/industry-ai-cycle.md#跨国产业与ai) · [金融系统](./sources/cases/README.md) |
 | 微观 | [资产定价](./framework/04-asset-pricing-and-rates.md) · [股票指数与红利](./topics/market-cases/equity-indexes-and-dividends.md) · [黄金](./topics/market-cases/gold-pricing.md) · [市场价格行为](./framework/06-price-action.md#价格行为与技术分析市场事实背景和验证) · [金融基础](./framework/04-asset-pricing-and-rates.md#金融与经济基础从知识到市场问题) |
-| 交易策略 | [交易方法与策略检验](./framework/06-price-action.md#交易方法与策略检验) · [价格行为课程](./learning/price-action/README.md) · [风险方法](./framework/03-credit-and-systemic-risk.md#通用金融风险分析损失现金流与金融网络) · [市场应用学习](./framework/01-worldview-and-methods.md#边学边用经济理论资产定价与技术分析) |
+| 交易策略 | [交易方法与策略检验](./framework/06-price-action.md#交易方法与策略检验) · [风险方法](./framework/03-credit-and-systemic-risk.md#通用金融风险分析损失现金流与金融网络) · [市场应用学习](./framework/01-worldview-and-methods.md#边学边用经济理论资产定价与技术分析) |
 
 [投资哲学](./framework/05-investment-philosophy-and-portfolio.md)贯穿三层；[计算与校验工具](./tools/README.md)用于复算研究中的模型与情景。
 
@@ -30,7 +30,7 @@
 
 **[投资研究三层架构：宏观、微观、交易策略](./framework/01-worldview-and-methods.md#投资研究三层架构)**：理解经济环境、研究资产机会、学习交易方法；投资哲学与市场反馈贯穿三层。
 
-**[专题研究式学习原则](./framework/01-worldview-and-methods.md#学习原则)** · [统一知识检索与可选正式课程](./learning/README.md)
+**[专题研究式学习原则](./framework/01-worldview-and-methods.md#学习原则)**
 
 [市场案例](./topics/market-cases/README.md) · [历史案例](./sources/cases/README.md) · [书籍陪读](./sources/reading/README.md)
 
@@ -113,6 +113,6 @@
 
 [陪读模板](./sources/reading/_TEMPLATE.md) · [独立研究模板](./topics/_TEMPLATE.md)
 
-[统一学习目录](./learning/README.md) · [金融学习进度](./learning/finance/PROGRESS.md) · [价格行为学习状态](./learning/price-action/LEARNING_STATE.json) · [市场数据](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment) · [个人资产管理](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md)
+[市场数据](https://github.com/xqc2098948451-byte/financial-monitoring-and-status-assessment) · [个人资产管理](https://github.com/xqc2098948451-byte/Personal-Asset-Management/blob/main/docs/PROJECT_GOVERNANCE.md)
 
 </details>

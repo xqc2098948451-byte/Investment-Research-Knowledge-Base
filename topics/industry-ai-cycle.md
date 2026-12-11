@@ -4,7 +4,7 @@
 
 商业化看外部客户的真实付费与续约，资本回报看实际利用率、设备更新和项目现金回收。技术走向成熟时，投资仍可能跑在付费需求前面，估值和融资风险取决于回款、成本、合同和到期结构。
 
-[估值、融资与信用风险](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md) · [技术革命与跨产业对照](./industry-ai-cycle/04-technology-cycles-and-industry-comparisons.md) · [研究问题和证据索引](./industry-ai-cycle/04-ai-research-questions-and-evidence.md)
+[估值、融资与信用风险](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md) · [技术革命与跨产业对照](./industry-ai-cycle/04-technology-cycles-and-industry-comparisons.md) · [待验证问题](#待验证问题)
 
 ## 研究快照｜截至2026-11-11
 
@@ -18,9 +18,9 @@
 | **资本市场与信用风险** | 估值集中、共同持仓、债券及SPV的融资结构值得跟踪 | 强制抛售、主动减投和系统性信用事件是否发生以及彼此如何传导 |
 | **宏观接口（另文）** | AI可能提高生产率、影响收入分配和美国税基 | 国别政策、税基和主权债务的详细讨论见[美国宏观](macro-us-and-global.md#美国宏观研究财政债务收入与ai生产率)，不由本篇主线作结论 |
 
-**本期研究重点**：AI-Q-001（巨头资本开支）、AI-Q-003（终端付费）、AI-Q-004（设备更新和投资回收）、AI-Q-006（信用传染）。其余问题见[问题池](./industry-ai-cycle/04-ai-research-questions-and-evidence.md#92-研究问题池2026-11-11基线)。
+**本期研究重点**为巨头资本开支、终端付费、设备更新与投资回收，以及信用传染。
 
-**证据及反证入口**：[企业财务和融资](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md#611-2026-11-11经营现金流资本开支与债权成本的三层检验)；[股权/实体/信用分支](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md#612-2026-11-11ai泡沫调整的信息传导估值资本开支和信用不是同一层)；[研究问题及反证](./industry-ai-cycle/04-ai-research-questions-and-evidence.md#92-研究问题池2026-11-11基线)。
+**证据及反证入口**　[企业财务和融资](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md#611-2026-11-11经营现金流资本开支与债权成本的三层检验) · [股权、实体与信用分支](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md#612-2026-11-11ai泡沫调整的信息传导估值资本开支和信用不是同一层) · [待验证问题](#待验证问题)
 
 融资合同、估值和信用传导见[AI 估值、融资与信用风险](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md)，铁路、互联网及其他行业见[技术革命与跨产业对照](./industry-ai-cycle/04-technology-cycles-and-industry-comparisons.md)。
 
@@ -453,7 +453,7 @@ AI基础设施的建设需求与资本投入仍是重要产业驱动；模型与
 
 **失效与复核条件**：客户取消/延后CapEx、设备新订单及毛利预期下修、GPU/数据中心利用率恶化、租赁价格或设备残值下降、终端客户的独立付费与实际ROI不达标、外部债务到期及再融资恶化。如果这些条件形成持续组合，须重新评估阶段；相反，如果大量应用实现正向FCF及可持续ROIC，则上调商业化成熟度。
 
-应用机制见第 3—4 节，融资机制见[估值、融资与信用风险](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md)。指标和反证入口见[05 核心指标](risk-scenarios.md#二核心指标口径与反证)及[研究问题池](./industry-ai-cycle/04-ai-research-questions-and-evidence.md#92-研究问题池2026-11-11基线)。
+应用机制见第 3—4 节，融资机制见[估值、融资与信用风险](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md)。指标和反证入口见[05 核心指标](risk-scenarios.md#二核心指标口径与反证)及[待验证问题](#待验证问题)。
 
 两个日期表示不同观察期，不能当成同日行情更新；新证据直接更新本篇的当前认识及反证，并注明实际数据日期，旧版本由Git查阅。
 
@@ -474,6 +474,17 @@ AI投资者财富、就业收入及消费之间可能并不同步；但**社会�
 #### 7.5 2026-11-11｜AI生产率、税基与美国政府债务的双向作用
 
 本节是**产业与国别宏观接口**，不再在AI产业正文重复推导政府债务或财政税基。详细的2026-11-11机制、反方情景及历史来源已经整理到[美国宏观财政与AI生产率](macro-us-and-global.md#美国宏观研究财政债务收入与ai生产率)；本篇继续跟踪终端付费、建设回报和融资现金流，它们是后续宏观效应可能成立的必要但非充分条件。
+
+## 待验证问题
+
+以 2026-11-11 的研究为基线，纳入 2026-11-12 的历史扩散、商业化融资和资本开支研究，以及 2026-11-19 的 B 端付费与设备更新研究。用同一主体、期间和口径对齐事前可见的订单取消或延期、实际回款、租价、经营现金流、到期付款与基金流动性，检验共同冲击、反向因果和传导时滞。[指标口径与反证](risk-scenarios.md#二核心指标口径与反证)
+
+- **终端需求与盈利预期**（AI-Q-003、AI-Q-010、AI-Q-011）。独立客户的实付、续约和净现金 ROI 能否支撑上游订单及主要运营商的盈利预期？穿透供应商出资与采购关系，对齐订单履约、关联交易、股权减值、租价、利用率、竞争者扩产和可比分母。比较 PE 下降究竟源于可持续盈利，还是依赖融资的客户贡献了暂时性盈利。资产稀缺对风险溢价的影响与项目长期 ROIC 分别检验。[B 端反向估值](risk-scenarios.md#33-b端实际付费与反向估值压力测试)
+- **资本开支与现金约束**（AI-Q-001、AI-Q-009）。龙头 FCF 转负可能源于可撤销的超前投资，也可能源于刚性付款承诺超过可用现金。按公司核对经营现金流质量、不可撤销付款、取消代价和增量 ROIC。若 CapEx 停增或收缩，按统一口径核对上游营收暴露、增量毛利、成本弹性、盈利预期和估值，并将订单、利润、股价与逐期偿债分开测算。[融资情景](risk-scenarios.md#三压力测试偿付能力资金期限与传染网络)
+- **设备经济寿命与偿付**（AI-Q-004、AI-Q-012）。比较 GPU 不同代际的单任务成本、性能、实际租金、残值、折旧、合同期限和实际更新 CapEx，检验回本期是否超过经济寿命。将回款和更新支出对齐 2027—2030 年偿付日，核对可再融资比例与利差。未来迭代速度以实测任务性能和成本检验。[GPU 经济寿命](#48-gpu经济寿命与技术更新约束)
+- **集中持仓与信用传染**（AI-Q-002、AI-Q-006）。检验持仓集中和利差扩大是否同受风险偏好冲击，或已出现保证金、ETF 一级申赎、主经纪商融资与承接深度变化引发的强制卖压。项目损失的信用传导另核 SPV 和租赁追索权、到期集中度、担保触发、债权人杠杆与银行敞口。[估值、融资与信用风险](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md)
+- **美国生产率、税基与债务**（AI-Q-005）。核对跨行业实际生产率如何转化为名义税基，并把基本财政赤字和有效国债利率纳入同一期债务测算。[美国宏观](macro-us-and-global.md#美国宏观研究财政债务收入与ai生产率)
+- **技术扩散与商业化条件**（AI-Q-007、AI-Q-008）。用同口径的参与国数量、集中度、贸易与 FDI、研发投入、采用滞后和使用强度，检验全球化的独立贡献及技术、制度差异。按企业融资阶段、首批付费客户地域、留存、ROI、跨国销售与退出记录，检验 VC 和领先用户能否改善商业化筛选，以及海外客户何时能替代大型本土市场。比较时考虑研究基础、收入水平、产业类型和反向因果。[技术扩散](./industry-ai-cycle/04-technology-cycles-and-industry-comparisons.md#24-2026-11-12全球化技术扩散与前沿技术的国别集中度) · [早期商业化](#38-风险投资早期用户与技术商业化的本土市场)
 
 ## G. 来源时点与版本记录
 
@@ -504,9 +515,8 @@ AI投资者财富、就业收入及消费之间可能并不同步；但**社会�
 | 再看估值与产业融资风险 | [C. 产业估值、融资结构与风险传导](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md#c-产业估值融资结构与风险传导) | 原5、6节 |
 | 查看国别宏观接口 | [D. 产业研究如何连接国别宏观](#d-产业研究如何连接国别宏观) | 原7.1、7.2、7.5节 |
 | 对照反例 | [E. 历史参照与跨产业反例](./industry-ai-cycle/04-technology-cycles-and-industry-comparisons.md#e-历史参照与跨产业反例) | 原2、8节 |
-| 继续研究 | [F. 开放问题与证伪计划](./industry-ai-cycle/04-ai-research-questions-and-evidence.md#f-开放问题与证伪计划) | 原9节 |
+| 继续研究 | [待验证问题](#待验证问题) | 原9节 |
 | 查证与版本 | [G. 来源时点与版本记录](#g-来源时点与版本记录) | 原10节 |
-| 查旧索引 | [H. 研究对象索引与兼容引用](./industry-ai-cycle/04-ai-research-questions-and-evidence.md#h-研究对象索引与兼容引用) | 原14个节点ID |
 
 ## AI研究总图
 
@@ -556,8 +566,6 @@ flowchart TB
 
 **2026-11-12新增讨论**：[技术革命的参与国、全球化与技术扩散](./industry-ai-cycle/04-technology-cycles-and-industry-comparisons.md#24-2026-11-12全球化技术扩散与前沿技术的国别集中度)，以及[风险资本、早期用户和国内外商业化市场](#38-风险投资早期用户与技术商业化的本土市场)。并新增[产业链利润/资本承担者](#47-2026-11-12ai产业链利润实现资本开支和终端付款的位置)、[循环融资与PE分母质量](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md#613-2026-11-12循环融资pe分母质量与资产荒的解释边界)、[2000年互联网泡沫时间线](./industry-ai-cycle/04-technology-cycles-and-industry-comparisons.md#25-2026-11-122000年互联网泡沫的时序机构反应与ai可比性)。新结论与已有问题池融合，原始财报时间不变。
 
-**研究索引**：原有14个节点见[H节](./industry-ai-cycle/04-ai-research-questions-and-evidence.md#h-研究对象索引与兼容引用)，可查原讨论与相关监测项。
-
 新增研究问题时记录提出日期、已有证据与替代解释，按证据更新对应机制。研究范围发生变化时更新地图。
 
 </details>
@@ -601,7 +609,7 @@ flowchart LR
 
 ## 跨国产业与AI
 
-[AI商业化与资本周期](./industry-ai-cycle.md) · [估值、融资与信用风险](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md) · [技术革命与跨产业对照](./industry-ai-cycle/04-technology-cycles-and-industry-comparisons.md) · [研究问题与证据索引](./industry-ai-cycle/04-ai-research-questions-and-evidence.md)
+[估值、融资与信用风险](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md) · [技术革命与跨产业对照](./industry-ai-cycle/04-technology-cycles-and-industry-comparisons.md)
 
 | 我想查什么 | 直达研究 |
 | --- | --- |
@@ -612,6 +620,6 @@ flowchart LR
 | 合同、回款与债务到期怎样对齐？ | [商业化与再融资验证窗口](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md#614-2026-11-18商业化兑现债务到期与20272030年验证窗口) |
 | 收入不及预期可能沿哪些独立或叠加路径扩散？ | [五条非确定性演化路径](./industry-ai-cycle/04-ai-valuation-financing-and-credit-risk.md#615-收入不及预期的多路径演化) |
 | 铁路、互联网及其他行业提供什么对照？ | [历史参照与跨产业反例](./industry-ai-cycle/04-technology-cycles-and-industry-comparisons.md#e-历史参照与跨产业反例) |
-| 哪些产业判断已有证据，哪些仍待反证？ | [现有研究快照](#研究快照截至2026-11-11) · [开放问题与证伪计划](./industry-ai-cycle/04-ai-research-questions-and-evidence.md#f-开放问题与证伪计划) |
+| 哪些产业判断已有证据，哪些仍待反证？ | [现有研究快照](#研究快照截至2026-11-11) · [待验证问题](#待验证问题) |
 
 [研究目录](README.md) · [市场定价](market-cases/README.md) · [经营与融资指标](risk-scenarios.md#风险监测与压力测试)

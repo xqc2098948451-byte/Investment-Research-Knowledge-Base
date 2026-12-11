@@ -1,18 +1,114 @@
 """Check Markdown links and anchors and report advisory style warnings."""
+
+from collections import Counter
 from pathlib import Path
 import os
 import re
-import sys
+import unicodedata
 from urllib.parse import urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "learning" / "finance" / "scripts"))
-from validate_repo import markdown_links, heading_anchors, SKIP_DIRS, without_code
+SKIP_DIRS = {'.git', '.task', '.superpowers', '__pycache__', '.venv', 'venv'}
 
 STYLE_OPENING_LINES = 15
 STYLE_MARKER_THRESHOLD = 3
 DEFENSIVE_MARKERS = re.compile(r"不是|并非|不等于|不意味着|不代表|不构成|不能|不应|不要|而非")
 GITHUB_REPOSITORY_PATH = "/xqc2098948451-byte/Investment-Research-Knowledge-Base/"
+
+
+def without_code(text):
+    """Ignore fenced/indented code and inline code when examining prose links."""
+    lines = []
+    fence = None
+    for line in text.splitlines():
+        marker = re.match(r'^\s{0,3}(`{3,}|~{3,})', line)
+        if fence:
+            if re.match(r'^\s{0,3}' + re.escape(fence[0]) + '{' + str(len(fence)) + r',}\s*$', line):
+                fence = None
+            lines.append('')
+        elif marker:
+            fence = marker.group(1)
+            lines.append('')
+        elif line.startswith('    ') or line.startswith('\t'):
+            lines.append('')
+        else:
+            lines.append(line)
+    return re.sub(r'(`+)(.*?)\1', '', '\n'.join(lines), flags=re.S)
+
+
+def markdown_links(text):
+    """Yield (label, destination); None marks an unresolved explicit reference.
+
+    Supports repository conventions: inline links, images, balanced parentheses,
+    angle destinations, and full/collapsed/defined shortcut reference links.
+    This is a link scanner, not a complete CommonMark renderer.
+    """
+    text = without_code(text)
+    references = {}
+
+    def key(value):
+        return ' '.join(value.split()).casefold()
+
+    definition = re.compile(r'^\s{0,3}\[([^\]]+)\]:\s*(<[^>]+>|\S+).*$', re.M)
+    for match in definition.finditer(text):
+        references[key(match[1])] = match[2].strip('<>')
+    text = definition.sub('', text)
+    pattern = re.compile(r'!?\[([^\]\n]+)\]')
+    position = 0
+    while match := pattern.search(text, position):
+        label = match[1]
+        end = match.end()
+        if end < len(text) and text[end] == '(':
+            depth, cursor, angle = 1, end + 1, False
+            start = cursor
+            while cursor < len(text) and depth:
+                char = text[cursor]
+                if char == '\\':
+                    cursor += 2
+                    continue
+                if char == '<':
+                    angle = True
+                elif char == '>':
+                    angle = False
+                elif not angle and char == '(':
+                    depth += 1
+                elif not angle and char == ')':
+                    depth -= 1
+                cursor += 1
+            if depth:
+                yield label, None
+            else:
+                target = text[start:cursor-1].strip()
+                if target.startswith('<') and '>' in target:
+                    target = target[1:target.index('>')]
+                else:
+                    target = re.split(r'\s+[\"\']', target, maxsplit=1)[0]
+                yield label, re.sub(r'\\([()\[\] ])', r'\1', target)
+            position = cursor
+        elif end < len(text) and text[end] == '[':
+            close = text.find(']', end + 1)
+            if close >= 0:
+                ref = text[end+1:close] or label
+                yield label, references.get(key(ref))
+                position = close + 1
+            else:
+                position = end
+        else:
+            if key(label) in references:
+                yield label, references[key(label)]
+            position = end
+
+
+def heading_anchors(text):
+    anchors, counts = set(), Counter()
+    for heading in re.findall(r'^#{1,6}\s+(.+?)\s*#*\s*$', without_code(text), re.M):
+        base = ''.join(c for c in heading.lower() if c in '_-' or unicodedata.category(c)[0] not in 'PS')
+        base = re.sub(r'\s', '-', base)
+        index = counts[base]
+        anchors.add(base + (f'-{index}' if index else ''))
+        counts[base] += 1
+    anchors.update(re.findall(r'(?:id|name)=[\"\']([^\"\']+)', text))
+    return anchors
 
 
 def repository_paths(root):
@@ -94,11 +190,13 @@ def main():
     count, links, errors = validate(ROOT)
     for error in errors:
         print("ERROR:", error)
-    for warning in style_warnings(ROOT):
+    warnings = style_warnings(ROOT)
+    for warning in warnings:
         print("WARNING:", warning)
-    print(f"Markdown files={count}; internal links={links}; errors={len(errors)}")
+    print(f"Markdown files={count}; internal links={links}; errors={len(errors)}; warnings={len(warnings)}")
     print("Offline structural validation only; external facts, URLs and full Markdown rendering are not tested.")
     return 1 if errors else 0
+
 
 if __name__ == "__main__":
     raise SystemExit(main())
