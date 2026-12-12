@@ -79,6 +79,7 @@
 | 跨情境成立且带条件的经济机制 | [经济运行机制](./framework/02-macro-and-mechanisms.md) |
 | 可迁移的损失、现金偿付与金融网络分析 | [金融风险分析方法](./framework/03-credit-and-systemic-risk.md#通用金融风险分析损失现金流与金融网络) |
 | 价值、价格、持有能力和投资风险纪律 | [投资哲学与风险纪律](./framework/05-investment-philosophy-and-portfolio.md) |
+| 生存优先、有限欲望、无限子弹、分数凯利与现货/合约/期权资金管理 | [非对称资金管理策略](./framework/05-investment-philosophy-and-portfolio.md#生存优先的非对称资金管理策略) |
 | 不同研究层之间的接口或整体分析顺序改变 | [统一研究框架](./framework/01-worldview-and-methods.md#经济运行金融周期与投资判断统一研究框架) |
 | 实际已读进度、原书论证或陪读讨论 | 从[原书记录](./sources/reading/README.md)进入对应书籍的唯一正文 |
 
