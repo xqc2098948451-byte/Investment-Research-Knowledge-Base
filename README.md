@@ -60,7 +60,7 @@
 | **能源冲击与滞胀**。能源供给变化怎样传到价格、产出、就业及融资 | [1970年代滞胀与2026年能源冲击](./topics/1970s-stagflation-and-2026-energy-shock.md) |
 | **AI产业经营**。终端付费、资本开支、设备寿命、项目回款或经营融资结构 | [AI产业与资本周期](./topics/industry-ai-cycle.md) |
 | **金融系统与危机案例**。银行和非银融资、杠杆、损失承担、强制出售或信用传染 | [金融周期与资产负债表风险](./framework/03-credit-and-systemic-risk.md) |
-| **长期利率分析**。自然利率、政策路径、通胀及期限溢价；基本面合成与市场拆解 | [长期利率拆解与双轨定价分析](./framework/04-asset-pricing-and-rates.md#15-长期利率拆解与双轨定价分析) |
+| **长期利率分析**。自然利率、政策路径、通胀及期限溢价；基本面合成与市场拆解 | [全球长期利率中枢专题 IR-01](./topics/global-long-term-interest-rates.md) · [长期利率拆解与双轨定价分析](./framework/04-asset-pricing-and-rates.md#15-长期利率拆解与双轨定价分析) |
 | **证券定价与回报**。债券久期与收益率、股票估值、指数、ETF、黄金或风险溢价 | [金融资产与定价研究](./framework/04-asset-pricing-and-rates.md) |
 | **风险机制、指标与压力测试**。理解风险传导、资金缺口、偿债、流动性与压力情景 | [风险监测与压力测试](./topics/risk-scenarios.md) |
 | **五道口论坛来源**。宏观政策分歧与经济机制 | [五道口论坛宏观政策资料](./sources/scholars/07-wudaokou-forum-macro-policy-2026.md) |
