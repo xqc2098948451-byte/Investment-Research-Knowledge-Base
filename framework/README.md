@@ -16,7 +16,7 @@
 
 | 我想解决的问题 | 方法入口 |
 | --- | --- |
-| 如何用仓库里的案例练习独立判断？ | [投资入门学习计划](../LEARNING_PLAN.md) · [一次判断，分两次写](../LEARNING_PLAN.md#一次判断分两次写) |
+| 如何用仓库里的案例练习独立判断？ | [投资学习计划](../LEARNING_PLAN.md) · [一次判断，分两次写](../LEARNING_PLAN.md#一次判断分两次写) |
 | 怎样把价格和价值研究转化为可检验的操作假设？ | [交易方法与策略检验](./06-price-action.md#交易方法与策略检验) |
 | 怎样在概率难以精确测量时比较工具、检验正期望并约束凯利风险比例？ | [金融工具选择与稳健凯利](./06-price-action.md#金融工具选择与稳健凯利) |
 | 如何将底仓定投、低杠杆合约和期权组合起来，并用新增资金实现再平衡？ | [组合分层](./05-investment-philosophy-and-portfolio.md#核心底仓与衍生品的分层组合) · [定投再平衡](./05-investment-philosophy-and-portfolio.md#不择时定投与增量资金再平衡) · [组合风险](./05-investment-philosophy-and-portfolio.md#战略配置与战术风险分账组合合并检验) |
