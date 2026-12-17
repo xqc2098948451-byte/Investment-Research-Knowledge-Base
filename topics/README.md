@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | 中国宏观 | 居民收入、价格与财政，房地产、人口和地方债 | [中国宏观](./macro-china.md) · [人口空间](./china-urbanization-metropolitan-concentration-2026.md) |
 | 美国与全球 | 美国财政与生产率，跨境融资、货币制度及能源冲击 | [美国宏观与全球传导](./macro-us-and-global.md) · [能源冲击](./1970s-stagflation-and-2026-energy-shock.md) |
+| 全球资产荒 | 企业减少借款后，银行、政府与海外部门如何调整 | [跨国研究计划](./asset-scarcity.md) · [日本第一节](./asset-scarcity.md#日本第一节) |
 | 全球长期利率 | 2022年后利率中枢、跨国比较、九份文献及竞争情景 | [全球长期利率中枢 IR-01](./global-long-term-interest-rates.md) |
 | AI 产业周期 | 技术扩散、终端付费、设备寿命、建设与现金回收 | [AI 产业与资本周期](./industry-ai-cycle.md) |
 | 风险情景 | 指标口径、逐期资金缺口、偿付与信用传染 | [风险情景与压力测试](./risk-scenarios.md) |
