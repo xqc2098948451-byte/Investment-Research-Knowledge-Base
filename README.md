@@ -55,6 +55,7 @@
 
 | 想理解的经济问题 | 知识正文 |
 | --- | --- |
+| **全球资产荒**。优质资产为何短缺，银行如何重新配置，哪些制度随之改变？ | [跨国研究计划](./topics/asset-scarcity.md) · [日本第一节](./topics/asset-scarcity.md#日本第一节) |
 | **中国国内经济**。收入消费、物价、汇率对国内成本和出口的影响、房地产、地方债或清欠 | [中国宏观](./topics/macro-china.md) |
 | **中国人口空间**。城镇化、都市圈人口、境内迁移或统计边界 | [中国人口空间集中](./topics/china-urbanization-metropolitan-concentration-2026.md) |
 | **美国国内经济**。美国联邦财政、债务、有效融资成本、AI对美国生产率及税基的影响 | [美国财政、债务与AI生产率](./topics/macro-us-and-global.md#美国宏观研究财政债务收入与ai生产率) |
