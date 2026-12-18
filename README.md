@@ -2,7 +2,7 @@
 
 理解经济运行、金融市场、技术分析与历史规律。按专题把金融基础、分析机制和市场案例结合起来，理论研究也可从问题本身展开。
 
-**[投资学习计划](./LEARNING_PLAN.md)** · [六个月美债研究](./US_TREASURY_STUDY.md) · [当前共同研究：匿名推演 001](./topics/market-cases/bond-simulation-001.md) · [第一课：远期利率与降息预期](./LEARNING_PLAN.md#第一课远期利率与降息预期) · [第二课：收益率曲线与期限溢价](./LEARNING_PLAN.md#第二课收益率曲线与期限溢价) · [七个阶段](./LEARNING_PLAN.md#七个阶段)
+**[六个月 TLT 研究计划](./US_TREASURY_STUDY.md)** · [当前课：一张债券今天值多少钱](./US_TREASURY_STUDY.md#第一课一张债券今天值多少钱) · [七阶段知识地图与既有笔记](./LEARNING_PLAN.md)
 
 ## 边学边提炼
 
