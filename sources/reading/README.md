@@ -7,7 +7,7 @@
 | [周金涛《周期真实义》](./02-cycle-reading-and-economic-research-framework.md#已读篇章导航从原书线索到讨论认识) | 按实际讨论顺序读完八篇 | 工业深化、房地产、全球循环、PPI利润轮动、衰退反弹 |
 | [陆铭《大国大城》](./08-great-cities-spatial-economics-and-debt.md#本书已读七章讲了什么) | 前七章已读且本轮结项，第八、九章未读 | 人口流动的边际收益、地方财政、城市规模与就业分工 |
 | [塔勒布《黑天鹅》](./10-black-swan-reading-plan-and-uncertainty.md#本书已读部分讲了什么) | 序言及第一至五章已读，第六至十八章仍为计划 | 三重迷雾、作家成功、极端斯坦、火鸡问题、证实偏差 |
-| [辜朝明《大衰退：宏观经济学的圣杯》](./richard-koo-great-recession-reading.md#阅读进度与记忆索引) | 第一、二章各前四小节，第三、四章各前三小节，第五章四节及第六章前两节已读；第六章第三节起待确认 | 资产负债表衰退、阴阳经济周期、政策错配、IS-LM、债务通缩、全球化、国际收支与资本流动 |
+| [辜朝明《大衰退：宏观经济学的圣杯》](./richard-koo-great-recession-reading.md#阅读进度与记忆索引) | 第一、二章各前四小节，第三、四章各前三小节，第五章四节及第六章三节已读；第七章起待确认 | 资产负债表衰退、阴阳经济周期、政策错配、IS-LM、债务通缩、全球化、国际收支、资本流动及有序调整 |
 
 ## 从读书继续查研究
 
@@ -15,6 +15,6 @@
 - **人口与空间**。从[七章共同命题](./08-great-cities-spatial-economics-and-debt.md#第二部分七章共同命题原第127节)进入[中国人口空间研究](../../topics/china-urbanization-metropolitan-concentration-2026.md#研究问题与当前结论)。
 - **历史经验的边界**。从[证实偏差的读后讨论](./10-black-swan-reading-plan-and-uncertainty.md#第五章不能只靠过去的经验来判断证实偏差)进入书外的[因果识别与历史比较](../../framework/01-worldview-and-methods.md#六因果识别与历史比较)。继续跟读可查[《黑天鹅》阅读计划](./10-black-swan-reading-plan-and-uncertainty.md#第二部分阅读优先级和未读章节计划不代表完成)。
 
-- **全球失衡与国际收支**。从[《大衰退》第六章第二节](./richard-koo-great-recession-reading.md#第六章第二节资本流动自由化和全球失衡)中的贸易、经常账户与金融账户问题，进入[国际经济与跨境资本流动研究](../../topics/macro-us-and-global.md#5-不可能三角与国际资本的流动性风险)。
+- **全球失衡与国际收支**。从[《大衰退》第六章第二节](./richard-koo-great-recession-reading.md#第六章第二节资本流动自由化和全球失衡)中的贸易、经常账户与金融账户问题，以及[第六章第三节的调整路径](./richard-koo-great-recession-reading.md#第六章第三节纠正全球失衡必须循序渐进)，进入[国际经济与跨境资本流动研究](../../topics/macro-us-and-global.md#5-不可能三角与国际资本的流动性风险)。
 
 [仓库首页](../../README.md) · [陪读写作规则](../../AGENTS.md#3-陪读写作结构记忆线索优先) · [跨专题框架](../../framework/01-worldview-and-methods.md#经济运行金融周期与投资判断统一研究框架)
